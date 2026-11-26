@@ -1,0 +1,19 @@
+# footage and heavy media stay local (never committed, never uploaded)
+raw footage/
+reference/*.mp4
+reference/*.webm
+work/renders/
+work/previews/*.mp4
+work/proxy/
+work/**/*.wav
+work/**/*.mp4
+export/*.mp4
+assets/music/*
+assets/sfx/*
+!assets/music/LICENSES.md
+!assets/sfx/LICENSES.md
+# frames of your footage and of other creators' reels stay local
+work/previews/
+work/analysis/footage/
+work/analysis/reference/
+work/analysis/ref_frames/

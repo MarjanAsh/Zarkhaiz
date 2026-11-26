@@ -1,0 +1,15 @@
+{
+ "media": "work/transcripts/clip02_E2AF3BE1.wav",
+ "duration": 300.039188,
+ "noise": "-35dB",
+ "min_silence": 0.6,
+ "pad": 0.12,
+ "silences": [],
+ "proposed_keep": [
+  {
+   "src_in": 0,
+   "src_out": 300.039
+  }
+ ],
+ "removed_seconds": 0.0
+}

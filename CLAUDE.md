@@ -18,6 +18,7 @@ Read this first, then `video/README.md` (the reel, its version history and how t
 and `mascot/README.md` (the character images).
 
 ## Where the work is
+- E-commerce advice reel (2026-11-26, a different client video: talking-head selfie in Urdu): `video/ecommerce-reel/` on branch `claude/ecommerce-reel-edit-0ccbd4`. Read its README first. Footage and reference reels stay local (`.gitignore`); this repo is PUBLIC, so ask before pushing anything from that project.
 - Branch: `ccr-e371ce1b-168zzm`. On 2026-11-24 the v020 branch `claude/vibrant-shannon-i2w0rk` was merged into it, so all work (v020 and the 360 turn) is here. Continue on it unless the user names another branch.
 - Current reel: `video/outputdm-reel/out/outputdm_founder_reel_v020.mp4` (1080x1920, 60 fps, 48 kHz): the acting
   system (read `mascot/anim/README.md`, section v020, and `mascot/anim/manifest.json`): lip-sync generated from the

@@ -1,0 +1,3065 @@
+[
+ {
+  "id": "w0",
+  "text": "ہر",
+  "start": 1.3,
+  "end": 1.78,
+  "prob": 0.805,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w1",
+  "text": "چیز",
+  "start": 1.78,
+  "end": 2.08,
+  "prob": 0.996,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w2",
+  "text": "ہر",
+  "start": 2.08,
+  "end": 2.32,
+  "prob": 0.998,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w3",
+  "text": "بندہ",
+  "start": 2.32,
+  "end": 2.58,
+  "prob": 0.998,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w4",
+  "text": "نہیں",
+  "start": 2.58,
+  "end": 2.72,
+  "prob": 0.999,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w5",
+  "text": "کر",
+  "start": 2.72,
+  "end": 2.92,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w6",
+  "text": "سکتا.",
+  "start": 2.92,
+  "end": 3.26,
+  "prob": 0.987,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w7",
+  "text": "اس",
+  "start": 3.48,
+  "end": 3.66,
+  "prob": 0.99,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w8",
+  "text": "کے",
+  "start": 3.66,
+  "end": 3.82,
+  "prob": 0.913,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w9",
+  "text": "لیے",
+  "start": 3.82,
+  "end": 4.12,
+  "prob": 0.897,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w10",
+  "text": "ہر",
+  "start": 4.12,
+  "end": 4.62,
+  "prob": 0.962,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w11",
+  "text": "کسی",
+  "start": 4.62,
+  "end": 4.9,
+  "prob": 0.995,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w12",
+  "text": "کو",
+  "start": 4.9,
+  "end": 5.02,
+  "prob": 0.993,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w13",
+  "text": "اپنے",
+  "start": 5.02,
+  "end": 5.74,
+  "prob": 0.995,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w14",
+  "text": "اپنے",
+  "start": 5.74,
+  "end": 6.06,
+  "prob": 0.93,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w15",
+  "text": "skills",
+  "start": 6.06,
+  "end": 6.34,
+  "prob": 0.004,
+  "seg": 0,
+  "script": "latin",
+  "flags": [
+   "low probability 0.004"
+  ]
+ },
+ {
+  "id": "w16",
+  "text": "چاہیے",
+  "start": 6.34,
+  "end": 6.7,
+  "prob": 0.917,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w17",
+  "text": "experience",
+  "start": 6.7,
+  "end": 7.2,
+  "prob": 0.142,
+  "seg": 0,
+  "script": "latin",
+  "flags": [
+   "low probability 0.142"
+  ]
+ },
+ {
+  "id": "w18",
+  "text": "چاہیے.",
+  "start": 7.2,
+  "end": 7.62,
+  "prob": 0.996,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w19",
+  "text": "کسی",
+  "start": 7.84,
+  "end": 8.28,
+  "prob": 0.998,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w20",
+  "text": "کے",
+  "start": 8.28,
+  "end": 8.42,
+  "prob": 0.999,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w21",
+  "text": "پاس",
+  "start": 8.42,
+  "end": 8.66,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w22",
+  "text": "پیسز",
+  "start": 8.66,
+  "end": 9.0,
+  "prob": 0.889,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w23",
+  "text": "زیادہ",
+  "start": 9.0,
+  "end": 9.24,
+  "prob": 0.996,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w24",
+  "text": "ہے",
+  "start": 9.24,
+  "end": 9.34,
+  "prob": 0.131,
+  "seg": 0,
+  "script": "arabic",
+  "flags": [
+   "low probability 0.131"
+  ]
+ },
+ {
+  "id": "w25",
+  "text": "تو",
+  "start": 9.34,
+  "end": 9.46,
+  "prob": 0.995,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w26",
+  "text": "کسی",
+  "start": 9.46,
+  "end": 9.7,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w27",
+  "text": "کے",
+  "start": 9.7,
+  "end": 9.78,
+  "prob": 0.999,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w28",
+  "text": "پاس",
+  "start": 9.78,
+  "end": 9.96,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w29",
+  "text": "experience",
+  "start": 9.96,
+  "end": 10.34,
+  "prob": 0.986,
+  "seg": 0,
+  "script": "latin"
+ },
+ {
+  "id": "w30",
+  "text": "زیادہ",
+  "start": 10.34,
+  "end": 10.76,
+  "prob": 0.997,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w31",
+  "text": "ہے.",
+  "start": 10.76,
+  "end": 10.84,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w32",
+  "text": "کسی",
+  "start": 11.04,
+  "end": 11.32,
+  "prob": 0.999,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w33",
+  "text": "کے",
+  "start": 11.32,
+  "end": 11.42,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w34",
+  "text": "پاس",
+  "start": 11.42,
+  "end": 11.58,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w35",
+  "text": "experience",
+  "start": 11.58,
+  "end": 12.04,
+  "prob": 0.994,
+  "seg": 0,
+  "script": "latin"
+ },
+ {
+  "id": "w36",
+  "text": "زیادہ",
+  "start": 12.04,
+  "end": 12.46,
+  "prob": 0.999,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w37",
+  "text": "ہے",
+  "start": 12.46,
+  "end": 12.54,
+  "prob": 0.999,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w38",
+  "text": "تو",
+  "start": 12.54,
+  "end": 12.66,
+  "prob": 0.997,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w39",
+  "text": "کسی",
+  "start": 12.66,
+  "end": 12.88,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w40",
+  "text": "کے",
+  "start": 12.88,
+  "end": 12.96,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w41",
+  "text": "پاس",
+  "start": 12.96,
+  "end": 13.12,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w42",
+  "text": "skills",
+  "start": 13.12,
+  "end": 13.36,
+  "prob": 0.959,
+  "seg": 0,
+  "script": "latin"
+ },
+ {
+  "id": "w43",
+  "text": "زیادہ",
+  "start": 13.36,
+  "end": 13.64,
+  "prob": 0.993,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w44",
+  "text": "ہے.",
+  "start": 13.64,
+  "end": 13.7,
+  "prob": 0.872,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w45",
+  "text": "کسی",
+  "start": 13.8,
+  "end": 13.94,
+  "prob": 0.998,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w46",
+  "text": "کے",
+  "start": 13.94,
+  "end": 14.04,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w47",
+  "text": "پاس",
+  "start": 14.04,
+  "end": 14.22,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w48",
+  "text": "experience",
+  "start": 14.22,
+  "end": 14.64,
+  "prob": 0.996,
+  "seg": 0,
+  "script": "latin"
+ },
+ {
+  "id": "w49",
+  "text": "اور",
+  "start": 14.64,
+  "end": 14.94,
+  "prob": 0.987,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w50",
+  "text": "skills",
+  "start": 14.94,
+  "end": 15.16,
+  "prob": 0.984,
+  "seg": 0,
+  "script": "latin"
+ },
+ {
+  "id": "w51",
+  "text": "بہت",
+  "start": 15.16,
+  "end": 15.42,
+  "prob": 0.998,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w52",
+  "text": "زیادہ",
+  "start": 15.42,
+  "end": 15.68,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w53",
+  "text": "ہے.",
+  "start": 15.68,
+  "end": 15.74,
+  "prob": 0.728,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w54",
+  "text": "تو",
+  "start": 16.24,
+  "end": 16.5,
+  "prob": 0.992,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w55",
+  "text": "یہ",
+  "start": 16.5,
+  "end": 16.62,
+  "prob": 0.999,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w56",
+  "text": "depend",
+  "start": 16.62,
+  "end": 16.82,
+  "prob": 0.82,
+  "seg": 0,
+  "script": "latin"
+ },
+ {
+  "id": "w57",
+  "text": "کرتا",
+  "start": 16.82,
+  "end": 17.22,
+  "prob": 0.99,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w58",
+  "text": "ہے",
+  "start": 17.22,
+  "end": 17.28,
+  "prob": 0.993,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w59",
+  "text": "کہ",
+  "start": 17.28,
+  "end": 17.38,
+  "prob": 0.998,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w60",
+  "text": "آپ",
+  "start": 17.38,
+  "end": 17.56,
+  "prob": 0.999,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w61",
+  "text": "کس",
+  "start": 17.56,
+  "end": 17.78,
+  "prob": 0.997,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w62",
+  "text": "بندے",
+  "start": 17.78,
+  "end": 18.04,
+  "prob": 0.994,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w63",
+  "text": "کو",
+  "start": 18.04,
+  "end": 18.16,
+  "prob": 0.999,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w64",
+  "text": "hire",
+  "start": 18.16,
+  "end": 18.6,
+  "prob": 0.872,
+  "seg": 0,
+  "script": "latin"
+ },
+ {
+  "id": "w65",
+  "text": "کر",
+  "start": 18.6,
+  "end": 18.82,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w66",
+  "text": "رہے",
+  "start": 18.82,
+  "end": 18.98,
+  "prob": 0.995,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w67",
+  "text": "ہو.",
+  "start": 18.98,
+  "end": 19.06,
+  "prob": 0.973,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w68",
+  "text": "تو",
+  "start": 19.54,
+  "end": 19.76,
+  "prob": 0.996,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w69",
+  "text": "please",
+  "start": 19.76,
+  "end": 20.34,
+  "prob": 0.564,
+  "seg": 0,
+  "script": "latin"
+ },
+ {
+  "id": "w70",
+  "text": "اپنے",
+  "start": 20.34,
+  "end": 20.8,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w71",
+  "text": "اندر",
+  "start": 20.8,
+  "end": 21.04,
+  "prob": 0.998,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w72",
+  "text": "یہ",
+  "start": 21.04,
+  "end": 21.22,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w73",
+  "text": "چیز",
+  "start": 21.22,
+  "end": 21.74,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w74",
+  "text": "پیدا",
+  "start": 21.74,
+  "end": 22.12,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w75",
+  "text": "کریں",
+  "start": 22.12,
+  "end": 22.42,
+  "prob": 0.999,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w76",
+  "text": "کہ",
+  "start": 22.42,
+  "end": 22.92,
+  "prob": 0.525,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w77",
+  "text": "اکثر",
+  "start": 22.92,
+  "end": 23.72,
+  "prob": 0.986,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w78",
+  "text": "businesses",
+  "start": 23.72,
+  "end": 24.02,
+  "prob": 0.604,
+  "seg": 0,
+  "script": "latin"
+ },
+ {
+  "id": "w79",
+  "text": "دیکھیں",
+  "start": 24.02,
+  "end": 24.46,
+  "prob": 0.986,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w80",
+  "text": "میں",
+  "start": 24.46,
+  "end": 24.62,
+  "prob": 0.687,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w81",
+  "text": "نے",
+  "start": 24.62,
+  "end": 24.7,
+  "prob": 0.957,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w82",
+  "text": "کہ",
+  "start": 24.7,
+  "end": 24.82,
+  "prob": 0.994,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w83",
+  "text": "وہ",
+  "start": 24.82,
+  "end": 25.0,
+  "prob": 0.999,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w84",
+  "text": "چلتے",
+  "start": 25.0,
+  "end": 25.44,
+  "prob": 0.999,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w85",
+  "text": "ساتھی",
+  "start": 25.44,
+  "end": 25.86,
+  "prob": 0.741,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w86",
+  "text": "ختم",
+  "start": 25.86,
+  "end": 26.48,
+  "prob": 0.997,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w87",
+  "text": "ہو",
+  "start": 26.48,
+  "end": 26.58,
+  "prob": 0.995,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w88",
+  "text": "جاتے",
+  "start": 26.58,
+  "end": 26.88,
+  "prob": 0.999,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w89",
+  "text": "ہیں.",
+  "start": 26.88,
+  "end": 26.96,
+  "prob": 1.0,
+  "seg": 0,
+  "script": "arabic"
+ },
+ {
+  "id": "w90",
+  "text": "ایک",
+  "start": 34.76,
+  "end": 35.24,
+  "prob": 0.443,
+  "seg": 1,
+  "script": "arabic",
+  "flags": [
+   "low probability 0.443"
+  ]
+ },
+ {
+  "id": "w91",
+  "text": "اومرس",
+  "start": 35.24,
+  "end": 35.72,
+  "prob": 0.595,
+  "seg": 1,
+  "script": "arabic"
+ },
+ {
+  "id": "w92",
+  "text": "بزنس",
+  "start": 35.72,
+  "end": 36.04,
+  "prob": 0.89,
+  "seg": 1,
+  "script": "arabic"
+ },
+ {
+  "id": "w93",
+  "text": "آنر",
+  "start": 36.04,
+  "end": 36.32,
+  "prob": 0.867,
+  "seg": 1,
+  "script": "arabic"
+ },
+ {
+  "id": "w94",
+  "text": "میں",
+  "start": 36.32,
+  "end": 37.0,
+  "prob": 0.696,
+  "seg": 2,
+  "script": "arabic"
+ },
+ {
+  "id": "w95",
+  "text": "آپ",
+  "start": 37.0,
+  "end": 37.16,
+  "prob": 0.978,
+  "seg": 2,
+  "script": "arabic"
+ },
+ {
+  "id": "w96",
+  "text": "کو",
+  "start": 37.16,
+  "end": 37.28,
+  "prob": 0.992,
+  "seg": 2,
+  "script": "arabic"
+ },
+ {
+  "id": "w97",
+  "text": "یہ",
+  "start": 37.28,
+  "end": 37.4,
+  "prob": 0.99,
+  "seg": 2,
+  "script": "arabic"
+ },
+ {
+  "id": "w98",
+  "text": "بات",
+  "start": 37.4,
+  "end": 37.6,
+  "prob": 0.924,
+  "seg": 2,
+  "script": "arabic"
+ },
+ {
+  "id": "w99",
+  "text": "بتا",
+  "start": 37.6,
+  "end": 37.88,
+  "prob": 0.982,
+  "seg": 2,
+  "script": "arabic"
+ },
+ {
+  "id": "w100",
+  "text": "رہا",
+  "start": 37.88,
+  "end": 37.96,
+  "prob": 0.996,
+  "seg": 2,
+  "script": "arabic"
+ },
+ {
+  "id": "w101",
+  "text": "ہوں",
+  "start": 37.96,
+  "end": 38.5,
+  "prob": 0.994,
+  "seg": 2,
+  "script": "arabic"
+ },
+ {
+  "id": "w102",
+  "text": "ایک",
+  "start": 40.6,
+  "end": 41.08,
+  "prob": 0.67,
+  "seg": 3,
+  "script": "arabic"
+ },
+ {
+  "id": "w103",
+  "text": "اومرس",
+  "start": 41.08,
+  "end": 41.56,
+  "prob": 0.985,
+  "seg": 3,
+  "script": "arabic"
+ },
+ {
+  "id": "w104",
+  "text": "بزنس",
+  "start": 41.56,
+  "end": 41.84,
+  "prob": 0.998,
+  "seg": 3,
+  "script": "arabic"
+ },
+ {
+  "id": "w105",
+  "text": "آنر",
+  "start": 41.84,
+  "end": 42.16,
+  "prob": 0.999,
+  "seg": 3,
+  "script": "arabic"
+ },
+ {
+  "id": "w106",
+  "text": "میں",
+  "start": 42.16,
+  "end": 42.66,
+  "prob": 0.982,
+  "seg": 4,
+  "script": "arabic"
+ },
+ {
+  "id": "w107",
+  "text": "آپ",
+  "start": 42.66,
+  "end": 42.8,
+  "prob": 0.993,
+  "seg": 4,
+  "script": "arabic"
+ },
+ {
+  "id": "w108",
+  "text": "کو",
+  "start": 42.8,
+  "end": 42.92,
+  "prob": 0.999,
+  "seg": 4,
+  "script": "arabic"
+ },
+ {
+  "id": "w109",
+  "text": "یہ",
+  "start": 42.92,
+  "end": 43.04,
+  "prob": 0.997,
+  "seg": 4,
+  "script": "arabic"
+ },
+ {
+  "id": "w110",
+  "text": "چیز",
+  "start": 43.04,
+  "end": 43.34,
+  "prob": 0.983,
+  "seg": 4,
+  "script": "arabic"
+ },
+ {
+  "id": "w111",
+  "text": "بتا",
+  "start": 43.34,
+  "end": 44.26,
+  "prob": 0.987,
+  "seg": 4,
+  "script": "arabic"
+ },
+ {
+  "id": "w112",
+  "text": "رہا",
+  "start": 44.26,
+  "end": 44.4,
+  "prob": 0.999,
+  "seg": 4,
+  "script": "arabic"
+ },
+ {
+  "id": "w113",
+  "text": "ہوں",
+  "start": 44.4,
+  "end": 44.42,
+  "prob": 0.999,
+  "seg": 4,
+  "script": "arabic",
+  "flags": [
+   "near-zero duration"
+  ]
+ },
+ {
+  "id": "w114",
+  "text": "کہ",
+  "start": 44.42,
+  "end": 44.56,
+  "prob": 0.899,
+  "seg": 5,
+  "script": "arabic"
+ },
+ {
+  "id": "w115",
+  "text": "ہماری",
+  "start": 44.56,
+  "end": 45.14,
+  "prob": 0.999,
+  "seg": 5,
+  "script": "arabic"
+ },
+ {
+  "id": "w116",
+  "text": "مارکٹنگ",
+  "start": 45.14,
+  "end": 45.94,
+  "prob": 0.904,
+  "seg": 5,
+  "script": "arabic"
+ },
+ {
+  "id": "w117",
+  "text": "ایجنسی",
+  "start": 45.94,
+  "end": 46.34,
+  "prob": 0.979,
+  "seg": 5,
+  "script": "arabic"
+ },
+ {
+  "id": "w118",
+  "text": "ہے",
+  "start": 46.34,
+  "end": 46.56,
+  "prob": 0.996,
+  "seg": 5,
+  "script": "arabic"
+ },
+ {
+  "id": "w119",
+  "text": "اور",
+  "start": 46.56,
+  "end": 47.22,
+  "prob": 0.988,
+  "seg": 6,
+  "script": "arabic"
+ },
+ {
+  "id": "w120",
+  "text": "اس",
+  "start": 47.22,
+  "end": 47.42,
+  "prob": 0.997,
+  "seg": 6,
+  "script": "arabic"
+ },
+ {
+  "id": "w121",
+  "text": "میں",
+  "start": 47.42,
+  "end": 47.54,
+  "prob": 0.996,
+  "seg": 6,
+  "script": "arabic"
+ },
+ {
+  "id": "w122",
+  "text": "بھی",
+  "start": 47.54,
+  "end": 47.76,
+  "prob": 0.999,
+  "seg": 6,
+  "script": "arabic"
+ },
+ {
+  "id": "w123",
+  "text": "اسی",
+  "start": 47.76,
+  "end": 48.04,
+  "prob": 0.982,
+  "seg": 6,
+  "script": "arabic"
+ },
+ {
+  "id": "w124",
+  "text": "طریقے",
+  "start": 48.04,
+  "end": 48.28,
+  "prob": 0.989,
+  "seg": 6,
+  "script": "arabic"
+ },
+ {
+  "id": "w125",
+  "text": "سے",
+  "start": 48.28,
+  "end": 48.36,
+  "prob": 0.997,
+  "seg": 6,
+  "script": "arabic"
+ },
+ {
+  "id": "w126",
+  "text": "ہمارے",
+  "start": 48.36,
+  "end": 48.62,
+  "prob": 0.997,
+  "seg": 7,
+  "script": "arabic"
+ },
+ {
+  "id": "w127",
+  "text": "اپنے",
+  "start": 48.62,
+  "end": 48.84,
+  "prob": 0.996,
+  "seg": 7,
+  "script": "arabic"
+ },
+ {
+  "id": "w128",
+  "text": "پروڈکٹس",
+  "start": 48.84,
+  "end": 49.2,
+  "prob": 0.848,
+  "seg": 7,
+  "script": "arabic"
+ },
+ {
+  "id": "w129",
+  "text": "بھی",
+  "start": 49.2,
+  "end": 49.3,
+  "prob": 0.95,
+  "seg": 7,
+  "script": "arabic"
+ },
+ {
+  "id": "w130",
+  "text": "چل",
+  "start": 49.3,
+  "end": 49.46,
+  "prob": 0.998,
+  "seg": 7,
+  "script": "arabic"
+ },
+ {
+  "id": "w131",
+  "text": "رہے",
+  "start": 49.46,
+  "end": 49.6,
+  "prob": 0.999,
+  "seg": 7,
+  "script": "arabic"
+ },
+ {
+  "id": "w132",
+  "text": "ہوتے",
+  "start": 49.6,
+  "end": 49.74,
+  "prob": 0.995,
+  "seg": 7,
+  "script": "arabic"
+ },
+ {
+  "id": "w133",
+  "text": "ہیں",
+  "start": 49.74,
+  "end": 49.82,
+  "prob": 0.997,
+  "seg": 7,
+  "script": "arabic"
+ },
+ {
+  "id": "w134",
+  "text": "ہمارے",
+  "start": 49.82,
+  "end": 50.42,
+  "prob": 0.981,
+  "seg": 8,
+  "script": "arabic"
+ },
+ {
+  "id": "w135",
+  "text": "کلائنٹس",
+  "start": 50.42,
+  "end": 50.84,
+  "prob": 0.972,
+  "seg": 8,
+  "script": "arabic"
+ },
+ {
+  "id": "w136",
+  "text": "کے",
+  "start": 50.84,
+  "end": 50.9,
+  "prob": 0.994,
+  "seg": 8,
+  "script": "arabic"
+ },
+ {
+  "id": "w137",
+  "text": "پروڈکٹس",
+  "start": 50.9,
+  "end": 51.34,
+  "prob": 0.978,
+  "seg": 8,
+  "script": "arabic"
+ },
+ {
+  "id": "w138",
+  "text": "بھی",
+  "start": 51.34,
+  "end": 51.46,
+  "prob": 0.998,
+  "seg": 8,
+  "script": "arabic"
+ },
+ {
+  "id": "w139",
+  "text": "چل",
+  "start": 51.46,
+  "end": 51.64,
+  "prob": 0.999,
+  "seg": 8,
+  "script": "arabic"
+ },
+ {
+  "id": "w140",
+  "text": "رہے",
+  "start": 51.64,
+  "end": 51.78,
+  "prob": 1.0,
+  "seg": 8,
+  "script": "arabic"
+ },
+ {
+  "id": "w141",
+  "text": "ہوتے",
+  "start": 51.78,
+  "end": 51.98,
+  "prob": 0.998,
+  "seg": 8,
+  "script": "arabic"
+ },
+ {
+  "id": "w142",
+  "text": "ہیں",
+  "start": 51.98,
+  "end": 52.06,
+  "prob": 1.0,
+  "seg": 8,
+  "script": "arabic"
+ },
+ {
+  "id": "w143",
+  "text": "ان",
+  "start": 52.06,
+  "end": 52.48,
+  "prob": 0.994,
+  "seg": 9,
+  "script": "arabic"
+ },
+ {
+  "id": "w144",
+  "text": "ساری",
+  "start": 52.48,
+  "end": 52.98,
+  "prob": 0.998,
+  "seg": 9,
+  "script": "arabic"
+ },
+ {
+  "id": "w145",
+  "text": "چیزوں",
+  "start": 52.98,
+  "end": 53.3,
+  "prob": 1.0,
+  "seg": 9,
+  "script": "arabic"
+ },
+ {
+  "id": "w146",
+  "text": "کو",
+  "start": 53.3,
+  "end": 53.56,
+  "prob": 0.999,
+  "seg": 9,
+  "script": "arabic"
+ },
+ {
+  "id": "w147",
+  "text": "بہت",
+  "start": 53.56,
+  "end": 54.16,
+  "prob": 0.999,
+  "seg": 9,
+  "script": "arabic"
+ },
+ {
+  "id": "w148",
+  "text": "ہی",
+  "start": 54.16,
+  "end": 54.36,
+  "prob": 0.998,
+  "seg": 9,
+  "script": "arabic"
+ },
+ {
+  "id": "w149",
+  "text": "طریقے",
+  "start": 54.36,
+  "end": 54.76,
+  "prob": 0.999,
+  "seg": 9,
+  "script": "arabic"
+ },
+ {
+  "id": "w150",
+  "text": "سے",
+  "start": 54.76,
+  "end": 54.9,
+  "prob": 0.999,
+  "seg": 9,
+  "script": "arabic"
+ },
+ {
+  "id": "w151",
+  "text": "چلایا",
+  "start": 54.9,
+  "end": 55.6,
+  "prob": 0.882,
+  "seg": 9,
+  "script": "arabic"
+ },
+ {
+  "id": "w152",
+  "text": "جاتا",
+  "start": 55.6,
+  "end": 55.84,
+  "prob": 0.998,
+  "seg": 9,
+  "script": "arabic"
+ },
+ {
+  "id": "w153",
+  "text": "ہے",
+  "start": 55.84,
+  "end": 55.94,
+  "prob": 0.978,
+  "seg": 9,
+  "script": "arabic"
+ },
+ {
+  "id": "w154",
+  "text": "رادر",
+  "start": 55.94,
+  "end": 56.4,
+  "prob": 0.869,
+  "seg": 10,
+  "script": "arabic"
+ },
+ {
+  "id": "w155",
+  "text": "اس",
+  "start": 56.4,
+  "end": 56.62,
+  "prob": 0.969,
+  "seg": 10,
+  "script": "arabic"
+ },
+ {
+  "id": "w156",
+  "text": "کے",
+  "start": 56.62,
+  "end": 56.76,
+  "prob": 0.973,
+  "seg": 10,
+  "script": "arabic"
+ },
+ {
+  "id": "w157",
+  "text": "کہ",
+  "start": 56.76,
+  "end": 56.9,
+  "prob": 0.964,
+  "seg": 10,
+  "script": "arabic"
+ },
+ {
+  "id": "w158",
+  "text": "ہم",
+  "start": 56.9,
+  "end": 57.12,
+  "prob": 0.998,
+  "seg": 10,
+  "script": "arabic"
+ },
+ {
+  "id": "w159",
+  "text": "فوراں",
+  "start": 57.12,
+  "end": 57.5,
+  "prob": 0.917,
+  "seg": 10,
+  "script": "arabic"
+ },
+ {
+  "id": "w160",
+  "text": "فوراں",
+  "start": 57.5,
+  "end": 57.86,
+  "prob": 0.959,
+  "seg": 10,
+  "script": "arabic"
+ },
+ {
+  "id": "w161",
+  "text": "جانا",
+  "start": 57.86,
+  "end": 58.3,
+  "prob": 0.839,
+  "seg": 10,
+  "script": "arabic"
+ },
+ {
+  "id": "w162",
+  "text": "اور",
+  "start": 60.16,
+  "end": 60.6,
+  "prob": 0.885,
+  "seg": 11,
+  "script": "arabic"
+ },
+ {
+  "id": "w163",
+  "text": "ہم",
+  "start": 60.6,
+  "end": 61.04,
+  "prob": 0.999,
+  "seg": 11,
+  "script": "arabic"
+ },
+ {
+  "id": "w164",
+  "text": "لوگ",
+  "start": 61.04,
+  "end": 61.3,
+  "prob": 0.994,
+  "seg": 11,
+  "script": "arabic"
+ },
+ {
+  "id": "w165",
+  "text": "کبھی",
+  "start": 61.3,
+  "end": 61.8,
+  "prob": 0.999,
+  "seg": 11,
+  "script": "arabic"
+ },
+ {
+  "id": "w166",
+  "text": "بھی",
+  "start": 61.8,
+  "end": 61.94,
+  "prob": 0.999,
+  "seg": 11,
+  "script": "arabic"
+ },
+ {
+  "id": "w167",
+  "text": "کوئی",
+  "start": 61.94,
+  "end": 62.16,
+  "prob": 0.997,
+  "seg": 11,
+  "script": "arabic"
+ },
+ {
+  "id": "w168",
+  "text": "ہمارے",
+  "start": 62.16,
+  "end": 62.44,
+  "prob": 0.999,
+  "seg": 12,
+  "script": "arabic"
+ },
+ {
+  "id": "w169",
+  "text": "پاس",
+  "start": 62.44,
+  "end": 62.62,
+  "prob": 1.0,
+  "seg": 12,
+  "script": "arabic"
+ },
+ {
+  "id": "w170",
+  "text": "آتا",
+  "start": 62.62,
+  "end": 62.84,
+  "prob": 0.999,
+  "seg": 12,
+  "script": "arabic"
+ },
+ {
+  "id": "w171",
+  "text": "ہے",
+  "start": 62.84,
+  "end": 62.88,
+  "prob": 0.989,
+  "seg": 12,
+  "script": "arabic",
+  "flags": [
+   "near-zero duration"
+  ]
+ },
+ {
+  "id": "w172",
+  "text": "اور",
+  "start": 62.88,
+  "end": 62.98,
+  "prob": 0.988,
+  "seg": 12,
+  "script": "arabic"
+ },
+ {
+  "id": "w173",
+  "text": "وہ",
+  "start": 62.98,
+  "end": 63.08,
+  "prob": 0.995,
+  "seg": 12,
+  "script": "arabic"
+ },
+ {
+  "id": "w174",
+  "text": "کہے",
+  "start": 63.08,
+  "end": 63.3,
+  "prob": 0.929,
+  "seg": 12,
+  "script": "arabic"
+ },
+ {
+  "id": "w175",
+  "text": "کہ",
+  "start": 63.3,
+  "end": 63.38,
+  "prob": 0.982,
+  "seg": 12,
+  "script": "arabic"
+ },
+ {
+  "id": "w176",
+  "text": "ہمارے",
+  "start": 63.38,
+  "end": 64.08,
+  "prob": 0.996,
+  "seg": 12,
+  "script": "arabic"
+ },
+ {
+  "id": "w177",
+  "text": "دنوں",
+  "start": 64.64,
+  "end": 65.08,
+  "prob": 0.996,
+  "seg": 13,
+  "script": "arabic"
+ },
+ {
+  "id": "w178",
+  "text": "میں",
+  "start": 65.08,
+  "end": 65.22,
+  "prob": 1.0,
+  "seg": 13,
+  "script": "arabic"
+ },
+ {
+  "id": "w179",
+  "text": "ہمیں",
+  "start": 65.22,
+  "end": 65.58,
+  "prob": 0.994,
+  "seg": 13,
+  "script": "arabic"
+ },
+ {
+  "id": "w180",
+  "text": "جو",
+  "start": 65.58,
+  "end": 65.74,
+  "prob": 0.967,
+  "seg": 13,
+  "script": "arabic"
+ },
+ {
+  "id": "w181",
+  "text": "ہے",
+  "start": 65.74,
+  "end": 65.78,
+  "prob": 0.943,
+  "seg": 13,
+  "script": "arabic"
+ },
+ {
+  "id": "w182",
+  "text": "وہ",
+  "start": 65.78,
+  "end": 65.92,
+  "prob": 0.99,
+  "seg": 13,
+  "script": "arabic"
+ },
+ {
+  "id": "w183",
+  "text": "امیر",
+  "start": 65.92,
+  "end": 66.32,
+  "prob": 0.994,
+  "seg": 14,
+  "script": "arabic"
+ },
+ {
+  "id": "w184",
+  "text": "کر",
+  "start": 66.32,
+  "end": 66.46,
+  "prob": 1.0,
+  "seg": 14,
+  "script": "arabic"
+ },
+ {
+  "id": "w185",
+  "text": "دے",
+  "start": 66.46,
+  "end": 66.6,
+  "prob": 0.919,
+  "seg": 14,
+  "script": "arabic"
+ },
+ {
+  "id": "w186",
+  "text": "تو",
+  "start": 66.6,
+  "end": 66.7,
+  "prob": 0.996,
+  "seg": 14,
+  "script": "arabic"
+ },
+ {
+  "id": "w187",
+  "text": "ہماری",
+  "start": 66.7,
+  "end": 67.52,
+  "prob": 0.975,
+  "seg": 14,
+  "script": "arabic"
+ },
+ {
+  "id": "w188",
+  "text": "تو",
+  "start": 67.52,
+  "end": 67.6,
+  "prob": 0.661,
+  "seg": 14,
+  "script": "arabic"
+ },
+ {
+  "id": "w189",
+  "text": "مارکٹنگ",
+  "start": 68.64,
+  "end": 69.08,
+  "prob": 0.794,
+  "seg": 15,
+  "script": "arabic"
+ },
+ {
+  "id": "w190",
+  "text": "ایجنسی",
+  "start": 69.08,
+  "end": 69.48,
+  "prob": 0.937,
+  "seg": 15,
+  "script": "arabic"
+ },
+ {
+  "id": "w191",
+  "text": "ہے",
+  "start": 69.48,
+  "end": 69.56,
+  "prob": 0.568,
+  "seg": 15,
+  "script": "arabic"
+ },
+ {
+  "id": "w192",
+  "text": "ہم",
+  "start": 69.56,
+  "end": 69.68,
+  "prob": 0.949,
+  "seg": 15,
+  "script": "arabic"
+ },
+ {
+  "id": "w193",
+  "text": "آپ",
+  "start": 69.68,
+  "end": 69.84,
+  "prob": 0.995,
+  "seg": 15,
+  "script": "arabic"
+ },
+ {
+  "id": "w194",
+  "text": "کی",
+  "start": 69.84,
+  "end": 70.06,
+  "prob": 0.357,
+  "seg": 15,
+  "script": "arabic",
+  "flags": [
+   "low probability 0.357"
+  ]
+ },
+ {
+  "id": "w195",
+  "text": "آپ",
+  "start": 70.06,
+  "end": 70.58,
+  "prob": 0.973,
+  "seg": 16,
+  "script": "arabic"
+ },
+ {
+  "id": "w196",
+  "text": "کا",
+  "start": 70.58,
+  "end": 70.7,
+  "prob": 0.999,
+  "seg": 16,
+  "script": "arabic"
+ },
+ {
+  "id": "w197",
+  "text": "پروڈکٹ",
+  "start": 70.7,
+  "end": 71.04,
+  "prob": 0.896,
+  "seg": 16,
+  "script": "arabic"
+ },
+ {
+  "id": "w198",
+  "text": "لے",
+  "start": 71.04,
+  "end": 71.18,
+  "prob": 0.994,
+  "seg": 16,
+  "script": "arabic"
+ },
+ {
+  "id": "w199",
+  "text": "کے",
+  "start": 71.18,
+  "end": 71.24,
+  "prob": 0.925,
+  "seg": 16,
+  "script": "arabic"
+ },
+ {
+  "id": "w200",
+  "text": "خود",
+  "start": 71.24,
+  "end": 71.72,
+  "prob": 0.999,
+  "seg": 16,
+  "script": "arabic"
+ },
+ {
+  "id": "w201",
+  "text": "کیوں",
+  "start": 71.72,
+  "end": 71.92,
+  "prob": 0.992,
+  "seg": 16,
+  "script": "arabic"
+ },
+ {
+  "id": "w202",
+  "text": "نہ",
+  "start": 71.92,
+  "end": 72.0,
+  "prob": 0.985,
+  "seg": 16,
+  "script": "arabic"
+ },
+ {
+  "id": "w203",
+  "text": "بیچنا",
+  "start": 72.0,
+  "end": 72.26,
+  "prob": 0.996,
+  "seg": 17,
+  "script": "arabic"
+ },
+ {
+  "id": "w204",
+  "text": "شروع",
+  "start": 72.26,
+  "end": 72.46,
+  "prob": 0.997,
+  "seg": 17,
+  "script": "arabic"
+ },
+ {
+  "id": "w205",
+  "text": "کر",
+  "start": 72.46,
+  "end": 72.6,
+  "prob": 0.999,
+  "seg": 17,
+  "script": "arabic"
+ },
+ {
+  "id": "w206",
+  "text": "دیں",
+  "start": 72.6,
+  "end": 72.74,
+  "prob": 0.942,
+  "seg": 17,
+  "script": "arabic"
+ },
+ {
+  "id": "w207",
+  "text": "ہم",
+  "start": 72.74,
+  "end": 72.9,
+  "prob": 0.96,
+  "seg": 17,
+  "script": "arabic"
+ },
+ {
+  "id": "w208",
+  "text": "وہی",
+  "start": 72.9,
+  "end": 73.14,
+  "prob": 0.988,
+  "seg": 17,
+  "script": "arabic"
+ },
+ {
+  "id": "w209",
+  "text": "پروڈکٹ",
+  "start": 73.14,
+  "end": 73.82,
+  "prob": 0.999,
+  "seg": 17,
+  "script": "arabic"
+ },
+ {
+  "id": "w210",
+  "text": "خود",
+  "start": 73.82,
+  "end": 73.98,
+  "prob": 0.995,
+  "seg": 17,
+  "script": "arabic"
+ },
+ {
+  "id": "w211",
+  "text": "منفیکچر",
+  "start": 73.98,
+  "end": 74.46,
+  "prob": 0.797,
+  "seg": 18,
+  "script": "arabic"
+ },
+ {
+  "id": "w212",
+  "text": "کیوں",
+  "start": 74.46,
+  "end": 75.04,
+  "prob": 0.81,
+  "seg": 18,
+  "script": "arabic"
+ },
+ {
+  "id": "w213",
+  "text": "نہ",
+  "start": 75.04,
+  "end": 75.12,
+  "prob": 0.981,
+  "seg": 18,
+  "script": "arabic"
+ },
+ {
+  "id": "w214",
+  "text": "شروع",
+  "start": 75.12,
+  "end": 75.34,
+  "prob": 0.991,
+  "seg": 18,
+  "script": "arabic"
+ },
+ {
+  "id": "w215",
+  "text": "کر",
+  "start": 75.34,
+  "end": 75.48,
+  "prob": 0.999,
+  "seg": 18,
+  "script": "arabic"
+ },
+ {
+  "id": "w216",
+  "text": "دیں",
+  "start": 75.48,
+  "end": 75.6,
+  "prob": 0.996,
+  "seg": 18,
+  "script": "arabic"
+ },
+ {
+  "id": "w217",
+  "text": "تو",
+  "start": 75.6,
+  "end": 76.34,
+  "prob": 0.995,
+  "seg": 19,
+  "script": "arabic"
+ },
+ {
+  "id": "w218",
+  "text": "یہ",
+  "start": 76.34,
+  "end": 76.46,
+  "prob": 1.0,
+  "seg": 19,
+  "script": "arabic"
+ },
+ {
+  "id": "w219",
+  "text": "کام",
+  "start": 76.46,
+  "end": 76.72,
+  "prob": 1.0,
+  "seg": 19,
+  "script": "arabic"
+ },
+ {
+  "id": "w220",
+  "text": "نہیں",
+  "start": 76.72,
+  "end": 76.88,
+  "prob": 1.0,
+  "seg": 19,
+  "script": "arabic"
+ },
+ {
+  "id": "w221",
+  "text": "ہو",
+  "start": 76.88,
+  "end": 77.04,
+  "prob": 0.989,
+  "seg": 19,
+  "script": "arabic"
+ },
+ {
+  "id": "w222",
+  "text": "سکتا",
+  "start": 77.04,
+  "end": 77.38,
+  "prob": 1.0,
+  "seg": 19,
+  "script": "arabic"
+ },
+ {
+  "id": "w223",
+  "text": "ہر",
+  "start": 77.38,
+  "end": 78.18,
+  "prob": 0.995,
+  "seg": 20,
+  "script": "arabic"
+ },
+ {
+  "id": "w224",
+  "text": "چیز",
+  "start": 78.18,
+  "end": 78.48,
+  "prob": 0.999,
+  "seg": 20,
+  "script": "arabic"
+ },
+ {
+  "id": "w225",
+  "text": "کو",
+  "start": 78.48,
+  "end": 78.6,
+  "prob": 0.999,
+  "seg": 20,
+  "script": "arabic"
+ },
+ {
+  "id": "w226",
+  "text": "بہت",
+  "start": 78.6,
+  "end": 78.86,
+  "prob": 0.999,
+  "seg": 20,
+  "script": "arabic"
+ },
+ {
+  "id": "w227",
+  "text": "زیادہ",
+  "start": 78.86,
+  "end": 79.08,
+  "prob": 0.998,
+  "seg": 20,
+  "script": "arabic"
+ },
+ {
+  "id": "w228",
+  "text": "ٹائم",
+  "start": 79.08,
+  "end": 79.36,
+  "prob": 0.958,
+  "seg": 20,
+  "script": "arabic"
+ },
+ {
+  "id": "w229",
+  "text": "لگتا",
+  "start": 79.36,
+  "end": 79.68,
+  "prob": 1.0,
+  "seg": 20,
+  "script": "arabic"
+ },
+ {
+  "id": "w230",
+  "text": "ہے",
+  "start": 79.68,
+  "end": 79.82,
+  "prob": 1.0,
+  "seg": 20,
+  "script": "arabic"
+ },
+ {
+  "id": "w231",
+  "text": "اس",
+  "start": 79.82,
+  "end": 80.2,
+  "prob": 0.994,
+  "seg": 21,
+  "script": "arabic"
+ },
+ {
+  "id": "w232",
+  "text": "میں",
+  "start": 80.2,
+  "end": 80.34,
+  "prob": 1.0,
+  "seg": 21,
+  "script": "arabic"
+ },
+ {
+  "id": "w233",
+  "text": "رسک",
+  "start": 80.34,
+  "end": 80.64,
+  "prob": 0.83,
+  "seg": 21,
+  "script": "arabic"
+ },
+ {
+  "id": "w234",
+  "text": "انوالو",
+  "start": 80.64,
+  "end": 80.98,
+  "prob": 0.781,
+  "seg": 21,
+  "script": "arabic"
+ },
+ {
+  "id": "w235",
+  "text": "ہوتا",
+  "start": 80.98,
+  "end": 81.24,
+  "prob": 0.996,
+  "seg": 21,
+  "script": "arabic"
+ },
+ {
+  "id": "w236",
+  "text": "ہے",
+  "start": 81.24,
+  "end": 81.7,
+  "prob": 1.0,
+  "seg": 21,
+  "script": "arabic"
+ },
+ {
+  "id": "w237",
+  "text": "حلال",
+  "start": 82.58,
+  "end": 83.1,
+  "prob": 0.953,
+  "seg": 22,
+  "script": "arabic"
+ },
+ {
+  "id": "w238",
+  "text": "کام",
+  "start": 83.1,
+  "end": 83.36,
+  "prob": 0.999,
+  "seg": 22,
+  "script": "arabic"
+ },
+ {
+  "id": "w239",
+  "text": "میں",
+  "start": 83.36,
+  "end": 83.46,
+  "prob": 0.988,
+  "seg": 22,
+  "script": "arabic"
+ },
+ {
+  "id": "w240",
+  "text": "ویسے",
+  "start": 83.46,
+  "end": 83.78,
+  "prob": 0.998,
+  "seg": 22,
+  "script": "arabic"
+ },
+ {
+  "id": "w241",
+  "text": "بھی",
+  "start": 83.78,
+  "end": 83.98,
+  "prob": 0.999,
+  "seg": 22,
+  "script": "arabic"
+ },
+ {
+  "id": "w242",
+  "text": "ٹائم",
+  "start": 83.98,
+  "end": 84.78,
+  "prob": 0.978,
+  "seg": 23,
+  "script": "arabic"
+ },
+ {
+  "id": "w243",
+  "text": "لگتا",
+  "start": 84.78,
+  "end": 85.1,
+  "prob": 0.999,
+  "seg": 23,
+  "script": "arabic"
+ },
+ {
+  "id": "w244",
+  "text": "ہے",
+  "start": 85.1,
+  "end": 85.2,
+  "prob": 0.999,
+  "seg": 23,
+  "script": "arabic"
+ },
+ {
+  "id": "w245",
+  "text": "حلال",
+  "start": 85.2,
+  "end": 85.64,
+  "prob": 0.992,
+  "seg": 23,
+  "script": "arabic"
+ },
+ {
+  "id": "w246",
+  "text": "کی",
+  "start": 85.64,
+  "end": 85.78,
+  "prob": 0.998,
+  "seg": 23,
+  "script": "arabic"
+ },
+ {
+  "id": "w247",
+  "text": "شان",
+  "start": 85.78,
+  "end": 86.18,
+  "prob": 0.999,
+  "seg": 23,
+  "script": "arabic"
+ },
+ {
+  "id": "w248",
+  "text": "ہے",
+  "start": 86.18,
+  "end": 86.32,
+  "prob": 0.998,
+  "seg": 23,
+  "script": "arabic"
+ },
+ {
+  "id": "w249",
+  "text": "کہ",
+  "start": 86.32,
+  "end": 86.72,
+  "prob": 0.991,
+  "seg": 24,
+  "script": "arabic"
+ },
+ {
+  "id": "w250",
+  "text": "آپ",
+  "start": 86.72,
+  "end": 86.86,
+  "prob": 0.99,
+  "seg": 24,
+  "script": "arabic"
+ },
+ {
+  "id": "w251",
+  "text": "سن",
+  "start": 86.86,
+  "end": 87.04,
+  "prob": 0.902,
+  "seg": 24,
+  "script": "arabic"
+ },
+ {
+  "id": "w252",
+  "text": "ڈاؤنز",
+  "start": 87.04,
+  "end": 87.38,
+  "prob": 0.963,
+  "seg": 24,
+  "script": "arabic"
+ },
+ {
+  "id": "w253",
+  "text": "آتے",
+  "start": 87.38,
+  "end": 87.62,
+  "prob": 1.0,
+  "seg": 24,
+  "script": "arabic"
+ },
+ {
+  "id": "w254",
+  "text": "ہیں",
+  "start": 87.62,
+  "end": 87.76,
+  "prob": 1.0,
+  "seg": 24,
+  "script": "arabic"
+ },
+ {
+  "id": "w255",
+  "text": "تو",
+  "start": 87.76,
+  "end": 88.72,
+  "prob": 0.983,
+  "seg": 25,
+  "script": "arabic"
+ },
+ {
+  "id": "w256",
+  "text": "یہ",
+  "start": 88.72,
+  "end": 88.9,
+  "prob": 0.999,
+  "seg": 25,
+  "script": "arabic"
+ },
+ {
+  "id": "w257",
+  "text": "آپ",
+  "start": 88.9,
+  "end": 89.12,
+  "prob": 0.998,
+  "seg": 25,
+  "script": "arabic"
+ },
+ {
+  "id": "w258",
+  "text": "کا",
+  "start": 89.12,
+  "end": 89.34,
+  "prob": 0.999,
+  "seg": 25,
+  "script": "arabic"
+ },
+ {
+  "id": "w259",
+  "text": "بزنس",
+  "start": 89.34,
+  "end": 89.96,
+  "prob": 0.988,
+  "seg": 25,
+  "script": "arabic"
+ },
+ {
+  "id": "w260",
+  "text": "یہ",
+  "start": 89.96,
+  "end": 90.12,
+  "prob": 0.976,
+  "seg": 26,
+  "script": "arabic"
+ },
+ {
+  "id": "w261",
+  "text": "سب",
+  "start": 90.12,
+  "end": 90.36,
+  "prob": 1.0,
+  "seg": 26,
+  "script": "arabic"
+ },
+ {
+  "id": "w262",
+  "text": "کچھ",
+  "start": 90.36,
+  "end": 90.54,
+  "prob": 1.0,
+  "seg": 26,
+  "script": "arabic"
+ },
+ {
+  "id": "w263",
+  "text": "آپ",
+  "start": 90.54,
+  "end": 90.68,
+  "prob": 0.998,
+  "seg": 26,
+  "script": "arabic"
+ },
+ {
+  "id": "w264",
+  "text": "کی",
+  "start": 90.68,
+  "end": 90.82,
+  "prob": 0.995,
+  "seg": 26,
+  "script": "arabic"
+ },
+ {
+  "id": "w265",
+  "text": "نیتوں",
+  "start": 90.82,
+  "end": 91.14,
+  "prob": 0.996,
+  "seg": 26,
+  "script": "arabic"
+ },
+ {
+  "id": "w266",
+  "text": "پر",
+  "start": 91.14,
+  "end": 91.38,
+  "prob": 1.0,
+  "seg": 26,
+  "script": "arabic"
+ },
+ {
+  "id": "w267",
+  "text": "ڈیپینڈ",
+  "start": 91.38,
+  "end": 92.02,
+  "prob": 0.896,
+  "seg": 27,
+  "script": "arabic"
+ },
+ {
+  "id": "w268",
+  "text": "کرتا",
+  "start": 92.02,
+  "end": 92.22,
+  "prob": 0.992,
+  "seg": 27,
+  "script": "arabic"
+ },
+ {
+  "id": "w269",
+  "text": "ہے",
+  "start": 92.22,
+  "end": 92.26,
+  "prob": 0.984,
+  "seg": 27,
+  "script": "arabic"
+ },
+ {
+  "id": "w270",
+  "text": "آپ",
+  "start": 92.26,
+  "end": 92.38,
+  "prob": 0.924,
+  "seg": 27,
+  "script": "arabic"
+ },
+ {
+  "id": "w271",
+  "text": "کی",
+  "start": 92.38,
+  "end": 92.5,
+  "prob": 0.915,
+  "seg": 27,
+  "script": "arabic"
+ },
+ {
+  "id": "w272",
+  "text": "اپنی",
+  "start": 92.5,
+  "end": 92.9,
+  "prob": 0.969,
+  "seg": 27,
+  "script": "arabic"
+ },
+ {
+  "id": "w273",
+  "text": "نیت",
+  "start": 92.9,
+  "end": 93.14,
+  "prob": 1.0,
+  "seg": 27,
+  "script": "arabic"
+ },
+ {
+  "id": "w274",
+  "text": "اچھی",
+  "start": 93.14,
+  "end": 93.42,
+  "prob": 0.998,
+  "seg": 27,
+  "script": "arabic"
+ },
+ {
+  "id": "w275",
+  "text": "رکھیں",
+  "start": 93.42,
+  "end": 93.72,
+  "prob": 0.998,
+  "seg": 27,
+  "script": "arabic"
+ },
+ {
+  "id": "w276",
+  "text": "ایک",
+  "start": 95.18,
+  "end": 95.7,
+  "prob": 0.981,
+  "seg": 28,
+  "script": "arabic"
+ },
+ {
+  "id": "w277",
+  "text": "پروسس",
+  "start": 95.7,
+  "end": 96.22,
+  "prob": 0.967,
+  "seg": 28,
+  "script": "arabic"
+ },
+ {
+  "id": "w278",
+  "text": "کو",
+  "start": 96.22,
+  "end": 96.36,
+  "prob": 0.955,
+  "seg": 28,
+  "script": "arabic"
+ },
+ {
+  "id": "w279",
+  "text": "فالو",
+  "start": 96.36,
+  "end": 96.62,
+  "prob": 0.985,
+  "seg": 28,
+  "script": "arabic"
+ },
+ {
+  "id": "w280",
+  "text": "کریں",
+  "start": 96.62,
+  "end": 96.9,
+  "prob": 0.999,
+  "seg": 28,
+  "script": "arabic"
+ },
+ {
+  "id": "w281",
+  "text": "اور",
+  "start": 96.9,
+  "end": 97.62,
+  "prob": 0.998,
+  "seg": 29,
+  "script": "arabic"
+ },
+ {
+  "id": "w282",
+  "text": "تھوڑا",
+  "start": 99.0,
+  "end": 99.52,
+  "prob": 0.992,
+  "seg": 30,
+  "script": "arabic"
+ },
+ {
+  "id": "w283",
+  "text": "سا",
+  "start": 99.52,
+  "end": 99.66,
+  "prob": 0.998,
+  "seg": 30,
+  "script": "arabic"
+ },
+ {
+  "id": "w284",
+  "text": "تحمل",
+  "start": 99.66,
+  "end": 100.02,
+  "prob": 0.994,
+  "seg": 30,
+  "script": "arabic"
+ },
+ {
+  "id": "w285",
+  "text": "رکھیں",
+  "start": 100.02,
+  "end": 100.34,
+  "prob": 0.996,
+  "seg": 30,
+  "script": "arabic"
+ },
+ {
+  "id": "w286",
+  "text": "تاکہ",
+  "start": 100.34,
+  "end": 100.98,
+  "prob": 0.992,
+  "seg": 31,
+  "script": "arabic"
+ },
+ {
+  "id": "w287",
+  "text": "آپ",
+  "start": 100.98,
+  "end": 101.14,
+  "prob": 1.0,
+  "seg": 31,
+  "script": "arabic"
+ },
+ {
+  "id": "w288",
+  "text": "کا",
+  "start": 101.14,
+  "end": 101.24,
+  "prob": 1.0,
+  "seg": 31,
+  "script": "arabic"
+ },
+ {
+  "id": "w289",
+  "text": "بزنس",
+  "start": 101.24,
+  "end": 101.6,
+  "prob": 1.0,
+  "seg": 31,
+  "script": "arabic"
+ },
+ {
+  "id": "w290",
+  "text": "گرو",
+  "start": 101.6,
+  "end": 101.8,
+  "prob": 0.967,
+  "seg": 31,
+  "script": "arabic"
+ },
+ {
+  "id": "w291",
+  "text": "کر",
+  "start": 101.8,
+  "end": 101.96,
+  "prob": 0.523,
+  "seg": 31,
+  "script": "arabic"
+ },
+ {
+  "id": "w292",
+  "text": "سکے",
+  "start": 101.96,
+  "end": 102.26,
+  "prob": 0.946,
+  "seg": 31,
+  "script": "arabic"
+ },
+ {
+  "id": "w293",
+  "text": "آپ",
+  "start": 102.26,
+  "end": 102.94,
+  "prob": 0.996,
+  "seg": 32,
+  "script": "arabic"
+ },
+ {
+  "id": "w294",
+  "text": "گرو",
+  "start": 102.94,
+  "end": 103.2,
+  "prob": 0.999,
+  "seg": 32,
+  "script": "arabic"
+ },
+ {
+  "id": "w295",
+  "text": "کرتے",
+  "start": 103.2,
+  "end": 103.58,
+  "prob": 1.0,
+  "seg": 32,
+  "script": "arabic"
+ },
+ {
+  "id": "w296",
+  "text": "ہیں",
+  "start": 103.58,
+  "end": 103.74,
+  "prob": 1.0,
+  "seg": 32,
+  "script": "arabic"
+ },
+ {
+  "id": "w297",
+  "text": "تو",
+  "start": 103.74,
+  "end": 104.28,
+  "prob": 0.999,
+  "seg": 33,
+  "script": "arabic"
+ },
+ {
+  "id": "w298",
+  "text": "ہی",
+  "start": 104.28,
+  "end": 104.54,
+  "prob": 0.999,
+  "seg": 33,
+  "script": "arabic"
+ },
+ {
+  "id": "w299",
+  "text": "ہماری",
+  "start": 104.54,
+  "end": 105.06,
+  "prob": 0.999,
+  "seg": 33,
+  "script": "arabic"
+ },
+ {
+  "id": "w300",
+  "text": "جیسی",
+  "start": 105.06,
+  "end": 105.34,
+  "prob": 0.992,
+  "seg": 33,
+  "script": "arabic"
+ },
+ {
+  "id": "w301",
+  "text": "مارکٹنگ",
+  "start": 105.34,
+  "end": 105.84,
+  "prob": 0.942,
+  "seg": 33,
+  "script": "arabic"
+ },
+ {
+  "id": "w302",
+  "text": "ایجنسیز",
+  "start": 105.84,
+  "end": 106.36,
+  "prob": 0.934,
+  "seg": 33,
+  "script": "arabic"
+ },
+ {
+  "id": "w303",
+  "text": "یا",
+  "start": 106.36,
+  "end": 107.38,
+  "prob": 0.979,
+  "seg": 34,
+  "script": "arabic"
+ },
+ {
+  "id": "w304",
+  "text": "جن",
+  "start": 107.38,
+  "end": 108.22,
+  "prob": 0.986,
+  "seg": 34,
+  "script": "arabic"
+ },
+ {
+  "id": "w305",
+  "text": "کو",
+  "start": 108.22,
+  "end": 108.72,
+  "prob": 0.994,
+  "seg": 34,
+  "script": "arabic"
+ },
+ {
+  "id": "w306",
+  "text": "آپ",
+  "start": 108.72,
+  "end": 108.84,
+  "prob": 1.0,
+  "seg": 34,
+  "script": "arabic"
+ },
+ {
+  "id": "w307",
+  "text": "نے",
+  "start": 108.84,
+  "end": 108.92,
+  "prob": 1.0,
+  "seg": 34,
+  "script": "arabic"
+ },
+ {
+  "id": "w308",
+  "text": "ہائر",
+  "start": 108.92,
+  "end": 109.16,
+  "prob": 0.976,
+  "seg": 35,
+  "script": "arabic"
+ },
+ {
+  "id": "w309",
+  "text": "کیا",
+  "start": 109.16,
+  "end": 109.38,
+  "prob": 0.992,
+  "seg": 35,
+  "script": "arabic"
+ },
+ {
+  "id": "w310",
+  "text": "وہ",
+  "start": 109.38,
+  "end": 109.48,
+  "prob": 0.959,
+  "seg": 35,
+  "script": "arabic"
+ },
+ {
+  "id": "w311",
+  "text": "گرو",
+  "start": 109.48,
+  "end": 109.72,
+  "prob": 0.996,
+  "seg": 35,
+  "script": "arabic"
+ },
+ {
+  "id": "w312",
+  "text": "کرتے",
+  "start": 109.72,
+  "end": 110.04,
+  "prob": 1.0,
+  "seg": 35,
+  "script": "arabic"
+ },
+ {
+  "id": "w313",
+  "text": "ہیں",
+  "start": 110.04,
+  "end": 110.14,
+  "prob": 1.0,
+  "seg": 35,
+  "script": "arabic"
+ },
+ {
+  "id": "w314",
+  "text": "یا",
+  "start": 110.14,
+  "end": 110.64,
+  "prob": 0.983,
+  "seg": 36,
+  "script": "arabic"
+ },
+ {
+  "id": "w315",
+  "text": "آپ",
+  "start": 110.64,
+  "end": 110.76,
+  "prob": 0.989,
+  "seg": 36,
+  "script": "arabic"
+ },
+ {
+  "id": "w316",
+  "text": "کے",
+  "start": 110.76,
+  "end": 110.96,
+  "prob": 0.993,
+  "seg": 36,
+  "script": "arabic"
+ },
+ {
+  "id": "w317",
+  "text": "employees",
+  "start": 110.96,
+  "end": 111.52,
+  "prob": 0.626,
+  "seg": 36,
+  "script": "latin"
+ },
+ {
+  "id": "w318",
+  "text": "grow",
+  "start": 111.52,
+  "end": 111.72,
+  "prob": 0.927,
+  "seg": 36,
+  "script": "latin"
+ },
+ {
+  "id": "w319",
+  "text": "کرتے",
+  "start": 111.72,
+  "end": 112.08,
+  "prob": 0.999,
+  "seg": 36,
+  "script": "arabic"
+ },
+ {
+  "id": "w320",
+  "text": "ہیں",
+  "start": 112.08,
+  "end": 112.18,
+  "prob": 0.98,
+  "seg": 36,
+  "script": "arabic"
+ },
+ {
+  "id": "w321",
+  "text": "تو",
+  "start": 112.18,
+  "end": 112.82,
+  "prob": 0.991,
+  "seg": 37,
+  "script": "arabic"
+ },
+ {
+  "id": "w322",
+  "text": "thank",
+  "start": 113.44,
+  "end": 113.98,
+  "prob": 0.743,
+  "seg": 38,
+  "script": "latin"
+ },
+ {
+  "id": "w323",
+  "text": "you",
+  "start": 113.98,
+  "end": 114.14,
+  "prob": 0.999,
+  "seg": 38,
+  "script": "latin"
+ },
+ {
+  "id": "w324",
+  "text": "very",
+  "start": 114.14,
+  "end": 114.64,
+  "prob": 0.859,
+  "seg": 38,
+  "script": "latin"
+ },
+ {
+  "id": "w325",
+  "text": "much",
+  "start": 114.64,
+  "end": 114.96,
+  "prob": 1.0,
+  "seg": 38,
+  "script": "latin"
+ },
+ {
+  "id": "w326",
+  "text": "hope",
+  "start": 114.96,
+  "end": 115.54,
+  "prob": 0.899,
+  "seg": 39,
+  "script": "latin"
+ },
+ {
+  "id": "w327",
+  "text": "آپ",
+  "start": 115.54,
+  "end": 115.82,
+  "prob": 0.997,
+  "seg": 39,
+  "script": "arabic"
+ },
+ {
+  "id": "w328",
+  "text": "کو",
+  "start": 115.82,
+  "end": 116.08,
+  "prob": 0.999,
+  "seg": 39,
+  "script": "arabic"
+ },
+ {
+  "id": "w329",
+  "text": "یہ",
+  "start": 116.08,
+  "end": 116.34,
+  "prob": 1.0,
+  "seg": 39,
+  "script": "arabic"
+ },
+ {
+  "id": "w330",
+  "text": "چیز",
+  "start": 116.34,
+  "end": 116.58,
+  "prob": 0.998,
+  "seg": 39,
+  "script": "arabic"
+ },
+ {
+  "id": "w331",
+  "text": "سمجھ",
+  "start": 116.58,
+  "end": 116.88,
+  "prob": 0.998,
+  "seg": 39,
+  "script": "arabic"
+ },
+ {
+  "id": "w332",
+  "text": "آگئی",
+  "start": 116.88,
+  "end": 117.12,
+  "prob": 0.89,
+  "seg": 39,
+  "script": "arabic"
+ },
+ {
+  "id": "w333",
+  "text": "ہوگی",
+  "start": 117.12,
+  "end": 117.82,
+  "prob": 0.997,
+  "seg": 39,
+  "script": "arabic"
+ },
+ {
+  "id": "w334",
+  "text": "thank",
+  "start": 118.4,
+  "end": 118.94,
+  "prob": 0.893,
+  "seg": 40,
+  "script": "latin"
+ },
+ {
+  "id": "w335",
+  "text": "you",
+  "start": 118.94,
+  "end": 119.1,
+  "prob": 1.0,
+  "seg": 40,
+  "script": "latin"
+ },
+ {
+  "id": "w336",
+  "text": "so",
+  "start": 119.1,
+  "end": 119.22,
+  "prob": 1.0,
+  "seg": 40,
+  "script": "latin"
+ },
+ {
+  "id": "w337",
+  "text": "much",
+  "start": 119.22,
+  "end": 119.46,
+  "prob": 1.0,
+  "seg": 40,
+  "script": "latin"
+ }
+]

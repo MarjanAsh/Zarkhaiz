@@ -6,6 +6,8 @@ and a Google AI Studio (Gemini TTS) voiceover in Urdu.
 
 360 + lip-sync test clip (2026-11-19): `turn360/out/zarkhaiz_turn360_v002.mp4`, see `turn360/README.md`.
 
+E-commerce advice reel (2026-11-26, pre-production, waiting for approval): `ecommerce-reel/`, see `ecommerce-reel/README.md`.
+
 Final files: `outputdm-reel/out/outputdm_founder_reel_v020.mp4` (1080x1920, 60 fps, 48 kHz: the acting system from `mascot/anim`: lip-sync generated from the voice, 29 expressions, 17 new arm gestures, head and body acting, all chosen by `mascot/anim/tools/director.py` from the script and the real word times; QA: `outputdm-reel/qa/v020/qa.md`). v019 to v012 kept.
 
 ## Script (Roman Urdu captions; spoken from Urdu script for natural pronunciation)

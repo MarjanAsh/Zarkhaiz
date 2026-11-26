@@ -1,0 +1,183 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "fit": "cover",
+ "segments": [
+  {
+   "id": "A1",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 142.5,
+   "src_out": 145.3,
+   "why": "HOOK: three rapid questions (moved to the front)"
+  },
+  {
+   "id": "A2",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 147.3,
+   "src_out": 150.95,
+   "why": "HOOK: a week, no order / the answer (pause 146.5-147.3 and 'itne din ho gaye hain' removed)"
+  },
+  {
+   "id": "B1",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 40.48,
+   "src_out": 42.22,
+   "why": "CREDIBILITY: second, cleaner take (moved up; take 1 at 34.8-38.5 removed)"
+  },
+  {
+   "id": "B2",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 42.52,
+   "src_out": 46.66,
+   "why": "CREDIBILITY: 0.3 s pause removed"
+  },
+  {
+   "id": "C1",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 112.74,
+   "src_out": 113.97,
+   "why": "TURN: patience (sabr)"
+  },
+  {
+   "id": "C2",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 114.55,
+   "src_out": 118.76,
+   "why": "TURN: 0.6 s pause removed"
+  },
+  {
+   "id": "C3a",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 118.98,
+   "src_out": 120.18,
+   "why": "TURN: 0.25 s pause removed"
+  },
+  {
+   "id": "C3b",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 121.54,
+   "src_out": 121.86,
+   "why": "TURN: 'ya ise stand lete hue' removed (check in preview)"
+  },
+  {
+   "id": "D1",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 172.2,
+   "src_out": 173.8,
+   "why": "TRUTH: day one"
+  },
+  {
+   "id": "D2",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 174.28,
+   "src_out": 175.9,
+   "why": "TRUTH: week, month (0.5 s pause removed)"
+  },
+  {
+   "id": "D3",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 177.64,
+   "src_out": 178.56,
+   "why": "TRUTH: 'pehle do mahine hi' removed"
+  },
+  {
+   "id": "E1",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 179.08,
+   "src_out": 182.62,
+   "why": "TRUTH: time, process"
+  },
+  {
+   "id": "F1",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 185.8,
+   "src_out": 189.12,
+   "why": "NO MAGIC: magic lamp"
+  },
+  {
+   "id": "F2",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 191.94,
+   "src_out": 194.48,
+   "why": "NO MAGIC: hired an agency ('ke aap ne aap ne' stumble removed)"
+  },
+  {
+   "id": "F3",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 207.36,
+   "src_out": 212.95,
+   "why": "NO MAGIC: customer from home (salary-range ramble 194.5-207.3 removed)"
+  },
+  {
+   "id": "G1",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 224.05,
+   "src_out": 225.12,
+   "why": "PROCESS: SEO"
+  },
+  {
+   "id": "G2",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 234.12,
+   "src_out": 235.2,
+   "why": "PROCESS: search (first try 'search engine' 226.5-233.8 removed)"
+  },
+  {
+   "id": "G3",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 240.88,
+   "src_out": 243.76,
+   "why": "PROCESS: ChatGPT (two retakes removed)"
+  },
+  {
+   "id": "H1",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 277.1,
+   "src_out": 280.88,
+   "why": "PUNCHLINE: if they had magic"
+  },
+  {
+   "id": "H2",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 281.44,
+   "src_out": 284.78,
+   "why": "PUNCHLINE: they'd start their own business"
+  },
+  {
+   "id": "I1",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 92.26,
+   "src_out": 93.8,
+   "why": "CLOSE: intention"
+  },
+  {
+   "id": "I2",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 95.1,
+   "src_out": 96.95,
+   "why": "CLOSE: process"
+  },
+  {
+   "id": "I2b",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 97.22,
+   "src_out": 97.74,
+   "why": "CLOSE: 'aur'"
+  },
+  {
+   "id": "I3",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 98.76,
+   "src_out": 100.32,
+   "why": "CLOSE: patience (tahammul)"
+  },
+  {
+   "id": "I4",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 100.78,
+   "src_out": 102.3,
+   "why": "CLOSE: so your business grows"
+  }
+ ]
+}

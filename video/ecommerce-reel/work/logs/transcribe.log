@@ -1,0 +1,20 @@
+Detected language: Hindi
+  0%|          | 0/11994 [00:00<?, ?frames/s] 15%|█▍        | 1774/11994 [00:24<02:21, 72.45frames/s] 15%|█▍        | 1774/11994 [00:40<02:21, 72.45frames/s] 27%|██▋       | 3274/11994 [00:43<01:53, 76.83frames/s] 43%|████▎     | 5158/11994 [00:46<00:51, 131.63frames/s] 43%|████▎     | 5158/11994 [01:00<00:51, 131.63frames/s] 50%|████▉     | 5994/11994 [01:05<01:06, 90.48frames/s]  50%|████▉     | 5994/11994 [01:05<01:05, 91.68frames/s]
+{
+ "input": "work/transcripts/clip01_CCA9FE87.wav",
+ "model": "small",
+ "language_requested": "auto",
+ "language_detected": "hi",
+ "words": 134,
+ "flagged": 28,
+ "scripts": {
+  "devanagari": 116,
+  "latin": 17,
+  "none": 1
+ },
+ "final_silence_start": null,
+ "out_dir": "work/transcripts"
+}
+Detected language: Hindi
+  0%|          | 0/30003 [00:00<?, ?frames/s]  9%|▉         | 2700/30003 [00:47<07:59, 56.95frames/s]  9%|▉         | 2700/30003 [01:00<07:59, 56.95frames/s] 18%|█▊        | 5304/30003 [01:04<04:37, 88.85frames/s] 28%|██▊       | 8286/30003 [01:17<02:48, 128.68frames/s]/Users/zarkhaiz/.local/share/uv/python/cpython-3.11.18-macos-aarch64-none/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
