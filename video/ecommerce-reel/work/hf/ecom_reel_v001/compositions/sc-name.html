@@ -1,0 +1,41 @@
+<template>
+<style>
+#root{position:absolute;inset:0;pointer-events:none;font-family:"Montserrat";color:#F5F3EE}
+.glass{position:absolute;background:rgba(14,15,16,.62);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+  border:1.5px solid rgba(245,243,238,.14);border-radius:30px;box-shadow:0 18px 60px rgba(0,0,0,.35)}
+.lime{color:#E5F25C}
+.serif{font-family:"Playfair Display";font-style:italic;font-weight:800}
+.backdrop{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.card{position:absolute;left:160px;top:176px;width:760px;height:1013px;border-radius:30px;overflow:hidden;
+  box-shadow:0 40px 120px rgba(0,0,0,.55),0 0 0 1.5px rgba(229,242,92,.35);background:#1b1a18}
+.card .ph{position:absolute;left:0;top:0;width:760px;height:1013px;object-fit:cover}
+.card .shadeT{position:absolute;left:0;top:0;width:760px;height:520px;background:linear-gradient(180deg,rgba(8,8,9,.82) 0%,rgba(8,8,9,.45) 55%,rgba(8,8,9,0) 100%)}
+.card .shadeB{position:absolute;left:0;bottom:0;width:760px;height:360px;background:linear-gradient(0deg,rgba(8,8,9,.55),rgba(8,8,9,0))}
+.card .person{position:absolute;left:50%;bottom:-6px;width:640px;margin-left:-320px;filter:drop-shadow(0 0 22px rgba(255,170,90,.28)) drop-shadow(0 20px 40px rgba(0,0,0,.45))}
+.card .label{position:absolute;right:38px;top:40px;font-size:28px;font-weight:600;letter-spacing:.08em;color:rgba(245,243,238,.82)}
+.card .hl{position:absolute;left:44px;top:92px;width:640px;font-family:"Playfair Display";font-style:italic;font-weight:800;
+  font-size:84px;line-height:.98;color:#E5F25C;text-shadow:0 4px 24px rgba(0,0,0,.4)}
+.card .sub{position:absolute;left:46px;top:276px;width:600px;font-size:30px;font-weight:600;line-height:1.3;color:rgba(245,243,238,.92)}
+</style>
+<div id="root" data-composition-id="sc-name" data-width="1080" data-height="1920">
+<div class="glass" id="nm" style="left:70px;top:200px;width:620px;height:210px;border-radius:26px">
+  <div id="nm-k" style="position:absolute;left:36px;top:30px;font-size:28px;font-weight:700;letter-spacing:.16em;color:#E5F25C">FOUNDER · OUTPUTDM</div>
+  <div id="nm-n" style="position:absolute;left:34px;top:66px;font-size:66px;font-weight:900;letter-spacing:-.01em">Zarkhaiz</div>
+  <div id="nm-h" style="position:absolute;left:36px;top:148px;font-size:30px;font-weight:600;color:rgba(245,243,238,.8)">@Zarkhaizofficial</div>
+  <div id="nm-bar" style="position:absolute;left:0;top:28px;width:6px;height:154px;background:#E5F25C;border-radius:3px;transform-origin:50% 0%"></div>
+</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+
+tl.fromTo("#nm",{x:-80,opacity:0},{x:0,opacity:1,duration:0.4,ease:"expo.out"},0.05);
+tl.fromTo("#nm-bar",{scaleY:0},{scaleY:1,duration:0.35,ease:"power3.out"},0.1);
+tl.fromTo("#nm-k",{opacity:0,x:-14},{opacity:1,x:0,duration:0.25},0.18);
+tl.fromTo("#nm-n",{opacity:0,y:14},{opacity:1,y:0,duration:0.3,ease:"power3.out"},0.24);
+tl.fromTo("#nm-h",{opacity:0},{opacity:1,duration:0.25},0.36);
+tl.to("#nm",{x:-60,opacity:0,duration:0.22,ease:"power2.in"},1.897);
+
+tl.to({},{duration:2.137},0);
+window.__timelines["sc-name"] = tl;
+</script>
+</template>

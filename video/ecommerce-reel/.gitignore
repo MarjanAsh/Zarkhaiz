@@ -17,3 +17,14 @@ work/previews/
 work/analysis/footage/
 work/analysis/reference/
 work/analysis/ref_frames/
+# cutouts of the speaker, project copies of media, render artefacts and snapshots stay local
+assets/broll/cut_*.png
+work/analysis/cutouts/
+work/analysis/music/
+work/hf/*/assets/
+work/hf/*/.hyperframes/
+work/hf/*/renders/
+work/hf/*/node_modules/
+# QA frame grabs are stills of the footage: local only
+work/logs/qa/**/*.jpg
+work/logs/qa/**/*.png

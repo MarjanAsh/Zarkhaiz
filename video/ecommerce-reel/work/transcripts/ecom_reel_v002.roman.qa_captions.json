@@ -1,0 +1,386 @@
+[
+ {
+  "id": "g0",
+  "start": 0.1,
+  "end": 0.78,
+  "text": "Client kyun nahi aa raha?"
+ },
+ {
+  "id": "g1",
+  "start": 0.78,
+  "end": 1.08,
+  "text": "Is ke baad"
+ },
+ {
+  "id": "g2",
+  "start": 1.08,
+  "end": 1.72,
+  "text": "bik kyun nahi raha?"
+ },
+ {
+  "id": "g3",
+  "start": 1.72,
+  "end": 2.92,
+  "text": "Bhai, KAB BIKEGA?"
+ },
+ {
+  "id": "g4",
+  "start": 2.92,
+  "end": 3.68,
+  "text": "Hafta ho gaya hai,"
+ },
+ {
+  "id": "g5",
+  "start": 3.68,
+  "end": 4.52,
+  "text": "ek bhi ORDER nahi aaya"
+ },
+ {
+  "id": "g6",
+  "start": 4.52,
+  "end": 5.4,
+  "text": "Hafte mein bhai"
+ },
+ {
+  "id": "g7",
+  "start": 5.4,
+  "end": 6.567,
+  "text": "KOI ORDER NAHI AATA"
+ },
+ {
+  "id": "g8",
+  "start": 6.567,
+  "end": 8.2,
+  "text": "E-commerce BUSINESS OWNER"
+ },
+ {
+  "id": "g9",
+  "start": 8.2,
+  "end": 8.587,
+  "text": "main aap ko"
+ },
+ {
+  "id": "g10",
+  "start": 8.587,
+  "end": 10.087,
+  "text": "yeh cheez bata raha hoon"
+ },
+ {
+  "id": "g11",
+  "start": 10.087,
+  "end": 10.807,
+  "text": "ke hamari"
+ },
+ {
+  "id": "g12",
+  "start": 10.807,
+  "end": 12.42,
+  "text": "MARKETING AGENCY hai"
+ },
+ {
+  "id": "g13",
+  "start": 12.42,
+  "end": 13.0,
+  "text": "Is ke liye"
+ },
+ {
+  "id": "g14",
+  "start": 13.0,
+  "end": 13.567,
+  "text": "SABR"
+ },
+ {
+  "id": "g15",
+  "start": 13.567,
+  "end": 14.413,
+  "text": "utna hi lagta hai"
+ },
+ {
+  "id": "g16",
+  "start": 14.413,
+  "end": 16.353,
+  "text": "jitna ek"
+ },
+ {
+  "id": "g17",
+  "start": 16.353,
+  "end": 17.8,
+  "text": "new business ko"
+ },
+ {
+  "id": "g18",
+  "start": 17.8,
+  "end": 19.047,
+  "text": "grow karte hue"
+ },
+ {
+  "id": "g19",
+  "start": 19.047,
+  "end": 19.333,
+  "text": "lagta hai."
+ },
+ {
+  "id": "g20",
+  "start": 19.333,
+  "end": 20.213,
+  "text": "Bikna shuru ho jaye"
+ },
+ {
+  "id": "g21",
+  "start": 20.213,
+  "end": 20.933,
+  "text": "pehle DIN hi,"
+ },
+ {
+  "id": "g22",
+  "start": 20.933,
+  "end": 21.667,
+  "text": "pehle HAFTE hi,"
+ },
+ {
+  "id": "g23",
+  "start": 21.667,
+  "end": 22.567,
+  "text": "pehle MAHINE hi,"
+ },
+ {
+  "id": "g24",
+  "start": 22.567,
+  "end": 23.573,
+  "text": "ZAROORI NAHI HAI"
+ },
+ {
+  "id": "g25",
+  "start": 23.573,
+  "end": 24.633,
+  "text": "Time lagta hai."
+ },
+ {
+  "id": "g26",
+  "start": 24.633,
+  "end": 26.253,
+  "text": "Yeh ek poora"
+ },
+ {
+  "id": "g27",
+  "start": 26.253,
+  "end": 27.147,
+  "text": "PROCESS hota hai"
+ },
+ {
+  "id": "g28",
+  "start": 27.147,
+  "end": 28.107,
+  "text": "Aisa kabhi bhi"
+ },
+ {
+  "id": "g29",
+  "start": 28.107,
+  "end": 28.447,
+  "text": "koi bhi"
+ },
+ {
+  "id": "g30",
+  "start": 28.447,
+  "end": 29.207,
+  "text": "JAADU KA CHIRAGH"
+ },
+ {
+  "id": "g31",
+  "start": 29.207,
+  "end": 29.807,
+  "text": "kisi ke paas"
+ },
+ {
+  "id": "g32",
+  "start": 29.807,
+  "end": 30.427,
+  "text": "nahi hota."
+ },
+ {
+  "id": "g33",
+  "start": 30.427,
+  "end": 32.007,
+  "text": "Agar kisi AGENCY ko"
+ },
+ {
+  "id": "g34",
+  "start": 32.007,
+  "end": 32.947,
+  "text": "hire kar liya,"
+ },
+ {
+  "id": "g35",
+  "start": 32.947,
+  "end": 34.107,
+  "text": "to is ka matlab"
+ },
+ {
+  "id": "g36",
+  "start": 34.107,
+  "end": 34.887,
+  "text": "yeh nahi hai ke"
+ },
+ {
+  "id": "g37",
+  "start": 34.887,
+  "end": 36.227,
+  "text": "woh DOOSRE DIN"
+ },
+ {
+  "id": "g38",
+  "start": 36.227,
+  "end": 37.167,
+  "text": "customer ko"
+ },
+ {
+  "id": "g39",
+  "start": 37.167,
+  "end": 37.867,
+  "text": "GHAR SE PAKAR KE"
+ },
+ {
+  "id": "g40",
+  "start": 37.867,
+  "end": 38.5,
+  "text": "le aayega!"
+ },
+ {
+  "id": "g41",
+  "start": 38.5,
+  "end": 39.567,
+  "text": "SEO karni hai,"
+ },
+ {
+  "id": "g42",
+  "start": 39.567,
+  "end": 40.093,
+  "text": "aap SEARCH"
+ },
+ {
+  "id": "g43",
+  "start": 40.093,
+  "end": 40.633,
+  "text": "mein bhi aayein,"
+ },
+ {
+  "id": "g44",
+  "start": 40.633,
+  "end": 41.447,
+  "text": "CHATGPT bhi"
+ },
+ {
+  "id": "g45",
+  "start": 41.447,
+  "end": 42.807,
+  "text": "aap ko suggestions"
+ },
+ {
+  "id": "g46",
+  "start": 42.807,
+  "end": 43.533,
+  "text": "mein de raha ho."
+ },
+ {
+  "id": "g47",
+  "start": 43.533,
+  "end": 44.233,
+  "text": "Agar us ke paas"
+ },
+ {
+  "id": "g48",
+  "start": 44.233,
+  "end": 45.393,
+  "text": "itna hi aisa koi"
+ },
+ {
+  "id": "g49",
+  "start": 45.393,
+  "end": 45.813,
+  "text": "JAADU hota,"
+ },
+ {
+  "id": "g50",
+  "start": 45.813,
+  "end": 46.513,
+  "text": "to woh aap ke paas"
+ },
+ {
+  "id": "g51",
+  "start": 46.513,
+  "end": 47.367,
+  "text": "EK MAHINA aata,"
+ },
+ {
+  "id": "g52",
+  "start": 47.367,
+  "end": 48.747,
+  "text": "aap se PAISE leta,"
+ },
+ {
+  "id": "g53",
+  "start": 48.747,
+  "end": 49.367,
+  "text": "aur agle mahine"
+ },
+ {
+  "id": "g54",
+  "start": 49.367,
+  "end": 49.887,
+  "text": "APNA BUSINESS"
+ },
+ {
+  "id": "g55",
+  "start": 49.887,
+  "end": 50.633,
+  "text": "shuru kar leta!"
+ },
+ {
+  "id": "g56",
+  "start": 50.633,
+  "end": 51.267,
+  "text": "Aap ki apni"
+ },
+ {
+  "id": "g57",
+  "start": 51.267,
+  "end": 52.247,
+  "text": "NIYYAT achhi rakhein,"
+ },
+ {
+  "id": "g58",
+  "start": 52.247,
+  "end": 53.427,
+  "text": "ek PROCESS ko"
+ },
+ {
+  "id": "g59",
+  "start": 53.427,
+  "end": 54.0,
+  "text": "follow karein,"
+ },
+ {
+  "id": "g60",
+  "start": 54.0,
+  "end": 55.393,
+  "text": "aur thora sa"
+ },
+ {
+  "id": "g61",
+  "start": 55.393,
+  "end": 56.067,
+  "text": "TAHAMMUL rakhein,"
+ },
+ {
+  "id": "g62",
+  "start": 56.067,
+  "end": 56.9,
+  "text": "taake aap ka business"
+ },
+ {
+  "id": "g63",
+  "start": 56.9,
+  "end": 57.55,
+  "text": "GROW kar sake."
+ }
+]

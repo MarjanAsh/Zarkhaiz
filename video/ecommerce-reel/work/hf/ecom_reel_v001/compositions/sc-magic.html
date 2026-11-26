@@ -1,0 +1,42 @@
+<template>
+<style>
+#root{position:absolute;inset:0;pointer-events:none;font-family:"Montserrat";color:#F5F3EE}
+.glass{position:absolute;background:rgba(14,15,16,.62);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+  border:1.5px solid rgba(245,243,238,.14);border-radius:30px;box-shadow:0 18px 60px rgba(0,0,0,.35)}
+.lime{color:#E5F25C}
+.serif{font-family:"Playfair Display";font-style:italic;font-weight:800}
+.backdrop{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.card{position:absolute;left:160px;top:176px;width:760px;height:1013px;border-radius:30px;overflow:hidden;
+  box-shadow:0 40px 120px rgba(0,0,0,.55),0 0 0 1.5px rgba(229,242,92,.35);background:#1b1a18}
+.card .ph{position:absolute;left:0;top:0;width:760px;height:1013px;object-fit:cover}
+.card .shadeT{position:absolute;left:0;top:0;width:760px;height:520px;background:linear-gradient(180deg,rgba(8,8,9,.82) 0%,rgba(8,8,9,.45) 55%,rgba(8,8,9,0) 100%)}
+.card .shadeB{position:absolute;left:0;bottom:0;width:760px;height:360px;background:linear-gradient(0deg,rgba(8,8,9,.55),rgba(8,8,9,0))}
+.card .person{position:absolute;left:50%;bottom:-6px;width:640px;margin-left:-320px;filter:drop-shadow(0 0 22px rgba(255,170,90,.28)) drop-shadow(0 20px 40px rgba(0,0,0,.45))}
+.card .label{position:absolute;right:38px;top:40px;font-size:28px;font-weight:600;letter-spacing:.08em;color:rgba(245,243,238,.82)}
+.card .hl{position:absolute;left:44px;top:92px;width:640px;font-family:"Playfair Display";font-style:italic;font-weight:800;
+  font-size:84px;line-height:.98;color:#E5F25C;text-shadow:0 4px 24px rgba(0,0,0,.4)}
+.card .sub{position:absolute;left:46px;top:276px;width:600px;font-size:30px;font-weight:600;line-height:1.3;color:rgba(245,243,238,.92)}
+</style>
+<div id="root" data-composition-id="sc-magic" data-width="1080" data-height="1920">
+<svg id="mg-lamp" style="position:absolute;left:390px;top:180px" width="300" height="220" viewBox="0 0 300 220" fill="none" stroke="#E5F25C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 150 Q60 112 120 112 L190 112 Q228 112 252 86 Q268 70 290 74 Q270 90 262 112 Q248 150 200 160 L90 160 Q56 160 40 150 Z"/>
+<path d="M120 112 Q126 84 150 80 Q174 84 178 112"/><path d="M150 80 L150 66"/><path d="M80 160 L72 186 L212 186 L204 160"/>
+<path d="M40 150 Q14 140 18 116 Q22 98 44 104"/></svg><svg class="star" id="mg-s0" style="position:absolute;left:640px;top:160px" width="34" height="34" viewBox="0 0 20 20"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8 Z" fill="#E5F25C"/></svg><svg class="star" id="mg-s1" style="position:absolute;left:700px;top:230px" width="22" height="22" viewBox="0 0 20 20"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8 Z" fill="#E5F25C"/></svg><svg class="star" id="mg-s2" style="position:absolute;left:610px;top:120px" width="18" height="18" viewBox="0 0 20 20"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8 Z" fill="#E5F25C"/></svg><svg class="star" id="mg-s3" style="position:absolute;left:730px;top:150px" width="26" height="26" viewBox="0 0 20 20"><path d="M10 0 L12.2 7.8 L20 10 L12.2 12.2 L10 20 L7.8 12.2 L0 10 L7.8 7.8 Z" fill="#E5F25C"/></svg><div id="mg-x" style="position:absolute;left:380px;top:282px;width:330px;height:12px;border-radius:6px;background:#ff5b4a;transform:rotate(-16deg);transform-origin:0% 50%"></div><div class="glass" id="mg-ag" style="left:240px;top:250px;width:600px;height:130px;border-radius:65px;display:flex;align-items:center;justify-content:center;gap:20px">
+<span style="font-size:46px;font-weight:800">Agency hired</span><span style="width:60px;height:60px;border-radius:50%;background:#E5F25C;display:flex;align-items:center;justify-content:center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0E0F10" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 L9.5 18 L20 6"/></svg></span></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+
+tl.fromTo("#mg-lamp",{opacity:0,y:30,scale:.85},{opacity:1,y:0,scale:1,duration:0.4,ease:"back.out(1.8)"},1.327);
+tl.fromTo(".star",{opacity:0,scale:0,rotation:-40},{opacity:1,scale:1,rotation:0,duration:0.3,stagger:0.08,ease:"back.out(3)"},1.477);
+tl.to(".star",{opacity:0,scale:.2,y:40,duration:0.35,stagger:0.05,ease:"power2.in"},2.837);
+tl.fromTo("#mg-x",{scaleX:0,opacity:1},{scaleX:1,duration:0.25,ease:"power3.out"},2.987);
+tl.to("#mg-lamp",{opacity:0.3,duration:0.25},3.037);
+tl.to(["#mg-lamp","#mg-x"],{opacity:0,y:-30,duration:0.2,ease:"power2.in"},3.237);
+tl.fromTo("#mg-ag",{opacity:0,scale:.7,y:-20},{opacity:1,scale:1,y:0,duration:0.35,ease:"back.out(2.2)"},3.807);
+tl.to("#mg-ag",{opacity:0,y:-30,duration:0.22,ease:"power2.in"},5.610);
+
+tl.to({},{duration:5.860},0);
+window.__timelines["sc-magic"] = tl;
+</script>
+</template>

@@ -1,0 +1,107 @@
+{
+ "video": "work/previews/ecom_reel_v001_preview.mp4",
+ "overall_automated": "WARN",
+ "checks": [
+  {
+   "check": "container/duration",
+   "status": "PASS",
+   "detail": "58.800s, format mov,mp4,m4a,3gp,3g2,mj2"
+  },
+  {
+   "check": "video codec",
+   "status": "PASS",
+   "detail": "h264 High yuv420p"
+  },
+  {
+   "check": "pixel format",
+   "status": "PASS",
+   "detail": "yuv420p"
+  },
+  {
+   "check": "dimensions",
+   "status": "PASS",
+   "detail": "1080x1920 (want 1080x1920)"
+  },
+  {
+   "check": "fps",
+   "status": "PASS",
+   "detail": "30.000 (want 30.0)"
+  },
+  {
+   "check": "audio codec",
+   "status": "PASS",
+   "detail": "aac 48000 Hz ch=2"
+  },
+  {
+   "check": "A/V stream duration match",
+   "status": "PASS",
+   "detail": "video 58.800s audio 58.800s"
+  },
+  {
+   "check": "stream count",
+   "status": "PASS",
+   "detail": "1 video, 1 audio, total 2"
+  },
+  {
+   "check": "full decode",
+   "status": "PASS",
+   "detail": "0 decoder messages"
+  },
+  {
+   "check": "unintended black frames",
+   "status": "PASS",
+   "detail": "0 spans []"
+  },
+  {
+   "check": "unintended frozen frames (>=1s)",
+   "status": "PASS",
+   "detail": "0 spans []"
+  },
+  {
+   "check": "audio clipping (sample peak)",
+   "status": "PASS",
+   "detail": "max sample peak -2.937674 dBFS"
+  },
+  {
+   "check": "true peak",
+   "status": "PASS",
+   "detail": "-2.9 dBTP (target <= -1)"
+  },
+  {
+   "check": "integrated loudness",
+   "status": "WARN",
+   "detail": "-17.8 LUFS (social target about -14)"
+  },
+  {
+   "check": "long silences (>=1.5s, -45dB)",
+   "status": "PASS",
+   "detail": "at []"
+  },
+  {
+   "check": "speech intelligibility / music ducking",
+   "status": "NOT PERFORMED",
+   "detail": "needs listening, or a stem-separated loudness comparison"
+  },
+  {
+   "check": "lip sync (AV offset)",
+   "status": "NOT PERFORMED",
+   "detail": "only stream durations compared; watch a speaking shot to confirm"
+  },
+  {
+   "check": "caption timing/length rules",
+   "status": "WARN",
+   "detail": "g19 shorter than 0.3s"
+  },
+  {
+   "check": "caption spelling",
+   "status": "NOT PERFORMED",
+   "detail": "automatic spell-check unavailable for Urdu/Hindi/Roman Urdu: read captions.json + frames"
+  },
+  {
+   "check": "visual review of frames (clipping, overlays, readability, safe area)",
+   "status": "PENDING-MANUAL",
+   "detail": "open work/logs/qa/ecom_reel_v001_preview/*.jpg and record findings in qa.md"
+  }
+ ],
+ "frames_dir": "work/logs/qa/ecom_reel_v001_preview"
+}
