@@ -79,3 +79,10 @@ Open with the user: lower third says "Founder · OutputDM" (from the repo's note
 - Carousel images: the user chose to **keep the face local** (scenes without a person, then the local cutout on top).
   Open: the ChatGPT bridge answers "unauthorized" from the Mac (its token is only added by the cloud proxy), so the
   6 scenes still need a route: run gen in the cloud env, or free HF models.
+- 2026-11-26: the first cloud run (default "AI Tools" environment) made nothing. That proxy adds the bridge token only
+  for `/muse-bridge/`; `/health` and `/jobs` answered 401. The Mac still gets 401 too (checked 2026-11-27).
+- 2026-11-27: the user chose a cloud run in the **Zarkhaiz** environment (ChatGPT bridge, scenes without a person, only
+  the 6 images pushed to `claude/ecom-carousel-v003`, no PR). It could not be started over Remote Control, so the
+  brief is saved for the user to start from the desktop app: `work/storyboards/carousel_v003_cloud_brief.md`.
+- Next once that branch is pushed: fetch it, put the local cutout and the lime headlines/"0X" labels on the scenes in
+  `build_hf.py`, show test stills, then render preview v003 (-14 LUFS) and run video-export-qa.
