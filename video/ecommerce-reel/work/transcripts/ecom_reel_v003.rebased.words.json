@@ -1,0 +1,2193 @@
+[
+{
+"id": "c2:w389",
+"text": "کلائنٹ",
+"start": 0.02,
+"end": 0.38,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w390",
+"text": "کیوں",
+"start": 0.38,
+"end": 0.52,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w391",
+"text": "نہیں",
+"start": 0.52,
+"end": 0.6,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w392",
+"text": "آ",
+"start": 0.6,
+"end": 0.7,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w393",
+"text": "رہا",
+"start": 0.7,
+"end": 0.78,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w394",
+"text": "اس",
+"start": 0.78,
+"end": 0.9,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w395",
+"text": "کے",
+"start": 0.9,
+"end": 0.98,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w396",
+"text": "بعد",
+"start": 0.98,
+"end": 1.08,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w397",
+"text": "بھگ",
+"start": 1.08,
+"end": 1.3,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w398",
+"text": "کیوں",
+"start": 1.3,
+"end": 1.48,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w399",
+"text": "نہیں",
+"start": 1.48,
+"end": 1.56,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w400",
+"text": "رہا",
+"start": 1.56,
+"end": 1.72,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w401",
+"text": "بھائی",
+"start": 1.72,
+"end": 2.0,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w402",
+"text": "کب",
+"start": 2.0,
+"end": 2.22,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w403",
+"text": "بھگے",
+"start": 2.22,
+"end": 2.48,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w404",
+"text": "گا",
+"start": 2.48,
+"end": 2.68,
+"segment": "HOOK0"
+},
+{
+"id": "c2:w406",
+"text": "دن",
+"start": 3.16,
+"end": 3.32,
+"segment": "HOOK1"
+},
+{
+"id": "c2:w407",
+"text": "ہو",
+"start": 3.32,
+"end": 3.44,
+"segment": "HOOK1"
+},
+{
+"id": "c2:w408",
+"text": "گئے",
+"start": 3.44,
+"end": 3.62,
+"segment": "HOOK1"
+},
+{
+"id": "c2:w409",
+"text": "ہیں",
+"start": 3.62,
+"end": 3.8,
+"segment": "HOOK1"
+},
+{
+"id": "c2:w410",
+"text": "ہفتہ",
+"start": 4.087,
+"end": 4.487,
+"segment": "HOOK2"
+},
+{
+"id": "c2:w411",
+"text": "ہو",
+"start": 4.487,
+"end": 4.607,
+"segment": "HOOK2"
+},
+{
+"id": "c2:w412",
+"text": "گیا",
+"start": 4.607,
+"end": 4.767,
+"segment": "HOOK2"
+},
+{
+"id": "c2:w413",
+"text": "ہے",
+"start": 4.767,
+"end": 4.847,
+"segment": "HOOK2"
+},
+{
+"id": "c2:w414",
+"text": "ایک",
+"start": 4.847,
+"end": 5.047,
+"segment": "HOOK2"
+},
+{
+"id": "c2:w415",
+"text": "بھی",
+"start": 5.047,
+"end": 5.167,
+"segment": "HOOK2"
+},
+{
+"id": "c2:w416",
+"text": "آرڈر",
+"start": 5.167,
+"end": 5.427,
+"segment": "HOOK2"
+},
+{
+"id": "c2:w417",
+"text": "نہیں",
+"start": 5.427,
+"end": 5.527,
+"segment": "HOOK2"
+},
+{
+"id": "c2:w418",
+"text": "آیا",
+"start": 5.527,
+"end": 5.687,
+"segment": "HOOK2"
+},
+{
+"id": "c1:w103",
+"text": "اومرس",
+"start": 5.78,
+"end": 6.26,
+"segment": "INTRO0"
+},
+{
+"id": "c1:w104",
+"text": "بزنس",
+"start": 6.26,
+"end": 6.54,
+"segment": "INTRO0"
+},
+{
+"id": "c1:w105",
+"text": "آنر",
+"start": 6.54,
+"end": 6.86,
+"segment": "INTRO0"
+},
+{
+"id": "c1:w107",
+"text": "آپ",
+"start": 7.06,
+"end": 7.2,
+"segment": "INTRO1"
+},
+{
+"id": "c1:w108",
+"text": "کو",
+"start": 7.2,
+"end": 7.32,
+"segment": "INTRO1"
+},
+{
+"id": "c1:w109",
+"text": "یہ",
+"start": 7.32,
+"end": 7.44,
+"segment": "INTRO1"
+},
+{
+"id": "c1:w110",
+"text": "چیز",
+"start": 7.44,
+"end": 7.74,
+"segment": "INTRO1"
+},
+{
+"id": "c1:w111",
+"text": "بتا",
+"start": 7.74,
+"end": 8.66,
+"segment": "INTRO1"
+},
+{
+"id": "c1:w112",
+"text": "رہا",
+"start": 8.66,
+"end": 8.8,
+"segment": "INTRO1"
+},
+{
+"id": "c1:w113",
+"text": "ہوں",
+"start": 8.8,
+"end": 8.82,
+"segment": "INTRO1"
+},
+{
+"id": "c1:w114",
+"text": "کہ",
+"start": 8.82,
+"end": 8.96,
+"segment": "INTRO1"
+},
+{
+"id": "c1:w115",
+"text": "ہماری",
+"start": 8.96,
+"end": 9.54,
+"segment": "INTRO1"
+},
+{
+"id": "c1:w116",
+"text": "مارکٹنگ",
+"start": 9.54,
+"end": 10.34,
+"segment": "INTRO1"
+},
+{
+"id": "c1:w117",
+"text": "ایجنسی",
+"start": 10.34,
+"end": 10.74,
+"segment": "INTRO1"
+},
+{
+"id": "c1:w118",
+"text": "ہے",
+"start": 10.74,
+"end": 10.96,
+"segment": "INTRO1"
+},
+{
+"id": "c2:w149",
+"text": "ہے",
+"start": 11.08,
+"end": 11.2,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w150",
+"text": "کہ",
+"start": 11.2,
+"end": 11.32,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w151",
+"text": "آپ",
+"start": 11.32,
+"end": 11.48,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w152",
+"text": "کو",
+"start": 11.48,
+"end": 11.68,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w153",
+"text": "شاپ",
+"start": 11.68,
+"end": 12.32,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w154",
+"text": "بائے",
+"start": 12.32,
+"end": 12.58,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w155",
+"text": "نہیں",
+"start": 12.58,
+"end": 12.64,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w156",
+"text": "کرنی",
+"start": 12.64,
+"end": 12.92,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w157",
+"text": "پڑتی",
+"start": 12.92,
+"end": 13.16,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w158",
+"text": "شاپ",
+"start": 13.16,
+"end": 13.46,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w159",
+"text": "بائے",
+"start": 13.46,
+"end": 13.7,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w160",
+"text": "کرنی",
+"start": 13.7,
+"end": 13.94,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w161",
+"text": "پڑتی",
+"start": 13.94,
+"end": 14.18,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w162",
+"text": "ہے",
+"start": 14.18,
+"end": 14.24,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w163",
+"text": "آپ",
+"start": 14.24,
+"end": 14.36,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w164",
+"text": "کو",
+"start": 14.36,
+"end": 14.5,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w165",
+"text": "لاکھوں",
+"start": 14.5,
+"end": 15.18,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w166",
+"text": "روپے",
+"start": 15.18,
+"end": 15.38,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w167",
+"text": "گی",
+"start": 15.38,
+"end": 15.58,
+"segment": "SETUP10"
+},
+{
+"id": "c2:w168",
+"text": "یا",
+"start": 16.22,
+"end": 16.7,
+"segment": "SETUP11"
+},
+{
+"id": "c2:w169",
+"text": "رینٹ",
+"start": 16.7,
+"end": 17.18,
+"segment": "SETUP11"
+},
+{
+"id": "c2:w170",
+"text": "کرنی",
+"start": 17.18,
+"end": 17.46,
+"segment": "SETUP11"
+},
+{
+"id": "c2:w171",
+"text": "پڑتی",
+"start": 17.46,
+"end": 17.72,
+"segment": "SETUP11"
+},
+{
+"id": "c2:w172",
+"text": "ہے",
+"start": 17.72,
+"end": 17.78,
+"segment": "SETUP11"
+},
+{
+"id": "c2:w173",
+"text": "جس",
+"start": 17.78,
+"end": 17.94,
+"segment": "SETUP11"
+},
+{
+"id": "c2:w174",
+"text": "میں",
+"start": 17.94,
+"end": 18.04,
+"segment": "SETUP11"
+},
+{
+"id": "c2:w175",
+"text": "آپ",
+"start": 18.04,
+"end": 18.14,
+"segment": "SETUP11"
+},
+{
+"id": "c2:w176",
+"text": "کو",
+"start": 18.14,
+"end": 18.24,
+"segment": "SETUP11"
+},
+{
+"id": "c2:w177",
+"text": "ایڈوانس",
+"start": 18.24,
+"end": 18.6,
+"segment": "SETUP11"
+},
+{
+"id": "c2:w178",
+"text": "دینے",
+"start": 18.6,
+"end": 18.78,
+"segment": "SETUP11"
+},
+{
+"id": "c2:w179",
+"text": "پڑتے",
+"start": 18.78,
+"end": 19.12,
+"segment": "SETUP11"
+},
+{
+"id": "c2:w180",
+"text": "ہیں",
+"start": 19.12,
+"end": 19.24,
+"segment": "SETUP11"
+},
+{
+"id": "c2:w181",
+"text": "ہزاروں",
+"start": 19.56,
+"end": 20.0,
+"segment": "SETUP12"
+},
+{
+"id": "c2:w182",
+"text": "روپے",
+"start": 20.0,
+"end": 20.153,
+"segment": "SETUP13"
+},
+{
+"id": "c2:w183",
+"text": "جبکہ",
+"start": 20.153,
+"end": 20.613,
+"segment": "SETUP13"
+},
+{
+"id": "c2:w184",
+"text": "آپ",
+"start": 20.613,
+"end": 21.073,
+"segment": "SETUP13"
+},
+{
+"id": "c2:w185",
+"text": "کو",
+"start": 21.073,
+"end": 21.353,
+"segment": "SETUP13"
+},
+{
+"id": "c2:w186",
+"text": "آن",
+"start": 21.353,
+"end": 21.733,
+"segment": "SETUP13"
+},
+{
+"id": "c2:w187",
+"text": "لائن",
+"start": 21.733,
+"end": 21.913,
+"segment": "SETUP13"
+},
+{
+"id": "c2:w188",
+"text": "سٹور",
+"start": 21.913,
+"end": 22.193,
+"segment": "SETUP13"
+},
+{
+"id": "c2:w189",
+"text": "کے",
+"start": 22.193,
+"end": 22.313,
+"segment": "SETUP13"
+},
+{
+"id": "c2:w190",
+"text": "اوپر",
+"start": 22.313,
+"end": 22.513,
+"segment": "SETUP13"
+},
+{
+"id": "c2:w191",
+"text": "اتنا",
+"start": 22.513,
+"end": 22.7,
+"segment": "SETUP13"
+},
+{
+"id": "c2:w291",
+"text": "لیکن",
+"start": 22.7,
+"end": 23.127,
+"segment": "TURN0"
+},
+{
+"id": "c2:w292",
+"text": "جو",
+"start": 23.127,
+"end": 23.567,
+"segment": "TURN0"
+},
+{
+"id": "c2:w293",
+"text": "لوگ",
+"start": 23.567,
+"end": 23.767,
+"segment": "TURN0"
+},
+{
+"id": "c2:w294",
+"text": "یہ",
+"start": 23.767,
+"end": 23.867,
+"segment": "TURN0"
+},
+{
+"id": "c2:w295",
+"text": "سمجھتے",
+"start": 23.867,
+"end": 24.187,
+"segment": "TURN0"
+},
+{
+"id": "c2:w296",
+"text": "ہیں",
+"start": 24.187,
+"end": 24.287,
+"segment": "TURN0"
+},
+{
+"id": "c2:w297",
+"text": "کہ",
+"start": 24.287,
+"end": 24.387,
+"segment": "TURN0"
+},
+{
+"id": "c2:w298",
+"text": "شاید",
+"start": 24.387,
+"end": 24.667,
+"segment": "TURN0"
+},
+{
+"id": "c2:w299",
+"text": "اتنا",
+"start": 24.667,
+"end": 24.987,
+"segment": "TURN0"
+},
+{
+"id": "c2:w300",
+"text": "ہی",
+"start": 24.987,
+"end": 25.107,
+"segment": "TURN0"
+},
+{
+"id": "c2:w301",
+"text": "پیسہ",
+"start": 25.107,
+"end": 25.407,
+"segment": "TURN0"
+},
+{
+"id": "c2:w302",
+"text": "لگتا",
+"start": 25.407,
+"end": 25.687,
+"segment": "TURN0"
+},
+{
+"id": "c2:w303",
+"text": "ہے",
+"start": 25.687,
+"end": 25.727,
+"segment": "TURN0"
+},
+{
+"id": "c2:w304",
+"text": "ایسا",
+"start": 25.727,
+"end": 26.467,
+"segment": "TURN0"
+},
+{
+"id": "c2:w305",
+"text": "نہیں",
+"start": 26.467,
+"end": 26.627,
+"segment": "TURN0"
+},
+{
+"id": "c2:w306",
+"text": "ہے",
+"start": 26.627,
+"end": 26.827,
+"segment": "TURN0"
+},
+{
+"id": "c2:w307",
+"text": "لیکن",
+"start": 26.827,
+"end": 27.687,
+"segment": "TURN0"
+},
+{
+"id": "c2:w308",
+"text": "اس",
+"start": 27.687,
+"end": 27.967,
+"segment": "TURN0"
+},
+{
+"id": "c2:w309",
+"text": "کے",
+"start": 27.967,
+"end": 28.127,
+"segment": "TURN0"
+},
+{
+"id": "c2:w310",
+"text": "لئے",
+"start": 28.127,
+"end": 28.267,
+"segment": "TURN0"
+},
+{
+"id": "c2:w311",
+"text": "سبر",
+"start": 28.267,
+"end": 28.707,
+"segment": "TURN0"
+},
+{
+"id": "c2:w313",
+"text": "ہی",
+"start": 29.213,
+"end": 29.373,
+"segment": "TURN1"
+},
+{
+"id": "c2:w314",
+"text": "لگتا",
+"start": 29.373,
+"end": 29.653,
+"segment": "TURN1"
+},
+{
+"id": "c2:w315",
+"text": "ہے",
+"start": 29.653,
+"end": 29.713,
+"segment": "TURN1"
+},
+{
+"id": "c2:w316",
+"text": "جتنا",
+"start": 29.713,
+"end": 30.093,
+"segment": "TURN1"
+},
+{
+"id": "c2:w317",
+"text": "ایک",
+"start": 30.233,
+"end": 31.453,
+"segment": "TURN2"
+},
+{
+"id": "c2:w318",
+"text": "نیو",
+"start": 31.453,
+"end": 32.193,
+"segment": "TURN2"
+},
+{
+"id": "c2:w319",
+"text": "بزنس",
+"start": 32.193,
+"end": 32.533,
+"segment": "TURN2"
+},
+{
+"id": "c2:w320",
+"text": "کو",
+"start": 32.533,
+"end": 32.793,
+"segment": "TURN2"
+},
+{
+"id": "c2:w321",
+"text": "گرو",
+"start": 32.933,
+"end": 33.66,
+"segment": "TURN3"
+},
+{
+"id": "c2:w322",
+"text": "کرتے",
+"start": 33.66,
+"end": 34.02,
+"segment": "TURN3"
+},
+{
+"id": "c2:w323",
+"text": "ہوئے",
+"start": 34.02,
+"end": 34.2,
+"segment": "TURN3"
+},
+{
+"id": "c2:w324",
+"text": "یا",
+"start": 34.2,
+"end": 34.4,
+"segment": "TURN3"
+},
+{
+"id": "c2:w325",
+"text": "اسے",
+"start": 34.4,
+"end": 34.66,
+"segment": "TURN3"
+},
+{
+"id": "c2:w326",
+"text": "سٹینڈ",
+"start": 34.66,
+"end": 35.02,
+"segment": "TURN3"
+},
+{
+"id": "c2:w327",
+"text": "لیتے",
+"start": 35.02,
+"end": 35.44,
+"segment": "TURN3"
+},
+{
+"id": "c2:w328",
+"text": "ہوئے",
+"start": 35.44,
+"end": 35.58,
+"segment": "TURN3"
+},
+{
+"id": "c2:w329",
+"text": "لگتا",
+"start": 35.58,
+"end": 35.82,
+"segment": "TURN3"
+},
+{
+"id": "c2:w330",
+"text": "ہے",
+"start": 35.82,
+"end": 35.84,
+"segment": "TURN3"
+},
+{
+"id": "c2:w368",
+"text": "چل",
+"start": 35.867,
+"end": 36.007,
+"segment": "PROB0"
+},
+{
+"id": "c2:w369",
+"text": "جائے",
+"start": 36.007,
+"end": 36.147,
+"segment": "PROB0"
+},
+{
+"id": "c2:w370",
+"text": "اکثر",
+"start": 36.147,
+"end": 36.427,
+"segment": "PROB0"
+},
+{
+"id": "c2:w371",
+"text": "لوگوں",
+"start": 36.427,
+"end": 36.707,
+"segment": "PROB0"
+},
+{
+"id": "c2:w372",
+"text": "کا",
+"start": 36.707,
+"end": 36.827,
+"segment": "PROB0"
+},
+{
+"id": "c2:w373",
+"text": "میں",
+"start": 36.827,
+"end": 36.967,
+"segment": "PROB0"
+},
+{
+"id": "c2:w374",
+"text": "نے",
+"start": 36.967,
+"end": 37.047,
+"segment": "PROB0"
+},
+{
+"id": "c2:w375",
+"text": "دیکھا",
+"start": 37.047,
+"end": 37.307,
+"segment": "PROB0"
+},
+{
+"id": "c2:w376",
+"text": "کہ",
+"start": 37.307,
+"end": 37.427,
+"segment": "PROB0"
+},
+{
+"id": "c2:w377",
+"text": "ویب",
+"start": 37.427,
+"end": 37.707,
+"segment": "PROB0"
+},
+{
+"id": "c2:w378",
+"text": "سائٹ",
+"start": 37.707,
+"end": 38.047,
+"segment": "PROB0"
+},
+{
+"id": "c2:w379",
+"text": "بنائی",
+"start": 38.167,
+"end": 38.62,
+"segment": "PROB1"
+},
+{
+"id": "c2:w380",
+"text": "ہے",
+"start": 38.62,
+"end": 38.8,
+"segment": "PROB1"
+},
+{
+"id": "c2:w381",
+"text": "سٹاک",
+"start": 39.067,
+"end": 39.567,
+"segment": "PROB2"
+},
+{
+"id": "c2:w382",
+"text": "لے",
+"start": 39.567,
+"end": 39.767,
+"segment": "PROB2"
+},
+{
+"id": "c2:w383",
+"text": "لیا",
+"start": 39.767,
+"end": 40.027,
+"segment": "PROB2"
+},
+{
+"id": "c2:w384",
+"text": "ہے",
+"start": 40.027,
+"end": 40.287,
+"segment": "PROB2"
+},
+{
+"id": "c2:w385",
+"text": "اور",
+"start": 40.287,
+"end": 40.867,
+"segment": "PROB2"
+},
+{
+"id": "c2:w386",
+"text": "اس",
+"start": 40.867,
+"end": 41.207,
+"segment": "PROB2"
+},
+{
+"id": "c2:w387",
+"text": "کے",
+"start": 41.207,
+"end": 41.287,
+"segment": "PROB2"
+},
+{
+"id": "c2:w388",
+"text": "بعد",
+"start": 41.287,
+"end": 41.367,
+"segment": "PROB2"
+},
+{
+"id": "c2:w419",
+"text": "ہفتے",
+"start": 41.367,
+"end": 41.853,
+"segment": "ANS0"
+},
+{
+"id": "c2:w420",
+"text": "میں",
+"start": 41.853,
+"end": 41.953,
+"segment": "ANS0"
+},
+{
+"id": "c2:w421",
+"text": "بھائی",
+"start": 41.953,
+"end": 42.233,
+"segment": "ANS0"
+},
+{
+"id": "c2:w422",
+"text": "کوئی",
+"start": 42.233,
+"end": 42.493,
+"segment": "ANS0"
+},
+{
+"id": "c2:w423",
+"text": "آرڈر",
+"start": 42.493,
+"end": 42.773,
+"segment": "ANS0"
+},
+{
+"id": "c2:w424",
+"text": "نہیں",
+"start": 42.773,
+"end": 42.893,
+"segment": "ANS0"
+},
+{
+"id": "c2:w425",
+"text": "آتا",
+"start": 42.893,
+"end": 43.213,
+"segment": "ANS0"
+},
+{
+"id": "c2:w486",
+"text": "بکنا",
+"start": 43.267,
+"end": 43.653,
+"segment": "TRUTH0"
+},
+{
+"id": "c2:w487",
+"text": "شروع",
+"start": 43.653,
+"end": 43.893,
+"segment": "TRUTH0"
+},
+{
+"id": "c2:w488",
+"text": "ہو",
+"start": 43.893,
+"end": 43.973,
+"segment": "TRUTH0"
+},
+{
+"id": "c2:w489",
+"text": "جائے",
+"start": 43.973,
+"end": 44.113,
+"segment": "TRUTH0"
+},
+{
+"id": "c2:w490",
+"text": "پہلے",
+"start": 44.113,
+"end": 44.433,
+"segment": "TRUTH0"
+},
+{
+"id": "c2:w491",
+"text": "دن",
+"start": 44.433,
+"end": 44.613,
+"segment": "TRUTH0"
+},
+{
+"id": "c2:w492",
+"text": "ہی",
+"start": 44.613,
+"end": 44.773,
+"segment": "TRUTH0"
+},
+{
+"id": "c2:w494",
+"text": "ہفتے",
+"start": 45.173,
+"end": 45.473,
+"segment": "TRUTH1"
+},
+{
+"id": "c2:w495",
+"text": "ہی",
+"start": 45.473,
+"end": 45.633,
+"segment": "TRUTH1"
+},
+{
+"id": "c2:w496",
+"text": "پہلے",
+"start": 45.633,
+"end": 45.993,
+"segment": "TRUTH1"
+},
+{
+"id": "c2:w497",
+"text": "مہینے",
+"start": 45.993,
+"end": 46.333,
+"segment": "TRUTH1"
+},
+{
+"id": "c2:w498",
+"text": "ہی",
+"start": 46.333,
+"end": 46.513,
+"segment": "TRUTH1"
+},
+{
+"id": "c2:w499",
+"text": "پہلے",
+"start": 46.513,
+"end": 46.993,
+"segment": "TRUTH1"
+},
+{
+"id": "c2:w500",
+"text": "دو",
+"start": 46.993,
+"end": 47.413,
+"segment": "TRUTH1"
+},
+{
+"id": "c2:w501",
+"text": "مہینے",
+"start": 47.413,
+"end": 47.753,
+"segment": "TRUTH1"
+},
+{
+"id": "c2:w502",
+"text": "ہی",
+"start": 47.753,
+"end": 47.953,
+"segment": "TRUTH1"
+},
+{
+"id": "c2:w503",
+"text": "ضروری",
+"start": 48.133,
+"end": 48.64,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w504",
+"text": "نہیں",
+"start": 48.64,
+"end": 48.74,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w505",
+"text": "ہے",
+"start": 48.74,
+"end": 49.0,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w506",
+"text": "ٹائم",
+"start": 49.64,
+"end": 50.14,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w507",
+"text": "لگتا",
+"start": 50.14,
+"end": 50.52,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w508",
+"text": "ہے",
+"start": 50.52,
+"end": 50.7,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w509",
+"text": "یہ",
+"start": 50.7,
+"end": 51.58,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w510",
+"text": "ایک",
+"start": 51.58,
+"end": 51.7,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w511",
+"text": "پورا",
+"start": 51.7,
+"end": 52.32,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w512",
+"text": "پروسس",
+"start": 52.32,
+"end": 52.68,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w513",
+"text": "ہوتا",
+"start": 52.68,
+"end": 52.94,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w514",
+"text": "ہے",
+"start": 52.94,
+"end": 53.04,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w515",
+"text": "اس",
+"start": 53.04,
+"end": 53.44,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w516",
+"text": "کے",
+"start": 53.44,
+"end": 53.54,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w517",
+"text": "بعد",
+"start": 53.54,
+"end": 53.76,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w518",
+"text": "جا",
+"start": 53.76,
+"end": 53.96,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w519",
+"text": "کے",
+"start": 53.96,
+"end": 54.1,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w520",
+"text": "یہ",
+"start": 54.1,
+"end": 54.32,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w521",
+"text": "چیز",
+"start": 54.32,
+"end": 54.9,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w522",
+"text": "چلتی",
+"start": 54.9,
+"end": 55.24,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w523",
+"text": "ہے",
+"start": 55.24,
+"end": 55.433,
+"segment": "TRUTH2"
+},
+{
+"id": "c2:w524",
+"text": "ایسا",
+"start": 55.513,
+"end": 56.013,
+"segment": "MAGIC0"
+},
+{
+"id": "c2:w525",
+"text": "کبھی",
+"start": 56.013,
+"end": 56.333,
+"segment": "MAGIC0"
+},
+{
+"id": "c2:w526",
+"text": "بھی",
+"start": 56.333,
+"end": 56.473,
+"segment": "MAGIC0"
+},
+{
+"id": "c2:w527",
+"text": "کوئی",
+"start": 56.473,
+"end": 56.693,
+"segment": "MAGIC0"
+},
+{
+"id": "c2:w528",
+"text": "بھی",
+"start": 56.693,
+"end": 56.813,
+"segment": "MAGIC0"
+},
+{
+"id": "c2:w529",
+"text": "جادو",
+"start": 56.813,
+"end": 57.153,
+"segment": "MAGIC0"
+},
+{
+"id": "c2:w530",
+"text": "کا",
+"start": 57.153,
+"end": 57.253,
+"segment": "MAGIC0"
+},
+{
+"id": "c2:w531",
+"text": "چراغ",
+"start": 57.253,
+"end": 57.573,
+"segment": "MAGIC0"
+},
+{
+"id": "c2:w532",
+"text": "کسی",
+"start": 57.573,
+"end": 57.853,
+"segment": "MAGIC0"
+},
+{
+"id": "c2:w533",
+"text": "کے",
+"start": 57.853,
+"end": 57.953,
+"segment": "MAGIC0"
+},
+{
+"id": "c2:w534",
+"text": "پاس",
+"start": 57.953,
+"end": 58.173,
+"segment": "MAGIC0"
+},
+{
+"id": "c2:w535",
+"text": "نہیں",
+"start": 58.173,
+"end": 58.293,
+"segment": "MAGIC0"
+},
+{
+"id": "c2:w536",
+"text": "ہوتا",
+"start": 58.293,
+"end": 58.593,
+"segment": "MAGIC0"
+},
+{
+"id": "c2:w542",
+"text": "اگر",
+"start": 58.793,
+"end": 59.033,
+"segment": "AGENCY0"
+},
+{
+"id": "c2:w543",
+"text": "کسی",
+"start": 59.033,
+"end": 59.533,
+"segment": "AGENCY0"
+},
+{
+"id": "c2:w544",
+"text": "ایجنسی",
+"start": 59.533,
+"end": 60.093,
+"segment": "AGENCY0"
+},
+{
+"id": "c2:w545",
+"text": "کو",
+"start": 60.093,
+"end": 60.333,
+"segment": "AGENCY0"
+},
+{
+"id": "c2:w546",
+"text": "ہائر",
+"start": 60.333,
+"end": 60.66,
+"segment": "AGENCY1"
+},
+{
+"id": "c2:w547",
+"text": "کر",
+"start": 60.66,
+"end": 60.82,
+"segment": "AGENCY1"
+},
+{
+"id": "c2:w548",
+"text": "لیا",
+"start": 60.82,
+"end": 61.04,
+"segment": "AGENCY1"
+},
+{
+"id": "c2:w600",
+"text": "تو",
+"start": 61.08,
+"end": 61.38,
+"segment": "DOOR0"
+},
+{
+"id": "c2:w601",
+"text": "اس",
+"start": 61.38,
+"end": 61.68,
+"segment": "DOOR0"
+},
+{
+"id": "c2:w602",
+"text": "کا",
+"start": 61.68,
+"end": 61.84,
+"segment": "DOOR0"
+},
+{
+"id": "c2:w603",
+"text": "مطلب",
+"start": 61.84,
+"end": 62.24,
+"segment": "DOOR0"
+},
+{
+"id": "c2:w604",
+"text": "یہ",
+"start": 62.24,
+"end": 62.42,
+"segment": "DOOR0"
+},
+{
+"id": "c2:w605",
+"text": "نہیں",
+"start": 62.42,
+"end": 62.7,
+"segment": "DOOR0"
+},
+{
+"id": "c2:w606",
+"text": "ہے",
+"start": 62.7,
+"end": 62.86,
+"segment": "DOOR0"
+},
+{
+"id": "c2:w607",
+"text": "کہ",
+"start": 62.86,
+"end": 63.02,
+"segment": "DOOR0"
+},
+{
+"id": "c2:w608",
+"text": "وہ",
+"start": 63.02,
+"end": 63.26,
+"segment": "DOOR0"
+},
+{
+"id": "c2:w609",
+"text": "دوسرے",
+"start": 63.26,
+"end": 64.2,
+"segment": "DOOR0"
+},
+{
+"id": "c2:w610",
+"text": "دن",
+"start": 64.2,
+"end": 64.36,
+"segment": "DOOR0"
+},
+{
+"id": "c2:w611",
+"text": "کسٹمر",
+"start": 64.6,
+"end": 64.987,
+"segment": "DOOR1"
+},
+{
+"id": "c2:w612",
+"text": "کو",
+"start": 64.987,
+"end": 65.167,
+"segment": "DOOR1"
+},
+{
+"id": "c2:w613",
+"text": "گھر",
+"start": 65.167,
+"end": 65.447,
+"segment": "DOOR1"
+},
+{
+"id": "c2:w614",
+"text": "سے",
+"start": 65.447,
+"end": 65.567,
+"segment": "DOOR1"
+},
+{
+"id": "c2:w615",
+"text": "پکڑ",
+"start": 65.567,
+"end": 65.787,
+"segment": "DOOR1"
+},
+{
+"id": "c2:w616",
+"text": "کے",
+"start": 65.787,
+"end": 65.867,
+"segment": "DOOR1"
+},
+{
+"id": "c2:w617",
+"text": "لے",
+"start": 65.867,
+"end": 65.987,
+"segment": "DOOR1"
+},
+{
+"id": "c2:w618",
+"text": "آئے",
+"start": 65.987,
+"end": 66.247,
+"segment": "DOOR1"
+},
+{
+"id": "c2:w619",
+"text": "گا",
+"start": 66.247,
+"end": 66.447,
+"segment": "DOOR1"
+},
+{
+"id": "c2:w644",
+"text": "ایس",
+"start": 66.5,
+"end": 66.793,
+"segment": "SEO10"
+},
+{
+"id": "c2:w645",
+"text": "سیو",
+"start": 66.793,
+"end": 67.033,
+"segment": "SEO10"
+},
+{
+"id": "c2:w646",
+"text": "کرنی",
+"start": 67.033,
+"end": 67.373,
+"segment": "SEO10"
+},
+{
+"id": "c2:w647",
+"text": "ہے",
+"start": 67.373,
+"end": 67.513,
+"segment": "SEO10"
+},
+{
+"id": "c2:w665",
+"text": "سرچ",
+"start": 67.693,
+"end": 68.093,
+"segment": "SEO20"
+},
+{
+"id": "c2:w666",
+"text": "میں",
+"start": 68.093,
+"end": 68.193,
+"segment": "SEO20"
+},
+{
+"id": "c2:w667",
+"text": "بھی",
+"start": 68.193,
+"end": 68.353,
+"segment": "SEO20"
+},
+{
+"id": "c2:w668",
+"text": "آئیں",
+"start": 68.353,
+"end": 68.593,
+"segment": "SEO20"
+},
+{
+"id": "c2:w681",
+"text": "جی",
+"start": 68.907,
+"end": 69.087,
+"segment": "SEO30"
+},
+{
+"id": "c2:w682",
+"text": "پی",
+"start": 69.087,
+"end": 69.167,
+"segment": "SEO30"
+},
+{
+"id": "c2:w683",
+"text": "ٹی",
+"start": 69.167,
+"end": 69.307,
+"segment": "SEO30"
+},
+{
+"id": "c2:w684",
+"text": "بھی",
+"start": 69.307,
+"end": 69.447,
+"segment": "SEO30"
+},
+{
+"id": "c2:w685",
+"text": "آپ",
+"start": 69.447,
+"end": 69.727,
+"segment": "SEO30"
+},
+{
+"id": "c2:w686",
+"text": "کو",
+"start": 69.727,
+"end": 70.007,
+"segment": "SEO30"
+},
+{
+"id": "c2:w687",
+"text": "سجیشنز",
+"start": 70.007,
+"end": 70.807,
+"segment": "SEO30"
+},
+{
+"id": "c2:w688",
+"text": "میں",
+"start": 70.807,
+"end": 70.927,
+"segment": "SEO30"
+},
+{
+"id": "c2:w689",
+"text": "دے",
+"start": 70.927,
+"end": 71.087,
+"segment": "SEO30"
+},
+{
+"id": "c2:w690",
+"text": "رہا",
+"start": 71.087,
+"end": 71.233,
+"segment": "SEO30"
+},
+{
+"id": "c2:w790",
+"text": "اگر",
+"start": 71.233,
+"end": 71.493,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w791",
+"text": "اس",
+"start": 71.493,
+"end": 71.633,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w792",
+"text": "کے",
+"start": 71.633,
+"end": 71.733,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w793",
+"text": "پاس",
+"start": 71.733,
+"end": 71.933,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w794",
+"text": "اتنا",
+"start": 71.933,
+"end": 72.213,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w795",
+"text": "ہی",
+"start": 72.213,
+"end": 72.473,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w796",
+"text": "ایسا",
+"start": 72.473,
+"end": 72.913,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w797",
+"text": "کوئی",
+"start": 72.913,
+"end": 73.093,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w798",
+"text": "جادو",
+"start": 73.093,
+"end": 73.373,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w799",
+"text": "ہوتا",
+"start": 73.373,
+"end": 73.513,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w800",
+"text": "تو",
+"start": 73.513,
+"end": 73.653,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w801",
+"text": "وہ",
+"start": 73.653,
+"end": 73.793,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w802",
+"text": "آپ",
+"start": 73.793,
+"end": 73.933,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w803",
+"text": "کے",
+"start": 73.933,
+"end": 74.033,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w804",
+"text": "پاس",
+"start": 74.033,
+"end": 74.213,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w805",
+"text": "ایک",
+"start": 74.213,
+"end": 74.393,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w806",
+"text": "مہینہ",
+"start": 74.393,
+"end": 74.693,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w807",
+"text": "آتا",
+"start": 74.693,
+"end": 74.953,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w808",
+"text": "آپ",
+"start": 75.633,
+"end": 76.073,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w809",
+"text": "سے",
+"start": 76.073,
+"end": 76.313,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w810",
+"text": "پیسے",
+"start": 76.313,
+"end": 76.713,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w811",
+"text": "لیتا",
+"start": 76.713,
+"end": 77.013,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w812",
+"text": "اور",
+"start": 77.013,
+"end": 77.213,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w813",
+"text": "اگلے",
+"start": 77.213,
+"end": 77.433,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w814",
+"text": "مہینے",
+"start": 77.433,
+"end": 77.633,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w815",
+"text": "اپنا",
+"start": 77.633,
+"end": 77.853,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w816",
+"text": "بزنس",
+"start": 77.853,
+"end": 78.153,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w817",
+"text": "شروع",
+"start": 78.153,
+"end": 78.413,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w818",
+"text": "کر",
+"start": 78.413,
+"end": 78.533,
+"segment": "PUNCH0"
+},
+{
+"id": "c2:w819",
+"text": "لیتا",
+"start": 78.533,
+"end": 78.853,
+"segment": "PUNCH0"
+},
+{
+"id": "c1:w237",
+"text": "حلال",
+"start": 78.913,
+"end": 79.433,
+"segment": "HALAL0"
+},
+{
+"id": "c1:w238",
+"text": "کام",
+"start": 79.433,
+"end": 79.693,
+"segment": "HALAL0"
+},
+{
+"id": "c1:w239",
+"text": "میں",
+"start": 79.693,
+"end": 79.793,
+"segment": "HALAL0"
+},
+{
+"id": "c1:w240",
+"text": "ویسے",
+"start": 79.793,
+"end": 80.113,
+"segment": "HALAL0"
+},
+{
+"id": "c1:w241",
+"text": "بھی",
+"start": 80.113,
+"end": 80.313,
+"segment": "HALAL0"
+},
+{
+"id": "c1:w242",
+"text": "ٹائم",
+"start": 80.4,
+"end": 80.88,
+"segment": "HALAL1"
+},
+{
+"id": "c1:w243",
+"text": "لگتا",
+"start": 80.88,
+"end": 81.2,
+"segment": "HALAL1"
+},
+{
+"id": "c1:w244",
+"text": "ہے",
+"start": 81.2,
+"end": 81.3,
+"segment": "HALAL1"
+},
+{
+"id": "c1:w245",
+"text": "حلال",
+"start": 81.3,
+"end": 81.74,
+"segment": "HALAL1"
+},
+{
+"id": "c1:w246",
+"text": "کی",
+"start": 81.74,
+"end": 81.88,
+"segment": "HALAL1"
+},
+{
+"id": "c1:w247",
+"text": "شان",
+"start": 81.88,
+"end": 82.28,
+"segment": "HALAL1"
+},
+{
+"id": "c1:w248",
+"text": "ہے",
+"start": 82.28,
+"end": 82.42,
+"segment": "HALAL1"
+},
+{
+"id": "c1:w270",
+"text": "آپ",
+"start": 82.433,
+"end": 82.547,
+"segment": "CLOSE0"
+},
+{
+"id": "c1:w271",
+"text": "کی",
+"start": 82.547,
+"end": 82.667,
+"segment": "CLOSE0"
+},
+{
+"id": "c1:w272",
+"text": "اپنی",
+"start": 82.667,
+"end": 83.067,
+"segment": "CLOSE0"
+},
+{
+"id": "c1:w273",
+"text": "نیت",
+"start": 83.067,
+"end": 83.307,
+"segment": "CLOSE0"
+},
+{
+"id": "c1:w274",
+"text": "اچھی",
+"start": 83.307,
+"end": 83.587,
+"segment": "CLOSE0"
+},
+{
+"id": "c1:w275",
+"text": "رکھیں",
+"start": 83.587,
+"end": 83.887,
+"segment": "CLOSE0"
+},
+{
+"id": "c1:w276",
+"text": "ایک",
+"start": 84.847,
+"end": 85.167,
+"segment": "CLOSE2"
+},
+{
+"id": "c1:w277",
+"text": "پروسس",
+"start": 85.167,
+"end": 85.687,
+"segment": "CLOSE3"
+},
+{
+"id": "c1:w278",
+"text": "کو",
+"start": 85.687,
+"end": 85.827,
+"segment": "CLOSE3"
+},
+{
+"id": "c1:w279",
+"text": "فالو",
+"start": 85.827,
+"end": 86.087,
+"segment": "CLOSE3"
+},
+{
+"id": "c1:w280",
+"text": "کریں",
+"start": 86.087,
+"end": 86.367,
+"segment": "CLOSE3"
+},
+{
+"id": "c1:w281",
+"text": "اور",
+"start": 86.467,
+"end": 86.887,
+"segment": "CLOSE4"
+},
+{
+"id": "c1:w282",
+"text": "تھوڑا",
+"start": 87.067,
+"end": 87.487,
+"segment": "CLOSE5"
+},
+{
+"id": "c1:w283",
+"text": "سا",
+"start": 87.487,
+"end": 87.627,
+"segment": "CLOSE5"
+},
+{
+"id": "c1:w284",
+"text": "تحمل",
+"start": 87.627,
+"end": 87.987,
+"segment": "CLOSE5"
+},
+{
+"id": "c1:w285",
+"text": "رکھیں",
+"start": 87.987,
+"end": 88.307,
+"segment": "CLOSE5"
+},
+{
+"id": "c1:w287",
+"text": "آپ",
+"start": 88.613,
+"end": 88.773,
+"segment": "CLOSE6"
+},
+{
+"id": "c1:w288",
+"text": "کا",
+"start": 88.773,
+"end": 88.873,
+"segment": "CLOSE6"
+},
+{
+"id": "c1:w289",
+"text": "بزنس",
+"start": 88.873,
+"end": 89.233,
+"segment": "CLOSE6"
+},
+{
+"id": "c1:w290",
+"text": "گرو",
+"start": 89.233,
+"end": 89.433,
+"segment": "CLOSE6"
+},
+{
+"id": "c1:w291",
+"text": "کر",
+"start": 89.433,
+"end": 89.593,
+"segment": "CLOSE6"
+},
+{
+"id": "c1:w292",
+"text": "سکے",
+"start": 89.593,
+"end": 89.893,
+"segment": "CLOSE6"
+}
+]

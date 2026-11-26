@@ -70,3 +70,12 @@ spacing fixed: a pre-applied GSAP scale made dim keywords overlap). Audio master
 work/hf/ecom_reel_v001 work/transcripts/ecom_reel_v002.roman.captions.json assets/footage_graded.mp4
 work/renders/ecom_reel_v002_base.mp4.timeline.json`, then `vp-hyperframes render --quality looks`, then loudnorm.
 Open with the user: lower third says "Founder · OutputDM" (from the repo's notes, not from the user in this chat).
+
+## Preview v003 (2026-11-27): in progress
+- The user approved storyboard v002 / EDL v003 (89.9 s). Cut, matte and grade were already rendered:
+  `work/renders/ecom_reel_v003_{base,matte,graded}.mp4/.mov` (local only).
+- Captions: `work/tools/rebase_v003.py` re-times the words to the v003 cut (ids `c1:wN` / `c2:wN`);
+  `work/tools/build_captions_v003.py` gives 86 Roman Urdu groups (`work/transcripts/ecom_reel_v003.roman.*`).
+- Carousel images: the user chose to **keep the face local** (scenes without a person, then the local cutout on top).
+  Open: the ChatGPT bridge answers "unauthorized" from the Mac (its token is only added by the cloud proxy), so the
+  6 scenes still need a route: run gen in the cloud env, or free HF models.
