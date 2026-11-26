@@ -1,0 +1,274 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "fit": "cover",
+ "segments": [
+  {
+   "id": "HOOK0",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 142.5,
+   "src_out": 145.3333,
+   "why": "hook: client kyun nahi aa raha ... hafta ho gaya, ek bhi order nahi aaya"
+  },
+  {
+   "id": "HOOK1",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 145.5333,
+   "src_out": 146.6,
+   "why": "HOOK cont. (filler/pause cut)"
+  },
+  {
+   "id": "HOOK2",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 147.2333,
+   "src_out": 149.0333,
+   "why": "HOOK cont. (filler/pause cut)"
+  },
+  {
+   "id": "INTRO0",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 41.0,
+   "src_out": 42.2333,
+   "why": "intro: e-commerce business owner, hamari marketing agency hai"
+  },
+  {
+   "id": "INTRO1",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 42.5333,
+   "src_out": 46.6667,
+   "why": "INTRO cont. (filler/pause cut)"
+  },
+  {
+   "id": "SETUP10",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 56.2667,
+   "src_out": 60.8667,
+   "why": "shop: lakhon ki shop ya rent + advance, online store pe itna nahi"
+  },
+  {
+   "id": "SETUP11",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 61.0667,
+   "src_out": 64.7667,
+   "why": "SETUP1 cont. (filler/pause cut)"
+  },
+  {
+   "id": "SETUP12",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 64.9667,
+   "src_out": 65.6,
+   "why": "SETUP1 cont. (filler/pause cut)"
+  },
+  {
+   "id": "SETUP13",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 65.7667,
+   "src_out": 68.4667,
+   "why": "SETUP1 cont. (filler/pause cut)"
+  },
+  {
+   "id": "TURN0",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 107.8333,
+   "src_out": 114.0,
+   "why": "lekin log samajhte hain itna hi paisa... sabr utna hi lagta hai jitna new business"
+  },
+  {
+   "id": "TURN1",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 114.5333,
+   "src_out": 115.9,
+   "why": "TURN cont. (filler/pause cut)"
+  },
+  {
+   "id": "TURN2",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 116.1,
+   "src_out": 118.8,
+   "why": "TURN cont. (filler/pause cut)"
+  },
+  {
+   "id": "TURN3",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 118.9333,
+   "src_out": 121.8667,
+   "why": "TURN cont. (filler/pause cut)"
+  },
+  {
+   "id": "PROB0",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 136.6,
+   "src_out": 138.9,
+   "why": "aksar logon ka maine dekha: website banayi, stock le liya, aur us ke baad"
+  },
+  {
+   "id": "PROB1",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 139.0667,
+   "src_out": 139.8667,
+   "why": "PROB cont. (filler/pause cut)"
+  },
+  {
+   "id": "PROB2",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 140.1,
+   "src_out": 142.5,
+   "why": "PROB cont. (filler/pause cut)"
+  },
+  {
+   "id": "ANS0",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 149.0333,
+   "src_out": 150.9333,
+   "why": "hafte mein bhai koi order nahi aata"
+  },
+  {
+   "id": "TRUTH0",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 172.2333,
+   "src_out": 173.8333,
+   "why": "pehle din, hafte, mahine, do mahine zaroori nahi; time lagta hai, poora process"
+  },
+  {
+   "id": "TRUTH1",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 174.2333,
+   "src_out": 177.5,
+   "why": "TRUTH cont. (filler/pause cut)"
+  },
+  {
+   "id": "TRUTH2",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 177.6333,
+   "src_out": 184.9333,
+   "why": "TRUTH cont. (filler/pause cut)"
+  },
+  {
+   "id": "MAGIC0",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 185.8,
+   "src_out": 189.1333,
+   "why": "jaadu ka chiragh kisi ke paas nahi hota"
+  },
+  {
+   "id": "AGENCY0",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 191.9333,
+   "src_out": 193.5,
+   "why": "agar kisi agency ko hire kar liya"
+  },
+  {
+   "id": "AGENCY1",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 193.7333,
+   "src_out": 194.4667,
+   "why": "AGENCY cont. (filler/pause cut)"
+  },
+  {
+   "id": "DOOR0",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 207.3667,
+   "src_out": 210.9,
+   "why": "doosre din customer ghar se pakar ke nahi laye ga"
+  },
+  {
+   "id": "DOOR1",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 211.0333,
+   "src_out": 212.9333,
+   "why": "DOOR cont. (filler/pause cut)"
+  },
+  {
+   "id": "SEO10",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 224.0667,
+   "src_out": 225.1333,
+   "why": "SEO karni hai"
+  },
+  {
+   "id": "SEO20",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 234.1333,
+   "src_out": 235.2,
+   "why": "search mein bhi aayein"
+  },
+  {
+   "id": "SEO30",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 240.8667,
+   "src_out": 243.4667,
+   "why": "ChatGPT suggestions"
+  },
+  {
+   "id": "PUNCH0",
+   "source": "raw footage/clip02_E2AF3BE1.mp4",
+   "src_in": 277.1,
+   "src_out": 284.7667,
+   "why": "agar jaadu hota: ek mahina aata, paise leta, apna business shuru kar leta"
+  },
+  {
+   "id": "HALAL0",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 82.5667,
+   "src_out": 84.0667,
+   "why": "halal kaam mein waise bhi time lagta hai, halal ki shaan hai"
+  },
+  {
+   "id": "HALAL1",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 84.3,
+   "src_out": 86.3333,
+   "why": "HALAL cont. (filler/pause cut)"
+  },
+  {
+   "id": "CLOSE0",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 92.2667,
+   "src_out": 93.8667,
+   "why": "niyyat achhi rakhein, process follow karein, tahammul rakhein, business grow"
+  },
+  {
+   "id": "CLOSE1",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 94.0667,
+   "src_out": 94.3,
+   "why": "CLOSE cont. (filler/pause cut)"
+  },
+  {
+   "id": "CLOSE2",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 94.6,
+   "src_out": 95.5,
+   "why": "CLOSE cont. (filler/pause cut)"
+  },
+  {
+   "id": "CLOSE3",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 95.7,
+   "src_out": 97.0,
+   "why": "CLOSE cont. (filler/pause cut)"
+  },
+  {
+   "id": "CLOSE4",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 97.2,
+   "src_out": 97.8,
+   "why": "CLOSE cont. (filler/pause cut)"
+  },
+  {
+   "id": "CLOSE5",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 99.1,
+   "src_out": 100.4,
+   "why": "CLOSE cont. (filler/pause cut)"
+  },
+  {
+   "id": "CLOSE6",
+   "source": "raw footage/clip01_CCA9FE87.mp4",
+   "src_in": 100.7333,
+   "src_out": 102.3,
+   "why": "CLOSE cont. (filler/pause cut)"
+  }
+ ]
+}
