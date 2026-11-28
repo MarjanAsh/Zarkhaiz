@@ -1,0 +1,38 @@
+[
+ {
+  "what": "'aa' before 'ya' (after 'lakhon rupay lagegi')",
+  "cut_from": 15.6333,
+  "cut_to": 15.9333,
+  "dur": 0.3
+ },
+ {
+  "what": "'aa' before 'hazaron rupay'",
+  "cut_from": 19.2667,
+  "cut_to": 19.5667,
+  "dur": 0.3
+ },
+ {
+  "what": "pause before 'lekin is ke liye'",
+  "cut_from": 26.8667,
+  "cut_to": 27.1333,
+  "dur": 0.267
+ },
+ {
+  "what": "drawn-out 'aaay...' inside 'aik' (keeps 'ai' + 'k')",
+  "cut_from": 30.5,
+  "cut_to": 31.1667,
+  "dur": 0.667
+ },
+ {
+  "what": "pause inside 'yeh ... ek poora'",
+  "cut_from": 50.8,
+  "cut_to": 51.2667,
+  "dur": 0.467
+ },
+ {
+  "what": "pause inside 'woh ... doosre din'",
+  "cut_from": 63.3333,
+  "cut_to": 63.6333,
+  "dur": 0.3
+ }
+]

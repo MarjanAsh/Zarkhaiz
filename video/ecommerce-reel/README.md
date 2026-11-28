@@ -3,7 +3,7 @@
 A 30-60 s Instagram Reel (1080x1920, 30 fps, H.264/AAC, -14 LUFS) cut from two selfie clips of the speaker in a car.
 His message: e-commerce needs patience; no agency or hire has a magic lamp; follow a process.
 
-Final files: none yet. Preview for the user: `work/previews/ecom_reel_v002_preview_mastered.mp4` (58.8 s, -14.1 LUFS; local only), waiting for the user's feedback. QA: `work/logs/qa/ecom_reel_v002_preview_mastered/qa.md`.
+Final files: none yet. Current preview: `work/previews/ecom_reel_v005_preview_mastered.mp4` (88.9 s, local), waiting for the user's review.
 
 ## Sources (local only, never committed or uploaded)
 - `raw footage/clip02_E2AF3BE1.mp4`: 5:00, 720x1280 portrait, the START of the talk.
@@ -86,3 +86,19 @@ Open with the user: lower third says "Founder · OutputDM" (from the repo's note
   brief is saved for the user to start from the desktop app: `work/storyboards/carousel_v003_cloud_brief.md`.
 - Next once that branch is pushed: fetch it, put the local cutout and the lime headlines/"0X" labels on the scenes in
   `build_hf.py`, show test stills, then render preview v003 (-14 LUFS) and run video-export-qa.
+
+## Previews v003-v005 (2026-11-27 to 11-29)
+The user's decisions in chat: the B-roll must show **his real face inside real, themed scenes** like the Neonbox carousel
+(cutouts pasted on scenes "khaali bohot bure"); remove the remaining "aa/amm" fillers. Muse could not take a reference
+photo on either account (its safety check blocked downloading one; the workers have `worker_supports_references:false`),
+so the scenes were made by **ChatGPT/Codex through the VPS bridge** (`muse-vps` MCP, route `codex`, face still from the
+reel + a screenshot of the Neonbox cover as a style reference). Images are private and stay local (`assets/broll/codex_env/`).
+- v003: Muse scene clips with the local cutout (rejected). v004: ChatGPT studio-style scenes in small cards.
+- **v005 (current)**: `work/previews/ecom_reel_v005_preview_mastered.mp4` (local), 88.9 s, 1080x1920 30 fps,
+  -14.1 LUFS / -1.3 dBTP, full decode OK, no black frames. Six environmental scenes full-screen with big lime headline.
+  Filler/pause cuts (2.3 s) in `work/storyboards/ecom_reel_filler_cuts_v004.json`, applied to the graded v003 footage
+  (`work/renders/ecom_reel_v005_graded.mp4`); captions shifted (`ecom_reel_v005.roman.captions.json`).
+  Generator: `work/tools/build_hf_v005.py` -> `work/hf/ecom_reel_v005/`.
+- Not cut (conflicting evidence between transcripts): a possible "aa" around 16.4 s (v003 time). Ask the user to name
+  any filler they still hear by second.
+- Open: user review of v005; full QA report (caption sync at every cut not checked frame by frame); final render.

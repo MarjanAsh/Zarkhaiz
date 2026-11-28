@@ -1,0 +1,2725 @@
+[
+ {
+  "words": [
+   {
+    "id": "c2:w389",
+    "text": "Client",
+    "kw": false,
+    "start": 0.1,
+    "end": 0.38
+   },
+   {
+    "id": "c2:w390",
+    "text": "kyun",
+    "kw": false,
+    "start": 0.38,
+    "end": 0.52
+   },
+   {
+    "id": "c2:w391",
+    "text": "nahi",
+    "kw": false,
+    "start": 0.52,
+    "end": 0.6
+   },
+   {
+    "id": "c2:w392",
+    "text": "aa",
+    "kw": false,
+    "start": 0.6,
+    "end": 0.7
+   },
+   {
+    "id": "c2:w393",
+    "text": "raha?",
+    "kw": false,
+    "start": 0.7,
+    "end": 0.78
+   }
+  ],
+  "big": false,
+  "start": 0.1,
+  "end": 0.78
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w394",
+    "text": "Is",
+    "kw": false,
+    "start": 0.78,
+    "end": 0.9
+   },
+   {
+    "id": "c2:w395",
+    "text": "ke",
+    "kw": false,
+    "start": 0.9,
+    "end": 0.98
+   },
+   {
+    "id": "c2:w396",
+    "text": "baad",
+    "kw": false,
+    "start": 0.98,
+    "end": 1.08
+   }
+  ],
+  "big": false,
+  "start": 0.78,
+  "end": 1.08
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w397",
+    "text": "bik",
+    "kw": false,
+    "start": 1.08,
+    "end": 1.3
+   },
+   {
+    "id": "c2:w398",
+    "text": "kyun",
+    "kw": false,
+    "start": 1.3,
+    "end": 1.48
+   },
+   {
+    "id": "c2:w399",
+    "text": "nahi",
+    "kw": false,
+    "start": 1.48,
+    "end": 1.56
+   },
+   {
+    "id": "c2:w400",
+    "text": "raha?",
+    "kw": false,
+    "start": 1.56,
+    "end": 1.72
+   }
+  ],
+  "big": false,
+  "start": 1.08,
+  "end": 1.72
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w401",
+    "text": "Bhai,",
+    "kw": false,
+    "start": 1.72,
+    "end": 2.0
+   },
+   {
+    "id": "c2:w402",
+    "text": "KAB",
+    "kw": true,
+    "start": 2.0,
+    "end": 2.22
+   },
+   {
+    "id": "c2:w403",
+    "text": "BIKEGA?",
+    "kw": true,
+    "start": 2.22,
+    "end": 2.68
+   }
+  ],
+  "big": false,
+  "start": 1.72,
+  "end": 3.03
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w406",
+    "text": "Din",
+    "kw": false,
+    "start": 3.16,
+    "end": 3.32
+   },
+   {
+    "id": "c2:w407",
+    "text": "ho",
+    "kw": false,
+    "start": 3.32,
+    "end": 3.44
+   },
+   {
+    "id": "c2:w408",
+    "text": "gaye",
+    "kw": false,
+    "start": 3.44,
+    "end": 3.62
+   },
+   {
+    "id": "c2:w409",
+    "text": "hain,",
+    "kw": false,
+    "start": 3.62,
+    "end": 3.8
+   }
+  ],
+  "big": false,
+  "start": 3.16,
+  "end": 4.087
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w410",
+    "text": "Hafta",
+    "kw": false,
+    "start": 4.087,
+    "end": 4.487
+   },
+   {
+    "id": "c2:w411",
+    "text": "ho",
+    "kw": false,
+    "start": 4.487,
+    "end": 4.607
+   },
+   {
+    "id": "c2:w412",
+    "text": "gaya",
+    "kw": false,
+    "start": 4.607,
+    "end": 4.767
+   },
+   {
+    "id": "c2:w413",
+    "text": "hai,",
+    "kw": false,
+    "start": 4.767,
+    "end": 4.847
+   }
+  ],
+  "big": false,
+  "start": 4.087,
+  "end": 4.847
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w414",
+    "text": "ek",
+    "kw": false,
+    "start": 4.847,
+    "end": 5.047
+   },
+   {
+    "id": "c2:w415",
+    "text": "bhi",
+    "kw": false,
+    "start": 5.047,
+    "end": 5.167
+   },
+   {
+    "id": "c2:w416",
+    "text": "ORDER",
+    "kw": true,
+    "start": 5.167,
+    "end": 5.427
+   },
+   {
+    "id": "c2:w417",
+    "text": "nahi",
+    "kw": false,
+    "start": 5.427,
+    "end": 5.527
+   },
+   {
+    "id": "c2:w418",
+    "text": "aaya",
+    "kw": false,
+    "start": 5.527,
+    "end": 5.687
+   }
+  ],
+  "big": false,
+  "start": 4.847,
+  "end": 5.78
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w103",
+    "text": "E-commerce",
+    "kw": false,
+    "start": 5.78,
+    "end": 6.26
+   },
+   {
+    "id": "c1:w104",
+    "text": "BUSINESS",
+    "kw": true,
+    "start": 6.26,
+    "end": 6.54
+   },
+   {
+    "id": "c1:w105",
+    "text": "OWNER",
+    "kw": true,
+    "start": 6.54,
+    "end": 6.86
+   }
+  ],
+  "big": false,
+  "start": 5.78,
+  "end": 7.06
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w107",
+    "text": "aap",
+    "kw": false,
+    "start": 7.06,
+    "end": 7.2
+   },
+   {
+    "id": "c1:w108",
+    "text": "ko",
+    "kw": false,
+    "start": 7.2,
+    "end": 7.32
+   },
+   {
+    "id": "c1:w109",
+    "text": "yeh",
+    "kw": false,
+    "start": 7.32,
+    "end": 7.44
+   },
+   {
+    "id": "c1:w110",
+    "text": "cheez",
+    "kw": false,
+    "start": 7.44,
+    "end": 7.74
+   }
+  ],
+  "big": false,
+  "start": 7.06,
+  "end": 7.74
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w111",
+    "text": "bata",
+    "kw": false,
+    "start": 7.74,
+    "end": 8.66
+   },
+   {
+    "id": "c1:w112",
+    "text": "raha",
+    "kw": false,
+    "start": 8.66,
+    "end": 8.8
+   },
+   {
+    "id": "c1:w113",
+    "text": "hoon",
+    "kw": false,
+    "start": 8.8,
+    "end": 8.82
+   }
+  ],
+  "big": false,
+  "start": 7.74,
+  "end": 8.82
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w114",
+    "text": "ke",
+    "kw": false,
+    "start": 8.82,
+    "end": 8.96
+   },
+   {
+    "id": "c1:w115",
+    "text": "hamari",
+    "kw": false,
+    "start": 8.96,
+    "end": 9.54
+   }
+  ],
+  "big": false,
+  "start": 8.82,
+  "end": 9.54
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w116",
+    "text": "MARKETING",
+    "kw": true,
+    "start": 9.54,
+    "end": 10.34
+   },
+   {
+    "id": "c1:w117",
+    "text": "AGENCY",
+    "kw": true,
+    "start": 10.34,
+    "end": 10.74
+   },
+   {
+    "id": "c1:w118",
+    "text": "hai",
+    "kw": false,
+    "start": 10.74,
+    "end": 10.96
+   }
+  ],
+  "big": false,
+  "start": 9.54,
+  "end": 11.08
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w149",
+    "text": "hai",
+    "kw": false,
+    "start": 11.08,
+    "end": 11.2
+   },
+   {
+    "id": "c2:w150",
+    "text": "ke",
+    "kw": false,
+    "start": 11.2,
+    "end": 11.32
+   },
+   {
+    "id": "c2:w151",
+    "text": "aap",
+    "kw": false,
+    "start": 11.32,
+    "end": 11.48
+   },
+   {
+    "id": "c2:w152",
+    "text": "ko",
+    "kw": false,
+    "start": 11.48,
+    "end": 11.68
+   }
+  ],
+  "big": false,
+  "start": 11.08,
+  "end": 11.68
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w153",
+    "text": "SHOP",
+    "kw": true,
+    "start": 11.68,
+    "end": 12.32
+   },
+   {
+    "id": "c2:w154",
+    "text": "buy",
+    "kw": false,
+    "start": 12.32,
+    "end": 12.58
+   },
+   {
+    "id": "c2:w155",
+    "text": "nahi",
+    "kw": false,
+    "start": 12.58,
+    "end": 12.64
+   },
+   {
+    "id": "c2:w156",
+    "text": "karni",
+    "kw": false,
+    "start": 12.64,
+    "end": 12.92
+   },
+   {
+    "id": "c2:w157",
+    "text": "padti,",
+    "kw": false,
+    "start": 12.92,
+    "end": 13.16
+   }
+  ],
+  "big": false,
+  "start": 11.68,
+  "end": 13.16
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w158",
+    "text": "shop",
+    "kw": false,
+    "start": 13.16,
+    "end": 13.46
+   },
+   {
+    "id": "c2:w159",
+    "text": "buy",
+    "kw": false,
+    "start": 13.46,
+    "end": 13.7
+   },
+   {
+    "id": "c2:w160",
+    "text": "karni",
+    "kw": false,
+    "start": 13.7,
+    "end": 13.94
+   },
+   {
+    "id": "c2:w161",
+    "text": "padti",
+    "kw": false,
+    "start": 13.94,
+    "end": 14.18
+   },
+   {
+    "id": "c2:w162",
+    "text": "hai,",
+    "kw": false,
+    "start": 14.18,
+    "end": 14.24
+   }
+  ],
+  "big": false,
+  "start": 13.16,
+  "end": 14.24
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w163",
+    "text": "aap",
+    "kw": false,
+    "start": 14.24,
+    "end": 14.36
+   },
+   {
+    "id": "c2:w164",
+    "text": "ko",
+    "kw": false,
+    "start": 14.36,
+    "end": 14.5
+   },
+   {
+    "id": "c2:w165",
+    "text": "LAKHON",
+    "kw": true,
+    "start": 14.5,
+    "end": 15.18
+   },
+   {
+    "id": "c2:w166",
+    "text": "RUPAY",
+    "kw": true,
+    "start": 15.18,
+    "end": 15.38
+   },
+   {
+    "id": "c2:w167",
+    "text": "lagenge",
+    "kw": false,
+    "start": 15.38,
+    "end": 15.58
+   }
+  ],
+  "big": false,
+  "start": 14.24,
+  "end": 15.633
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w168",
+    "text": "ya",
+    "kw": false,
+    "start": 15.92,
+    "end": 16.4
+   },
+   {
+    "id": "c2:w169",
+    "text": "RENT",
+    "kw": true,
+    "start": 16.4,
+    "end": 16.88
+   },
+   {
+    "id": "c2:w170",
+    "text": "karni",
+    "kw": false,
+    "start": 16.88,
+    "end": 17.16
+   },
+   {
+    "id": "c2:w171",
+    "text": "padti",
+    "kw": false,
+    "start": 17.16,
+    "end": 17.42
+   },
+   {
+    "id": "c2:w172",
+    "text": "hai",
+    "kw": false,
+    "start": 17.42,
+    "end": 17.48
+   }
+  ],
+  "big": false,
+  "start": 15.92,
+  "end": 17.48
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w173",
+    "text": "jis",
+    "kw": false,
+    "start": 17.48,
+    "end": 17.64
+   },
+   {
+    "id": "c2:w174",
+    "text": "mein",
+    "kw": false,
+    "start": 17.64,
+    "end": 17.74
+   },
+   {
+    "id": "c2:w175",
+    "text": "aap",
+    "kw": false,
+    "start": 17.74,
+    "end": 17.84
+   },
+   {
+    "id": "c2:w176",
+    "text": "ko",
+    "kw": false,
+    "start": 17.84,
+    "end": 17.94
+   },
+   {
+    "id": "c2:w177",
+    "text": "advance",
+    "kw": false,
+    "start": 17.94,
+    "end": 18.3
+   }
+  ],
+  "big": false,
+  "start": 17.48,
+  "end": 18.3
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w178",
+    "text": "dene",
+    "kw": false,
+    "start": 18.3,
+    "end": 18.48
+   },
+   {
+    "id": "c2:w179",
+    "text": "padte",
+    "kw": false,
+    "start": 18.48,
+    "end": 18.82
+   },
+   {
+    "id": "c2:w180",
+    "text": "hain",
+    "kw": false,
+    "start": 18.82,
+    "end": 18.94
+   },
+   {
+    "id": "c2:w181",
+    "text": "HAZARON",
+    "kw": true,
+    "start": 18.967,
+    "end": 19.4
+   },
+   {
+    "id": "c2:w182",
+    "text": "rupay,",
+    "kw": false,
+    "start": 19.4,
+    "end": 19.553
+   }
+  ],
+  "big": false,
+  "start": 18.3,
+  "end": 19.553
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w183",
+    "text": "jabke",
+    "kw": false,
+    "start": 19.553,
+    "end": 20.013
+   },
+   {
+    "id": "c2:w184",
+    "text": "aap",
+    "kw": false,
+    "start": 20.013,
+    "end": 20.473
+   },
+   {
+    "id": "c2:w185",
+    "text": "ko",
+    "kw": false,
+    "start": 20.473,
+    "end": 20.753
+   },
+   {
+    "id": "c2:w186",
+    "text": "ONLINE",
+    "kw": true,
+    "start": 20.753,
+    "end": 21.313
+   },
+   {
+    "id": "c2:w188",
+    "text": "STORE",
+    "kw": true,
+    "start": 21.313,
+    "end": 21.593
+   }
+  ],
+  "big": false,
+  "start": 19.553,
+  "end": 21.593
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w189",
+    "text": "ke",
+    "kw": false,
+    "start": 21.593,
+    "end": 21.713
+   },
+   {
+    "id": "c2:w190",
+    "text": "upar",
+    "kw": false,
+    "start": 21.713,
+    "end": 21.913
+   },
+   {
+    "id": "c2:w191",
+    "text": "itna...",
+    "kw": false,
+    "start": 21.913,
+    "end": 22.1
+   }
+  ],
+  "big": false,
+  "start": 21.593,
+  "end": 22.1
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w291",
+    "text": "Lekin",
+    "kw": false,
+    "start": 22.1,
+    "end": 22.527
+   },
+   {
+    "id": "c2:w292",
+    "text": "jo",
+    "kw": false,
+    "start": 22.527,
+    "end": 22.967
+   },
+   {
+    "id": "c2:w293",
+    "text": "log",
+    "kw": false,
+    "start": 22.967,
+    "end": 23.167
+   },
+   {
+    "id": "c2:w294",
+    "text": "yeh",
+    "kw": false,
+    "start": 23.167,
+    "end": 23.267
+   },
+   {
+    "id": "c2:w295",
+    "text": "samajhte",
+    "kw": false,
+    "start": 23.267,
+    "end": 23.587
+   },
+   {
+    "id": "c2:w296",
+    "text": "hain",
+    "kw": false,
+    "start": 23.587,
+    "end": 23.687
+   }
+  ],
+  "big": false,
+  "start": 22.1,
+  "end": 23.687
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w297",
+    "text": "ke",
+    "kw": false,
+    "start": 23.687,
+    "end": 23.787
+   },
+   {
+    "id": "c2:w298",
+    "text": "shayad",
+    "kw": false,
+    "start": 23.787,
+    "end": 24.067
+   },
+   {
+    "id": "c2:w299",
+    "text": "itna",
+    "kw": false,
+    "start": 24.067,
+    "end": 24.387
+   },
+   {
+    "id": "c2:w300",
+    "text": "hi",
+    "kw": false,
+    "start": 24.387,
+    "end": 24.507
+   },
+   {
+    "id": "c2:w301",
+    "text": "paisa",
+    "kw": false,
+    "start": 24.507,
+    "end": 24.807
+   },
+   {
+    "id": "c2:w302",
+    "text": "lagta",
+    "kw": false,
+    "start": 24.807,
+    "end": 25.087
+   },
+   {
+    "id": "c2:w303",
+    "text": "hai",
+    "kw": false,
+    "start": 25.087,
+    "end": 25.127
+   }
+  ],
+  "big": false,
+  "start": 23.687,
+  "end": 25.127
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w304",
+    "text": "AISA",
+    "kw": true,
+    "start": 25.127,
+    "end": 25.867
+   },
+   {
+    "id": "c2:w305",
+    "text": "NAHI",
+    "kw": true,
+    "start": 25.867,
+    "end": 26.027
+   },
+   {
+    "id": "c2:w306",
+    "text": "hai.",
+    "kw": false,
+    "start": 26.027,
+    "end": 26.227
+   }
+  ],
+  "big": false,
+  "start": 25.127,
+  "end": 26.227
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w307",
+    "text": "Lekin",
+    "kw": false,
+    "start": 26.227,
+    "end": 26.82
+   },
+   {
+    "id": "c2:w308",
+    "text": "is",
+    "kw": false,
+    "start": 26.82,
+    "end": 27.1
+   },
+   {
+    "id": "c2:w309",
+    "text": "ke",
+    "kw": false,
+    "start": 27.1,
+    "end": 27.26
+   },
+   {
+    "id": "c2:w310",
+    "text": "liye",
+    "kw": false,
+    "start": 27.26,
+    "end": 27.4
+   }
+  ],
+  "big": false,
+  "start": 26.227,
+  "end": 27.4
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w311",
+    "text": "SABR",
+    "kw": true,
+    "start": 27.4,
+    "end": 27.84
+   },
+   {
+    "id": "c2:w313",
+    "text": "hi",
+    "kw": false,
+    "start": 28.346,
+    "end": 28.506
+   },
+   {
+    "id": "c2:w314",
+    "text": "lagta",
+    "kw": false,
+    "start": 28.506,
+    "end": 28.786
+   },
+   {
+    "id": "c2:w315",
+    "text": "hai",
+    "kw": false,
+    "start": 28.786,
+    "end": 28.846
+   }
+  ],
+  "big": false,
+  "start": 27.4,
+  "end": 28.846
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w316",
+    "text": "jitna",
+    "kw": false,
+    "start": 28.846,
+    "end": 29.226
+   },
+   {
+    "id": "c2:w317",
+    "text": "ek",
+    "kw": false,
+    "start": 29.366,
+    "end": 29.92
+   }
+  ],
+  "big": false,
+  "start": 28.846,
+  "end": 29.92
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w318",
+    "text": "NEW",
+    "kw": true,
+    "start": 29.92,
+    "end": 30.66
+   },
+   {
+    "id": "c2:w319",
+    "text": "BUSINESS",
+    "kw": true,
+    "start": 30.66,
+    "end": 31.0
+   },
+   {
+    "id": "c2:w320",
+    "text": "ko",
+    "kw": false,
+    "start": 31.0,
+    "end": 31.26
+   }
+  ],
+  "big": false,
+  "start": 29.92,
+  "end": 31.4
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w321",
+    "text": "grow",
+    "kw": false,
+    "start": 31.4,
+    "end": 32.127
+   },
+   {
+    "id": "c2:w322",
+    "text": "karte",
+    "kw": false,
+    "start": 32.127,
+    "end": 32.487
+   },
+   {
+    "id": "c2:w323",
+    "text": "hue",
+    "kw": false,
+    "start": 32.487,
+    "end": 32.667
+   }
+  ],
+  "big": false,
+  "start": 31.4,
+  "end": 32.667
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w324",
+    "text": "ya",
+    "kw": false,
+    "start": 32.667,
+    "end": 32.867
+   },
+   {
+    "id": "c2:w325",
+    "text": "usay",
+    "kw": false,
+    "start": 32.867,
+    "end": 33.127
+   },
+   {
+    "id": "c2:w326",
+    "text": "stand",
+    "kw": false,
+    "start": 33.127,
+    "end": 33.487
+   },
+   {
+    "id": "c2:w327",
+    "text": "lete",
+    "kw": false,
+    "start": 33.487,
+    "end": 33.907
+   },
+   {
+    "id": "c2:w328",
+    "text": "hue",
+    "kw": false,
+    "start": 33.907,
+    "end": 34.047
+   }
+  ],
+  "big": false,
+  "start": 32.667,
+  "end": 34.047
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w329",
+    "text": "lagta",
+    "kw": false,
+    "start": 34.047,
+    "end": 34.287
+   },
+   {
+    "id": "c2:w330",
+    "text": "hai.",
+    "kw": false,
+    "start": 34.287,
+    "end": 34.337
+   }
+  ],
+  "big": false,
+  "start": 34.047,
+  "end": 34.614
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w370",
+    "text": "Aksar",
+    "kw": false,
+    "start": 34.614,
+    "end": 34.894
+   },
+   {
+    "id": "c2:w371",
+    "text": "logon",
+    "kw": false,
+    "start": 34.894,
+    "end": 35.174
+   },
+   {
+    "id": "c2:w372",
+    "text": "ka",
+    "kw": false,
+    "start": 35.174,
+    "end": 35.294
+   },
+   {
+    "id": "c2:w373",
+    "text": "maine",
+    "kw": false,
+    "start": 35.294,
+    "end": 35.514
+   },
+   {
+    "id": "c2:w375",
+    "text": "dekha",
+    "kw": false,
+    "start": 35.514,
+    "end": 35.774
+   }
+  ],
+  "big": false,
+  "start": 34.614,
+  "end": 35.774
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w376",
+    "text": "ke",
+    "kw": false,
+    "start": 35.774,
+    "end": 35.894
+   },
+   {
+    "id": "c2:w377",
+    "text": "WEBSITE",
+    "kw": true,
+    "start": 35.894,
+    "end": 36.514
+   },
+   {
+    "id": "c2:w379",
+    "text": "banayi",
+    "kw": false,
+    "start": 36.634,
+    "end": 37.087
+   },
+   {
+    "id": "c2:w380",
+    "text": "hai,",
+    "kw": false,
+    "start": 37.087,
+    "end": 37.267
+   }
+  ],
+  "big": false,
+  "start": 35.774,
+  "end": 37.534
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w381",
+    "text": "STOCK",
+    "kw": true,
+    "start": 37.534,
+    "end": 38.034
+   },
+   {
+    "id": "c2:w382",
+    "text": "le",
+    "kw": false,
+    "start": 38.034,
+    "end": 38.234
+   },
+   {
+    "id": "c2:w383",
+    "text": "liya",
+    "kw": false,
+    "start": 38.234,
+    "end": 38.494
+   },
+   {
+    "id": "c2:w384",
+    "text": "hai,",
+    "kw": false,
+    "start": 38.494,
+    "end": 38.754
+   }
+  ],
+  "big": false,
+  "start": 37.534,
+  "end": 38.754
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w385",
+    "text": "aur",
+    "kw": false,
+    "start": 38.754,
+    "end": 39.334
+   },
+   {
+    "id": "c2:w386",
+    "text": "us",
+    "kw": false,
+    "start": 39.334,
+    "end": 39.674
+   },
+   {
+    "id": "c2:w387",
+    "text": "ke",
+    "kw": false,
+    "start": 39.674,
+    "end": 39.754
+   },
+   {
+    "id": "c2:w388",
+    "text": "baad",
+    "kw": false,
+    "start": 39.754,
+    "end": 39.834
+   }
+  ],
+  "big": false,
+  "start": 38.754,
+  "end": 39.834
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w419",
+    "text": "Hafte",
+    "kw": false,
+    "start": 39.834,
+    "end": 40.32
+   },
+   {
+    "id": "c2:w420",
+    "text": "mein",
+    "kw": false,
+    "start": 40.32,
+    "end": 40.42
+   },
+   {
+    "id": "c2:w421",
+    "text": "bhai",
+    "kw": false,
+    "start": 40.42,
+    "end": 40.7
+   }
+  ],
+  "big": false,
+  "start": 39.834,
+  "end": 40.7
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w422",
+    "text": "KOI",
+    "kw": true,
+    "start": 40.7,
+    "end": 40.96
+   },
+   {
+    "id": "c2:w423",
+    "text": "ORDER",
+    "kw": true,
+    "start": 40.96,
+    "end": 41.24
+   },
+   {
+    "id": "c2:w424",
+    "text": "NAHI",
+    "kw": true,
+    "start": 41.24,
+    "end": 41.36
+   },
+   {
+    "id": "c2:w425",
+    "text": "AATA",
+    "kw": true,
+    "start": 41.36,
+    "end": 41.68
+   }
+  ],
+  "big": true,
+  "start": 40.7,
+  "end": 41.734
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w486",
+    "text": "Bikna",
+    "kw": false,
+    "start": 41.734,
+    "end": 42.12
+   },
+   {
+    "id": "c2:w487",
+    "text": "shuru",
+    "kw": false,
+    "start": 42.12,
+    "end": 42.36
+   },
+   {
+    "id": "c2:w488",
+    "text": "ho",
+    "kw": false,
+    "start": 42.36,
+    "end": 42.44
+   },
+   {
+    "id": "c2:w489",
+    "text": "jaye",
+    "kw": false,
+    "start": 42.44,
+    "end": 42.58
+   }
+  ],
+  "big": false,
+  "start": 41.734,
+  "end": 42.58
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w490",
+    "text": "pehle",
+    "kw": false,
+    "start": 42.58,
+    "end": 42.9
+   },
+   {
+    "id": "c2:w491",
+    "text": "DIN",
+    "kw": true,
+    "start": 42.9,
+    "end": 43.08
+   },
+   {
+    "id": "c2:w492",
+    "text": "hi,",
+    "kw": false,
+    "start": 43.08,
+    "end": 43.24
+   }
+  ],
+  "big": false,
+  "start": 42.58,
+  "end": 43.59
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w494",
+    "text": "HAFTE",
+    "kw": true,
+    "start": 43.64,
+    "end": 43.94
+   },
+   {
+    "id": "c2:w495",
+    "text": "hi,",
+    "kw": false,
+    "start": 43.94,
+    "end": 44.1
+   }
+  ],
+  "big": false,
+  "start": 43.64,
+  "end": 44.1
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w496",
+    "text": "pehle",
+    "kw": false,
+    "start": 44.1,
+    "end": 44.46
+   },
+   {
+    "id": "c2:w497",
+    "text": "MAHINE",
+    "kw": true,
+    "start": 44.46,
+    "end": 44.8
+   },
+   {
+    "id": "c2:w498",
+    "text": "hi,",
+    "kw": false,
+    "start": 44.8,
+    "end": 44.98
+   }
+  ],
+  "big": false,
+  "start": 44.1,
+  "end": 44.98
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w499",
+    "text": "pehle",
+    "kw": false,
+    "start": 44.98,
+    "end": 45.46
+   },
+   {
+    "id": "c2:w500",
+    "text": "DO",
+    "kw": true,
+    "start": 45.46,
+    "end": 45.88
+   },
+   {
+    "id": "c2:w501",
+    "text": "MAHINE",
+    "kw": true,
+    "start": 45.88,
+    "end": 46.22
+   },
+   {
+    "id": "c2:w502",
+    "text": "hi,",
+    "kw": false,
+    "start": 46.22,
+    "end": 46.42
+   }
+  ],
+  "big": false,
+  "start": 44.98,
+  "end": 46.6
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w503",
+    "text": "ZAROORI",
+    "kw": true,
+    "start": 46.6,
+    "end": 47.107
+   },
+   {
+    "id": "c2:w504",
+    "text": "NAHI",
+    "kw": true,
+    "start": 47.107,
+    "end": 47.207
+   },
+   {
+    "id": "c2:w505",
+    "text": "HAI",
+    "kw": true,
+    "start": 47.207,
+    "end": 47.467
+   }
+  ],
+  "big": true,
+  "start": 46.6,
+  "end": 47.817
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w506",
+    "text": "Time",
+    "kw": false,
+    "start": 48.107,
+    "end": 48.607
+   },
+   {
+    "id": "c2:w507",
+    "text": "lagta",
+    "kw": false,
+    "start": 48.607,
+    "end": 48.987
+   },
+   {
+    "id": "c2:w508",
+    "text": "hai.",
+    "kw": false,
+    "start": 48.987,
+    "end": 49.167
+   }
+  ],
+  "big": false,
+  "start": 48.107,
+  "end": 49.167
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w509",
+    "text": "Yeh",
+    "kw": false,
+    "start": 49.167,
+    "end": 49.58
+   },
+   {
+    "id": "c2:w510",
+    "text": "ek",
+    "kw": false,
+    "start": 49.58,
+    "end": 49.7
+   },
+   {
+    "id": "c2:w511",
+    "text": "poora",
+    "kw": false,
+    "start": 49.7,
+    "end": 50.32
+   }
+  ],
+  "big": false,
+  "start": 49.167,
+  "end": 50.32
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w512",
+    "text": "PROCESS",
+    "kw": true,
+    "start": 50.32,
+    "end": 50.68
+   },
+   {
+    "id": "c2:w513",
+    "text": "hota",
+    "kw": false,
+    "start": 50.68,
+    "end": 50.94
+   },
+   {
+    "id": "c2:w514",
+    "text": "hai",
+    "kw": false,
+    "start": 50.94,
+    "end": 51.04
+   }
+  ],
+  "big": false,
+  "start": 50.32,
+  "end": 51.04
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w515",
+    "text": "is",
+    "kw": false,
+    "start": 51.04,
+    "end": 51.44
+   },
+   {
+    "id": "c2:w516",
+    "text": "ke",
+    "kw": false,
+    "start": 51.44,
+    "end": 51.54
+   },
+   {
+    "id": "c2:w517",
+    "text": "baad",
+    "kw": false,
+    "start": 51.54,
+    "end": 51.76
+   },
+   {
+    "id": "c2:w518",
+    "text": "ja",
+    "kw": false,
+    "start": 51.76,
+    "end": 51.96
+   },
+   {
+    "id": "c2:w519",
+    "text": "ke",
+    "kw": false,
+    "start": 51.96,
+    "end": 52.1
+   }
+  ],
+  "big": false,
+  "start": 51.04,
+  "end": 52.1
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w520",
+    "text": "yeh",
+    "kw": false,
+    "start": 52.1,
+    "end": 52.32
+   },
+   {
+    "id": "c2:w521",
+    "text": "cheez",
+    "kw": false,
+    "start": 52.32,
+    "end": 52.9
+   },
+   {
+    "id": "c2:w522",
+    "text": "chalti",
+    "kw": false,
+    "start": 52.9,
+    "end": 53.24
+   },
+   {
+    "id": "c2:w523",
+    "text": "hai",
+    "kw": false,
+    "start": 53.24,
+    "end": 53.433
+   }
+  ],
+  "big": false,
+  "start": 52.1,
+  "end": 53.513
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w524",
+    "text": "Aisa",
+    "kw": false,
+    "start": 53.513,
+    "end": 54.013
+   },
+   {
+    "id": "c2:w525",
+    "text": "kabhi",
+    "kw": false,
+    "start": 54.013,
+    "end": 54.333
+   },
+   {
+    "id": "c2:w526",
+    "text": "bhi",
+    "kw": false,
+    "start": 54.333,
+    "end": 54.473
+   }
+  ],
+  "big": false,
+  "start": 53.513,
+  "end": 54.473
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w527",
+    "text": "koi",
+    "kw": false,
+    "start": 54.473,
+    "end": 54.693
+   },
+   {
+    "id": "c2:w528",
+    "text": "bhi",
+    "kw": false,
+    "start": 54.693,
+    "end": 54.813
+   }
+  ],
+  "big": false,
+  "start": 54.473,
+  "end": 54.813
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w529",
+    "text": "JAADU",
+    "kw": true,
+    "start": 54.813,
+    "end": 55.153
+   },
+   {
+    "id": "c2:w530",
+    "text": "KA",
+    "kw": true,
+    "start": 55.153,
+    "end": 55.253
+   },
+   {
+    "id": "c2:w531",
+    "text": "CHIRAGH",
+    "kw": true,
+    "start": 55.253,
+    "end": 55.573
+   }
+  ],
+  "big": true,
+  "start": 54.813,
+  "end": 55.573
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w532",
+    "text": "kisi",
+    "kw": false,
+    "start": 55.573,
+    "end": 55.853
+   },
+   {
+    "id": "c2:w533",
+    "text": "ke",
+    "kw": false,
+    "start": 55.853,
+    "end": 55.953
+   },
+   {
+    "id": "c2:w534",
+    "text": "paas",
+    "kw": false,
+    "start": 55.953,
+    "end": 56.173
+   }
+  ],
+  "big": false,
+  "start": 55.573,
+  "end": 56.173
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w535",
+    "text": "nahi",
+    "kw": false,
+    "start": 56.173,
+    "end": 56.293
+   },
+   {
+    "id": "c2:w536",
+    "text": "hota.",
+    "kw": false,
+    "start": 56.293,
+    "end": 56.593
+   }
+  ],
+  "big": false,
+  "start": 56.173,
+  "end": 56.793
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w542",
+    "text": "Agar",
+    "kw": false,
+    "start": 56.793,
+    "end": 57.033
+   },
+   {
+    "id": "c2:w543",
+    "text": "kisi",
+    "kw": false,
+    "start": 57.033,
+    "end": 57.533
+   },
+   {
+    "id": "c2:w544",
+    "text": "AGENCY",
+    "kw": true,
+    "start": 57.533,
+    "end": 58.093
+   },
+   {
+    "id": "c2:w545",
+    "text": "ko",
+    "kw": false,
+    "start": 58.093,
+    "end": 58.333
+   }
+  ],
+  "big": false,
+  "start": 56.793,
+  "end": 58.333
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w546",
+    "text": "hire",
+    "kw": false,
+    "start": 58.333,
+    "end": 58.66
+   },
+   {
+    "id": "c2:w547",
+    "text": "kar",
+    "kw": false,
+    "start": 58.66,
+    "end": 58.82
+   },
+   {
+    "id": "c2:w548",
+    "text": "liya,",
+    "kw": false,
+    "start": 58.82,
+    "end": 59.04
+   }
+  ],
+  "big": false,
+  "start": 58.333,
+  "end": 59.08
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w600",
+    "text": "to",
+    "kw": false,
+    "start": 59.08,
+    "end": 59.38
+   },
+   {
+    "id": "c2:w601",
+    "text": "is",
+    "kw": false,
+    "start": 59.38,
+    "end": 59.68
+   },
+   {
+    "id": "c2:w602",
+    "text": "ka",
+    "kw": false,
+    "start": 59.68,
+    "end": 59.84
+   },
+   {
+    "id": "c2:w603",
+    "text": "matlab",
+    "kw": false,
+    "start": 59.84,
+    "end": 60.24
+   }
+  ],
+  "big": false,
+  "start": 59.08,
+  "end": 60.24
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w604",
+    "text": "yeh",
+    "kw": false,
+    "start": 60.24,
+    "end": 60.42
+   },
+   {
+    "id": "c2:w605",
+    "text": "nahi",
+    "kw": false,
+    "start": 60.42,
+    "end": 60.7
+   },
+   {
+    "id": "c2:w606",
+    "text": "hai",
+    "kw": false,
+    "start": 60.7,
+    "end": 60.86
+   },
+   {
+    "id": "c2:w607",
+    "text": "ke",
+    "kw": false,
+    "start": 60.86,
+    "end": 61.02
+   }
+  ],
+  "big": false,
+  "start": 60.24,
+  "end": 61.02
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w608",
+    "text": "woh",
+    "kw": false,
+    "start": 61.02,
+    "end": 61.26
+   },
+   {
+    "id": "c2:w609",
+    "text": "DOOSRE",
+    "kw": true,
+    "start": 61.26,
+    "end": 61.9
+   },
+   {
+    "id": "c2:w610",
+    "text": "DIN",
+    "kw": true,
+    "start": 61.9,
+    "end": 62.06
+   }
+  ],
+  "big": false,
+  "start": 61.02,
+  "end": 62.3
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w611",
+    "text": "customer",
+    "kw": false,
+    "start": 62.3,
+    "end": 62.687
+   },
+   {
+    "id": "c2:w612",
+    "text": "ko",
+    "kw": false,
+    "start": 62.687,
+    "end": 62.867
+   }
+  ],
+  "big": false,
+  "start": 62.3,
+  "end": 62.867
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w613",
+    "text": "GHAR",
+    "kw": true,
+    "start": 62.867,
+    "end": 63.147
+   },
+   {
+    "id": "c2:w614",
+    "text": "SE",
+    "kw": true,
+    "start": 63.147,
+    "end": 63.267
+   },
+   {
+    "id": "c2:w615",
+    "text": "PAKAR",
+    "kw": true,
+    "start": 63.267,
+    "end": 63.487
+   },
+   {
+    "id": "c2:w616",
+    "text": "KE",
+    "kw": true,
+    "start": 63.487,
+    "end": 63.567
+   }
+  ],
+  "big": true,
+  "start": 62.867,
+  "end": 63.567
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w617",
+    "text": "le",
+    "kw": false,
+    "start": 63.567,
+    "end": 63.687
+   },
+   {
+    "id": "c2:w618",
+    "text": "aayega!",
+    "kw": false,
+    "start": 63.687,
+    "end": 64.147
+   }
+  ],
+  "big": false,
+  "start": 63.567,
+  "end": 64.2
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w644",
+    "text": "SEO",
+    "kw": true,
+    "start": 64.2,
+    "end": 64.733
+   },
+   {
+    "id": "c2:w646",
+    "text": "karni",
+    "kw": false,
+    "start": 64.733,
+    "end": 65.073
+   },
+   {
+    "id": "c2:w647",
+    "text": "hai,",
+    "kw": false,
+    "start": 65.073,
+    "end": 65.213
+   }
+  ],
+  "big": false,
+  "start": 64.2,
+  "end": 65.393
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w665",
+    "text": "SEARCH",
+    "kw": true,
+    "start": 65.393,
+    "end": 65.793
+   },
+   {
+    "id": "c2:w666",
+    "text": "mein",
+    "kw": false,
+    "start": 65.793,
+    "end": 65.893
+   },
+   {
+    "id": "c2:w667",
+    "text": "bhi",
+    "kw": false,
+    "start": 65.893,
+    "end": 66.053
+   },
+   {
+    "id": "c2:w668",
+    "text": "aayein,",
+    "kw": false,
+    "start": 66.053,
+    "end": 66.293
+   }
+  ],
+  "big": false,
+  "start": 65.393,
+  "end": 66.607
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w681",
+    "text": "CHATGPT",
+    "kw": true,
+    "start": 66.607,
+    "end": 67.007
+   },
+   {
+    "id": "c2:w684",
+    "text": "bhi",
+    "kw": false,
+    "start": 67.007,
+    "end": 67.147
+   }
+  ],
+  "big": false,
+  "start": 66.607,
+  "end": 67.147
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w685",
+    "text": "aap",
+    "kw": false,
+    "start": 67.147,
+    "end": 67.427
+   },
+   {
+    "id": "c2:w686",
+    "text": "ko",
+    "kw": false,
+    "start": 67.427,
+    "end": 67.707
+   },
+   {
+    "id": "c2:w687",
+    "text": "suggestions",
+    "kw": false,
+    "start": 67.707,
+    "end": 68.507
+   }
+  ],
+  "big": false,
+  "start": 67.147,
+  "end": 68.507
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w688",
+    "text": "mein",
+    "kw": false,
+    "start": 68.507,
+    "end": 68.627
+   },
+   {
+    "id": "c2:w689",
+    "text": "de",
+    "kw": false,
+    "start": 68.627,
+    "end": 68.787
+   },
+   {
+    "id": "c2:w690",
+    "text": "raha",
+    "kw": false,
+    "start": 68.787,
+    "end": 68.933
+   }
+  ],
+  "big": false,
+  "start": 68.507,
+  "end": 68.933
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w790",
+    "text": "Agar",
+    "kw": false,
+    "start": 68.933,
+    "end": 69.193
+   },
+   {
+    "id": "c2:w791",
+    "text": "us",
+    "kw": false,
+    "start": 69.193,
+    "end": 69.333
+   },
+   {
+    "id": "c2:w792",
+    "text": "ke",
+    "kw": false,
+    "start": 69.333,
+    "end": 69.433
+   },
+   {
+    "id": "c2:w793",
+    "text": "paas",
+    "kw": false,
+    "start": 69.433,
+    "end": 69.633
+   }
+  ],
+  "big": false,
+  "start": 68.933,
+  "end": 69.633
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w794",
+    "text": "itna",
+    "kw": false,
+    "start": 69.633,
+    "end": 69.913
+   },
+   {
+    "id": "c2:w795",
+    "text": "hi",
+    "kw": false,
+    "start": 69.913,
+    "end": 70.173
+   },
+   {
+    "id": "c2:w796",
+    "text": "aisa",
+    "kw": false,
+    "start": 70.173,
+    "end": 70.613
+   },
+   {
+    "id": "c2:w797",
+    "text": "koi",
+    "kw": false,
+    "start": 70.613,
+    "end": 70.793
+   }
+  ],
+  "big": false,
+  "start": 69.633,
+  "end": 70.793
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w798",
+    "text": "JAADU",
+    "kw": true,
+    "start": 70.793,
+    "end": 71.073
+   },
+   {
+    "id": "c2:w799",
+    "text": "hota,",
+    "kw": false,
+    "start": 71.073,
+    "end": 71.213
+   }
+  ],
+  "big": false,
+  "start": 70.793,
+  "end": 71.213
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w800",
+    "text": "to",
+    "kw": false,
+    "start": 71.213,
+    "end": 71.353
+   },
+   {
+    "id": "c2:w801",
+    "text": "woh",
+    "kw": false,
+    "start": 71.353,
+    "end": 71.493
+   },
+   {
+    "id": "c2:w802",
+    "text": "aap",
+    "kw": false,
+    "start": 71.493,
+    "end": 71.633
+   },
+   {
+    "id": "c2:w803",
+    "text": "ke",
+    "kw": false,
+    "start": 71.633,
+    "end": 71.733
+   },
+   {
+    "id": "c2:w804",
+    "text": "paas",
+    "kw": false,
+    "start": 71.733,
+    "end": 71.913
+   }
+  ],
+  "big": false,
+  "start": 71.213,
+  "end": 71.913
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w805",
+    "text": "EK",
+    "kw": true,
+    "start": 71.913,
+    "end": 72.093
+   },
+   {
+    "id": "c2:w806",
+    "text": "MAHINA",
+    "kw": true,
+    "start": 72.093,
+    "end": 72.393
+   },
+   {
+    "id": "c2:w807",
+    "text": "aata,",
+    "kw": false,
+    "start": 72.393,
+    "end": 72.653
+   }
+  ],
+  "big": false,
+  "start": 71.913,
+  "end": 73.003
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w808",
+    "text": "aap",
+    "kw": false,
+    "start": 73.333,
+    "end": 73.773
+   },
+   {
+    "id": "c2:w809",
+    "text": "se",
+    "kw": false,
+    "start": 73.773,
+    "end": 74.013
+   },
+   {
+    "id": "c2:w810",
+    "text": "PAISE",
+    "kw": true,
+    "start": 74.013,
+    "end": 74.413
+   },
+   {
+    "id": "c2:w811",
+    "text": "leta,",
+    "kw": false,
+    "start": 74.413,
+    "end": 74.713
+   }
+  ],
+  "big": false,
+  "start": 73.333,
+  "end": 74.713
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w812",
+    "text": "aur",
+    "kw": false,
+    "start": 74.713,
+    "end": 74.913
+   },
+   {
+    "id": "c2:w813",
+    "text": "agle",
+    "kw": false,
+    "start": 74.913,
+    "end": 75.133
+   },
+   {
+    "id": "c2:w814",
+    "text": "mahine",
+    "kw": false,
+    "start": 75.133,
+    "end": 75.333
+   }
+  ],
+  "big": false,
+  "start": 74.713,
+  "end": 75.333
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w815",
+    "text": "APNA",
+    "kw": true,
+    "start": 75.333,
+    "end": 75.553
+   },
+   {
+    "id": "c2:w816",
+    "text": "BUSINESS",
+    "kw": true,
+    "start": 75.553,
+    "end": 75.853
+   }
+  ],
+  "big": true,
+  "start": 75.333,
+  "end": 75.853
+ },
+ {
+  "words": [
+   {
+    "id": "c2:w817",
+    "text": "shuru",
+    "kw": false,
+    "start": 75.853,
+    "end": 76.113
+   },
+   {
+    "id": "c2:w818",
+    "text": "kar",
+    "kw": false,
+    "start": 76.113,
+    "end": 76.233
+   },
+   {
+    "id": "c2:w819",
+    "text": "leta!",
+    "kw": false,
+    "start": 76.233,
+    "end": 76.553
+   }
+  ],
+  "big": false,
+  "start": 75.853,
+  "end": 76.613
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w237",
+    "text": "HALAL",
+    "kw": true,
+    "start": 76.613,
+    "end": 77.133
+   },
+   {
+    "id": "c1:w238",
+    "text": "kaam",
+    "kw": false,
+    "start": 77.133,
+    "end": 77.393
+   },
+   {
+    "id": "c1:w239",
+    "text": "mein",
+    "kw": false,
+    "start": 77.393,
+    "end": 77.493
+   },
+   {
+    "id": "c1:w240",
+    "text": "waise",
+    "kw": false,
+    "start": 77.493,
+    "end": 77.813
+   },
+   {
+    "id": "c1:w241",
+    "text": "bhi",
+    "kw": false,
+    "start": 77.813,
+    "end": 78.013
+   }
+  ],
+  "big": false,
+  "start": 76.613,
+  "end": 78.1
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w242",
+    "text": "TIME",
+    "kw": true,
+    "start": 78.1,
+    "end": 78.58
+   },
+   {
+    "id": "c1:w243",
+    "text": "lagta",
+    "kw": false,
+    "start": 78.58,
+    "end": 78.9
+   },
+   {
+    "id": "c1:w244",
+    "text": "hai,",
+    "kw": false,
+    "start": 78.9,
+    "end": 79.0
+   }
+  ],
+  "big": false,
+  "start": 78.1,
+  "end": 79.0
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w245",
+    "text": "HALAL",
+    "kw": true,
+    "start": 79.0,
+    "end": 79.44
+   },
+   {
+    "id": "c1:w246",
+    "text": "ki",
+    "kw": false,
+    "start": 79.44,
+    "end": 79.58
+   },
+   {
+    "id": "c1:w247",
+    "text": "shaan",
+    "kw": false,
+    "start": 79.58,
+    "end": 79.98
+   },
+   {
+    "id": "c1:w248",
+    "text": "hai",
+    "kw": false,
+    "start": 79.98,
+    "end": 80.12
+   }
+  ],
+  "big": false,
+  "start": 79.0,
+  "end": 80.133
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w270",
+    "text": "Aap",
+    "kw": false,
+    "start": 80.133,
+    "end": 80.247
+   },
+   {
+    "id": "c1:w271",
+    "text": "ki",
+    "kw": false,
+    "start": 80.247,
+    "end": 80.367
+   },
+   {
+    "id": "c1:w272",
+    "text": "apni",
+    "kw": false,
+    "start": 80.367,
+    "end": 80.767
+   }
+  ],
+  "big": false,
+  "start": 80.133,
+  "end": 80.767
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w273",
+    "text": "NIYYAT",
+    "kw": true,
+    "start": 80.767,
+    "end": 81.007
+   },
+   {
+    "id": "c1:w274",
+    "text": "achhi",
+    "kw": false,
+    "start": 81.007,
+    "end": 81.287
+   },
+   {
+    "id": "c1:w275",
+    "text": "rakhein,",
+    "kw": false,
+    "start": 81.287,
+    "end": 81.587
+   }
+  ],
+  "big": false,
+  "start": 80.767,
+  "end": 81.937
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w276",
+    "text": "ek",
+    "kw": false,
+    "start": 82.547,
+    "end": 82.867
+   },
+   {
+    "id": "c1:w277",
+    "text": "PROCESS",
+    "kw": true,
+    "start": 82.867,
+    "end": 83.387
+   },
+   {
+    "id": "c1:w278",
+    "text": "ko",
+    "kw": false,
+    "start": 83.387,
+    "end": 83.527
+   }
+  ],
+  "big": false,
+  "start": 82.547,
+  "end": 83.527
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w279",
+    "text": "follow",
+    "kw": false,
+    "start": 83.527,
+    "end": 83.787
+   },
+   {
+    "id": "c1:w280",
+    "text": "karein,",
+    "kw": false,
+    "start": 83.787,
+    "end": 84.067
+   }
+  ],
+  "big": false,
+  "start": 83.527,
+  "end": 84.167
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w281",
+    "text": "aur",
+    "kw": false,
+    "start": 84.167,
+    "end": 84.587
+   },
+   {
+    "id": "c1:w282",
+    "text": "thora",
+    "kw": false,
+    "start": 84.767,
+    "end": 85.187
+   },
+   {
+    "id": "c1:w283",
+    "text": "sa",
+    "kw": false,
+    "start": 85.187,
+    "end": 85.327
+   }
+  ],
+  "big": false,
+  "start": 84.167,
+  "end": 85.327
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w284",
+    "text": "TAHAMMUL",
+    "kw": true,
+    "start": 85.327,
+    "end": 85.687
+   },
+   {
+    "id": "c1:w285",
+    "text": "rakhein,",
+    "kw": false,
+    "start": 85.687,
+    "end": 86.007
+   }
+  ],
+  "big": false,
+  "start": 85.327,
+  "end": 86.313
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w287",
+    "text": "aap",
+    "kw": false,
+    "start": 86.313,
+    "end": 86.473
+   },
+   {
+    "id": "c1:w288",
+    "text": "ka",
+    "kw": false,
+    "start": 86.473,
+    "end": 86.573
+   },
+   {
+    "id": "c1:w289",
+    "text": "business",
+    "kw": false,
+    "start": 86.573,
+    "end": 86.933
+   }
+  ],
+  "big": false,
+  "start": 86.313,
+  "end": 86.933
+ },
+ {
+  "words": [
+   {
+    "id": "c1:w290",
+    "text": "GROW",
+    "kw": true,
+    "start": 86.933,
+    "end": 87.133
+   },
+   {
+    "id": "c1:w291",
+    "text": "kar",
+    "kw": false,
+    "start": 87.133,
+    "end": 87.293
+   },
+   {
+    "id": "c1:w292",
+    "text": "sake.",
+    "kw": false,
+    "start": 87.293,
+    "end": 87.593
+   }
+  ],
+  "big": false,
+  "start": 86.933,
+  "end": 87.943
+ }
+]
