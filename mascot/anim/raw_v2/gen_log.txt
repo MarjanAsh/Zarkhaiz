@@ -1,0 +1,14 @@
+ok presentR_end: try1 e11a05b7acc745c99dee3a8118552038 head 3.8 legs 2.5 top -1 feet +1 OK
+ok waveL_end: try1 ac280d5bd2f842d4a0cad0c22ac8cdb6 head 3.2 legs 1.5 top -1 feet +0 OK
+ok countL_mid: try1 c62625c7b49d4b2c99cf948bd52a0723 head 4.7 legs 3.0 top -1 feet +1 OK
+ok pointsideL_end: try1 f6a1c2599297484b96b9db4286291992 head 3.1 legs 1.4 top -1 feet +1 OK
+ok count1L_end: try1 d4f525ef159d4dcb93cad9ff802bdbef head 3.2 legs 3.4 top +0 feet +0 OK
+ok count2L_end: try1 4f8f9b8bd874420eb53bbbea8f466b2c head 3.3 legs 1.3 top -1 feet +1 OK
+ok count3L_end: try1 b5d3790598574a4eb4118f05fe02c05c head 3.3 legs 1.3 top -1 feet +1 OK
+ok count4L_end: try1 9d5914be780747b7b166018407855be4 head 4.2 legs 2.3 top -1 feet +1 OK
+ok count5L_end: try1 3cf9ddda131d4b9da456538b935f2a76 head 3.3 legs 1.5 top -1 feet +1 OK
+ok fistL_end: try1 f13b6fa8727d45a0b2577aa5f0d45a71 head 4.2 legs 3.1 top +0 feet +0 OK
+ok pointsideR_end: try1 2cf6167dc5c645e08cda6e70ad6770ee head 3.5 legs 1.3 top -1 feet +1 OK
+ok thumbsR_end: try1 590bfc82cb8147e3ae663795e1162880 head 3.6 legs 1.7 top -1 feet +1 OK
+ok chopR_end: try1 1ce694a2869f46738d20dea290323b21 head 3.6 legs 2.0 top -1 feet +0 OK
+ok okR_end: try1 4f56520db85c42dd9ac41887922b3ca2 head 3.7 legs 2.0 top -1 feet +1 OK
