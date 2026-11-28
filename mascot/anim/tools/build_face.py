@@ -24,12 +24,14 @@ import numpy as np
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW, OUT = ROOT / "raw", ROOT / "out"
+import os as _os
+SET = _os.environ.get("ANIM_SET", "")           # "v2": the new character (raw_v2 / out_v2, Nov 28)
+RAW, OUT = (ROOT / "raw_v2", ROOT / "out_v2") if SET == "v2" else (ROOT / "raw", ROOT / "out")
 REEL = Path(os.environ.get("REEL_DIR") or ROOT.parents[1] / "video" / "outputdm-reel")   # REEL_DIR: another video project
 TAG = os.environ.get("ANIM_TAG", "")      # ANIM_TAG: this project's head frames go to out/head_<tag>, face_<tag>.json
 W, H = 820, 1240
 FPS = 30
-BOX = (292, 164, 518, 448)         # x0, y0, x1, y1 of the head patch in the body canvas (wider from v020: bigger head moves)
+BOX = (300, 50, 505, 305) if SET == "v2" else (292, 164, 518, 448)         # x0, y0, x1, y1 of the head patch in the body canvas (wider from v020: bigger head moves)
 
 
 def canvas(rgb):
@@ -134,6 +136,14 @@ def track():
             continue
         p = E.apply(c, s)
         p.pop("exp_delta", None)
+        if SET == "v2":
+            # the new face is smaller in its image and LivePortrait distorts it at the old intensities (squints, crumpled
+            # brows): expressions at half strength, blinks only half closed (Nov 28 test frames)
+            for k2 in list(p):
+                if k2 == "eye":
+                    p[k2] = E.EYE_OPEN + .5 * (p[k2] - E.EYE_OPEN)
+                elif k2 not in ("pitch", "yaw", "roll", "gx", "gy", "lip") and isinstance(p[k2], (int, float)):
+                    p[k2] = .5 * p[k2]
         p = {k2: round(float(v), 3 if k2 in ("smile", "eye", "lip") else 1) for k2, v in p.items()}
         p["st"] = round(t, 4) if s["speaking"] > .001 else -1       # the mouth is looked up from this time
         ts.append(t); out.append(p)
@@ -152,7 +162,7 @@ def render_params(p):
         if _SP is None:
             from speech_face import Speech
             _SP = Speech(np.load(OUT / "speech" / "master_exp.npy"))
-        q["exp_delta"] = _SP.at(st)["exp_delta"]
+        q["exp_delta"] = _SP.at(st)["exp_delta"] * (.5 if SET == "v2" else 1)   # v2: half-strength mouth (the small face distorts)
     return q
 
 

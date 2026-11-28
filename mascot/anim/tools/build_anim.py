@@ -27,7 +27,9 @@ import faces  # noqa: E402
 import film  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW, OUT = ROOT / "raw", ROOT / "out"
+import os as _os
+SET = _os.environ.get("ANIM_SET", "")           # "v2": the new character (raw_v2 / out_v2, Nov 28)
+RAW, OUT = (ROOT / "raw_v2", ROOT / "out_v2") if SET == "v2" else (ROOT / "raw", ROOT / "out")
 LIB = ROOT.parent / "library"
 W, H, MID = 820, 1240, 410
 OVER = 3                      # the halves overlap by a few identical pixels, so no seam can open when scaled
@@ -106,7 +108,7 @@ def blob(key, master, side):
 
 def main():
     OUT.mkdir(exist_ok=True)
-    lib_master = np.array(Image.open(LIB / "bodies/front/neutral.png").convert("RGBA"))
+    lib_master = np.array(Image.open(RAW / "master_cut.png" if SET == "v2" else LIB / "bodies/front/neutral.png").convert("RGBA"))
     a_m = lib_master[:, :, 3].astype(np.float32) / 255
     master = canvas(RAW / "master.png").astype(np.float32)
     cleaned = set(json.loads((OUT / ".edges.json").read_text())) if (OUT / ".edges.json").exists() else set()
@@ -220,7 +222,7 @@ def main():
                                                **{NAME[g]: f"{side}/key_{kn(g, 'end')}.webp" for g in gests}}
 
     # face patches (cropped to the head box)
-    P, (x0, y0, w, h) = faces.patches(lib_master)
+    P, (x0, y0, w, h) = ({}, (300, 50, 205, 255)) if SET == "v2" else faces.patches(lib_master)
     (OUT / "face").mkdir(exist_ok=True)
     for e, (p, cc) in P.items():
         Image.fromarray(p[y0:y0 + h, x0:x0 + w]).save(OUT / "face" / f"{e}.webp", "WEBP", quality=92, method=6)

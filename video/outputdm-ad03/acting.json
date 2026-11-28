@@ -455,18 +455,13 @@
  "arms": {
   "L": [
    [
-    -1.0,
-    "relaxed",
-    0.6
-   ],
-   [
     6.07,
     "point_camera",
     0.8
    ],
    [
     8.37,
-    "relaxed",
+    "rest",
     0.946
    ],
    [
@@ -481,7 +476,7 @@
    ],
    [
     16.606,
-    "relaxed",
+    "rest",
     0.946
    ],
    [
@@ -501,7 +496,7 @@
    ],
    [
     32.526,
-    "relaxed",
+    "rest",
     0.946
    ],
    [
@@ -521,16 +516,11 @@
    ],
    [
     45.902,
-    "relaxed",
+    "rest",
     0.946
    ]
   ],
   "R": [
-   [
-    -1.0,
-    "relaxed",
-    0.6
-   ],
    [
     8.411,
     "present",
@@ -538,7 +528,7 @@
    ],
    [
     10.595,
-    "relaxed",
+    "rest",
     0.786
    ],
    [
@@ -548,7 +538,7 @@
    ],
    [
     20.894,
-    "relaxed",
+    "rest",
     0.786
    ],
    [
@@ -558,7 +548,7 @@
    ],
    [
     30.796,
-    "relaxed",
+    "rest",
     0.946
    ],
    [
@@ -568,7 +558,7 @@
    ],
    [
     35.417,
-    "relaxed",
+    "rest",
     0.786
    ]
   ]
@@ -961,19 +951,11 @@
  ],
  "arm_log": [
   "L 11.49 count2: left out, point_camera follows at 12.13",
-  "L 8.37 rest -> relaxed",
   "L 12.13 point_camera: dropped, count1 held only 1.38 s",
-  "L 16.61 rest -> relaxed",
   "L 25.78 thumbs_up: dropped, point_camera held only 0.60 s",
-  "L 32.53 rest -> relaxed",
   "L 42.48 point_camera: dropped, thumbs_up held only 0.85 s",
-  "L 45.90 rest -> relaxed",
   "R 8.41 count3 -> present",
-  "R 10.59 rest -> relaxed",
   "R 17.75 chop -> explain",
-  "R 20.89 rest -> relaxed",
-  "R 30.80 rest -> relaxed",
-  "R 33.22 chop -> explain",
-  "R 35.42 rest -> relaxed"
+  "R 33.22 chop -> explain"
  ]
 }

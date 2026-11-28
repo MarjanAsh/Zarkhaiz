@@ -558,3 +558,9 @@ gemini-3.1-flash-tts-preview, Charon (`vo/raw/NOTES.md`); lines 4, 8, 9, 10 reus
   company's site would put its brand in our ad, so a fictional Canadian business was designed instead
   ("Maple Ridge Coffee Co.", Toronto, mapleridgecoffee.ca): `outputdm-ad03/assets/site/` (desktop.html, mobile.html and
   their screenshots). Re-rendered `out/outputdm_ad03_v002.mp4` (2891 frames, no blinks).
+
+## Ad 03 v003 (2026-11-28): new v2 character
+The user approved the new Codex/ChatGPT character (`mascot/anim/raw_v2`) and asked for the video with it. Build with
+`ANIM_SET=v2` (build_anim, fix_hands, director, build_face read raw_v2/out_v2; v2 face at half expression strength).
+Muse could not take a reference image, so the codex route made the keys. Output `video/outputdm-ad03/out/outputdm_ad03_v003.mp4`.
+Open: a soft hand in some arm in-betweens; head size wobble in a few frames.

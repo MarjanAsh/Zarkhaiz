@@ -25,7 +25,8 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).parent))
 import edges  # noqa: E402
 
-OUT = Path(__file__).resolve().parents[1] / "out"
+import os as _os
+OUT = Path(__file__).resolve().parents[1] / ("out_v2" if _os.environ.get("ANIM_SET") == "v2" else "out")
 HEAD_Y = 480            # canvas rows above this hold the face and neck: never a hand there
 
 

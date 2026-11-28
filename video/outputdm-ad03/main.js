@@ -108,8 +108,8 @@ const ANGLES = await (await fetch('angles.json')).json();   // d and yaw of a bo
 // the script and the real word times (the head frames are built from the same file)
 const ACT = await (await fetch('acting.json')).json();
 const TURN_D = ANGLES.d, TURN_PRE = .05;
-const PW = 820, PH = 1240, PFEET = 1215, BASE = 1392, HERO_H = 1090, PAD = 40;
-const HEAD_S = .93, HEAD_PX = 405, HEAD_PY = 434;
+const PW = 820, PH = 1240, PFEET = 1187, BASE = 1392, HERO_H = 1090, PAD = 40;
+const HEAD_S = 1, HEAD_PX = 405, HEAD_PY = 434;
 const smooth = x => x * x * (3 - 2 * x);
 const smoother = x => x * x * x * (x * (x * 6 - 15) + 10);
 // v021 arm timing: a damped spring over the clip (damping ratio .8, about 1.5 % overshoot), normalised to end at 1

@@ -30,7 +30,7 @@ How it decides (five levels):
               when another one with the same meaning exists; arms return to rest in pauses; stillness is allowed
 Priority when cues collide: speech sync > meaning > emotion > emphasis > continuity > variety.
 """
-import json, math, re, sys
+import json, math, os, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -130,7 +130,8 @@ def direct(reel, anim_json=None, brands=("outputdm", "zarkhaiz"), places=("lahor
     lines = json.loads((reel / "lines.json").read_text())
     PH = json.loads((reel / "phonemes.json").read_text())["lines"]
     stage = json.loads((reel / "staging.json").read_text()) if (reel / "staging.json").exists() else {}
-    anim = json.loads(Path(anim_json or ROOT / "out" / "anim.json").read_text())
+    anim_json = anim_json or (ROOT / ("out_v2" if os.environ.get("ANIM_SET") == "v2" else "out") / "anim.json")
+    anim = json.loads(Path(anim_json).read_text())
     have = {s: set(anim["states"][s]) for s in ("L", "R")}
     nfr = lambda s, a, b: len(anim["trans"].get(f"{s}:{a}>{b}", [])) or 20
     clip = lambda s, a, b: .45 + .016 * nfr(s, a, b)                 # natural length of an arm clip
