@@ -39,3 +39,14 @@ before the full set. No video, no paid tools.
   in-betweens, but the head should still come from one master (LivePortrait) in the animation.
 - A watch appeared on his left wrist (not in the old master); it is consistent across all five images.
 - Next (after approval): the full key set (quarter-way keys etc.) from `new_master.png`, as in `mascot/anim/README.md`.
+
+## Full key set (Nov 28, after the user approved step 1)
+- Renamed the step-1 keys to the `tools/gen_keys.py` names: present -> `presentL_end`, pointcam -> `pointcamL_end`,
+  thumbs -> `thumbsL_end` (`explain_end` unchanged).
+- `gen_keys_v2.py` makes the rest with the same prompts, as edits of `new_master.png`, 4 bridge jobs at a time:
+  round `end` (17 new, with the 3 character refs), round `mid` (15, with their end key as the motion ref), round `q`
+  (10, with their mid/end keys). Each round was pushed before the next, because refs travel as raw GitHub URLs.
+- Result: 46 keys, every one passed on try 1 (log `gen_log.txt`). Hands zoomed by eye: finger counts 1-5 right, OK
+  sign, chop, stop, thumbs and fist clean. Backgrounds 251-254 (master 254): slightly off-white on shrug/countL_mid.
+- Not made: `relaxedL_end`, `relaxedR_end` (new_master is already relaxed).
+- Sheets: `sheet_full.jpg`, `sheet_motion.jpg`. Next: switch the animation build to `raw_v2/` and redo the head.

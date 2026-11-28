@@ -25,6 +25,8 @@ and `mascot/README.md` (the character images).
   system (read `mascot/anim/README.md`, section v020, and `mascot/anim/manifest.json`): lip-sync generated from the
   voice, 29 expression presets, 22 arm poses, calm head acting, all chosen by `mascot/anim/tools/director.py` from
   the script and the real word times (`acting.json`). QA in `video/outputdm-reel/qa/v021/qa.md`. v020 to v012 kept.
+- New character v2 (2026-11-28, the user approved it): `mascot/anim/raw_v2/` (new_master + 46 keys made with ChatGPT through
+  the bridge, read `mascot/anim/README.md`, "v2 character"). Not yet wired into the build or any reel.
 - Ad 01 (2026-11-26, viral ad with the user's nine-beat script, also for paid ads): `video/outputdm-ad01/` (make.sh,
   AD_COPY.md, `video/README.md` "Ad 01"). Same character pipeline with REEL_DIR / ANIM_TAG=ad01.
 - Ad 02 (followers) `video/outputdm-ad02/`, Ad 03 (website, Nov 27) `video/outputdm-ad03/`. For the next

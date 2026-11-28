@@ -10,6 +10,20 @@ Install notes found on Nov 26: in the HF repo jdh-algo/JoyVASA the weights are a
 come from the same CPU index as torch (`pip install --force-reinstall --no-deps torchvision torchaudio --index-url
 https://download.pytorch.org/whl/cpu`), otherwise transformers cannot import HubertModel.
 
+## v2 character (Nov 28): new master + full key set, `raw_v2/` (not yet in a reel)
+The user said the old character looked bad (face/mouth, arms/hands, stiff body) and asked for a NEW character made
+with ChatGPT through the VPS bridge. Step 1 (new master + 4 test keys) was approved on Nov 28, then the full set made.
+- `raw_v2/new_master.png`: realistic proportions (not the old big head), relaxed stance with weight on one leg, arms
+  softly bent. Same face, glasses, beard, hair, black suit, gold pocket square. A watch is on his left wrist.
+- 46 keys with the same names as `raw/` (21 `_end`, 15 `_mid` + `countL_mid`, 10 `_q1`/`_q3`), same prompts as
+  `tools/gen_keys.py`, made by `raw_v2/gen_keys_v2.py` (phases end -> mid -> q, push between). `relaxedL/R_end` were
+  not made: the new master is already the relaxed stance (use `new_master.png` where those were used).
+- All 46 passed the automatic check against the master on the first try (head diff 2.9-4.7, legs 1.3-3.4 grey levels,
+  head top and feet within 1 px) and a hand zoom by eye. Log: `raw_v2/gen_log.txt`; details: `raw_v2/NOTES.md`.
+  Sheets: `raw_v2/sheet_full.jpg` (all), `raw_v2/sheet_motion.jpg` (each move rest -> q1 -> mid -> end).
+- Open: point the pipeline at `raw_v2/` (gen_keys/build_anim read `raw/master.png`) and rebuild the head
+  (LivePortrait) from `new_master.png`; no video was made.
+
 ## v021 (Nov 24, in progress): natural arms
 Causes found in the v020 frames and arm clips: FILM melts the hand on the first step (hanging -> mid: the hand turns
 over and comes forward at once), a cross-gesture clip (explain_mid -> waveL_q1) makes the hand vanish and reappear,
