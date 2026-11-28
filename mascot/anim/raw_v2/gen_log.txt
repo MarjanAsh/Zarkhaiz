@@ -13,3 +13,5 @@ ok thumbsR_end: try1 590bfc82cb8147e3ae663795e1162880 head 3.6 legs 1.7 top -1 f
 ok chopR_end: try1 1ce694a2869f46738d20dea290323b21 head 3.6 legs 2.0 top -1 feet +0 OK
 ok okR_end: try1 4f56520db85c42dd9ac41887922b3ca2 head 3.7 legs 2.0 top -1 feet +1 OK
 ok stopR_end: try1 f4303795923045848bd2f8370695fca7 head 3.8 legs 2.4 top -1 feet +0 OK
+ok count3R_end: try1 bd9f2bf6b34c4efea167dfec7be9e37c head 3.3 legs 1.4 top -1 feet +0 OK
+ok shrug_end: try1 e51f1466d9044b339c521c272f4b1852 head 4.4 legs 3.0 top -1 feet +1 OK
