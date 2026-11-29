@@ -1,0 +1,54 @@
+name: wan22-modal
+
+on:
+  push:
+    branches: [modal-wan22]
+    paths:
+      - "modal/jobs.json"
+      - "modal/wan_clips.py"
+      - ".github/workflows/wan22-modal.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wan22-modal
+  cancel-in-progress: false
+
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Make clips on Modal
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+        run: |
+          mkdir -p modal/out
+          if [ -z "$MODAL_TOKEN_ID" ] || [ -z "$MODAL_TOKEN_SECRET" ]; then
+            echo "missing_secrets: add MODAL_TOKEN_ID and MODAL_TOKEN_SECRET under Settings > Secrets and variables > Actions" | tee modal/out/STATUS.txt
+            exit 1
+          fi
+          pip install -q modal
+          set -o pipefail
+          modal run modal/wan_clips.py 2>&1 | tee modal/out/run.log
+          echo "ok" > modal/out/STATUS.txt
+
+      - name: Save outputs to this branch
+        if: always()
+        run: |
+          mkdir -p modal/out
+          [ -f modal/out/STATUS.txt ] || echo "failed: see modal/out/run.log" > modal/out/STATUS.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add modal/out
+          git commit -m "wan22 clips output" || echo "nothing to commit"
+          git push
