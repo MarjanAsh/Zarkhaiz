@@ -8,14 +8,51 @@
   "character": "A stocky, heavy-set young man with a round full face, full cheeks, a short dark beard, thick voluminous dark wavy hair and clear thin-frame glasses, wearing a black suit jacket, black shirt, gold triangular pocket square, black belt with a silver buckle, wristwatch, black trousers and black shoes, stands on a plain white studio background. Full body, static camera, soft even light.",
   "style": "He speaks to the camera with natural lip movement. Smooth, natural, realistic body motion, feet planted, same face and same body as the first frame throughout.",
   "jobs": [
-    {"name": "line01", "seed": 101, "action": "He lifts one hand to his beard and looks up thoughtfully, then turns to the camera and opens both palms in a puzzled, questioning shrug, then relaxes his hands to his sides."},
-    {"name": "line02", "seed": 102, "action": "He smiles warmly, places his right hand on his chest with a small respectful nod as a greeting, then moves that hand forward into an open palm toward the camera, then relaxes his hands to his sides."},
-    {"name": "line03", "seed": 103, "action": "He raises his index finger with his eyebrows up as if making a point, then explains with both palms open toward the left side of the frame, then relaxes his hands to his sides."},
-    {"name": "line04", "seed": 104, "action": "He holds up three fingers toward the camera, then puts both hands on his head with a worried expression, then lowers his hands to his sides."},
-    {"name": "line05", "seed": 105, "action": "He counts one, two, three on his fingers while explaining, with a concerned face and a small shake of his head, then lowers his hands to his sides."},
-    {"name": "line06", "seed": 106, "action": "He brings both hands together in front of his chest and interlocks his fingers, then raises both fists in a happy cheer with a big smile, then lowers his hands to his sides."},
-    {"name": "line07", "seed": 107, "action": "He points his index finger straight at the camera with a confident smile and a small nod, then lowers his hand to his side."},
-    {"name": "line08", "seed": 108, "action": "He extends one open palm toward the left side of the frame as if presenting something, then gives a thumbs-up to the camera with a smile, then lowers his hands to his sides."},
-    {"name": "line09", "seed": 109, "action": "He smiles and makes a peace sign with one hand, then crosses his arms over his chest confidently and holds that pose."}
-  ]
+    {
+      "name": "line01",
+      "seed": 101,
+      "action": "He lifts one hand to his beard and looks up thoughtfully, then turns to the camera and opens both palms in a puzzled, questioning shrug, then relaxes his hands to his sides."
+    },
+    {
+      "name": "line02",
+      "seed": 102,
+      "action": "He smiles warmly, places his right hand on his chest with a small respectful nod as a greeting, then moves that hand forward into an open palm toward the camera, then relaxes his hands to his sides."
+    },
+    {
+      "name": "line03",
+      "seed": 103,
+      "action": "He raises his index finger with his eyebrows up as if making a point, then explains with both palms open toward the left side of the frame, then relaxes his hands to his sides."
+    },
+    {
+      "name": "line04",
+      "seed": 104,
+      "action": "He holds up three fingers toward the camera, then puts both hands on his head with a worried expression, then lowers his hands to his sides."
+    },
+    {
+      "name": "line05",
+      "seed": 105,
+      "action": "He counts one, two, three on his fingers while explaining, with a concerned face and a small shake of his head, then lowers his hands to his sides."
+    },
+    {
+      "name": "line06",
+      "seed": 106,
+      "action": "He brings both hands together in front of his chest and interlocks his fingers, then raises both fists in a happy cheer with a big smile, then lowers his hands to his sides."
+    },
+    {
+      "name": "line07",
+      "seed": 107,
+      "action": "He points his index finger straight at the camera with a confident smile and a small nod, then lowers his hand to his side."
+    },
+    {
+      "name": "line08",
+      "seed": 108,
+      "action": "He extends one open palm toward the left side of the frame as if presenting something, then gives a thumbs-up to the camera with a smile, then lowers his hands to his sides."
+    },
+    {
+      "name": "line09",
+      "seed": 109,
+      "action": "He smiles and makes a peace sign with one hand, then crosses his arms over his chest confidently and holds that pose."
+    }
+  ],
+  "run": 2
 }
