@@ -32,3 +32,14 @@ File: `wan22_i2v_kaggle.ipynb` (diffusers `WanImageToVideoPipeline`, model `Wan-
 1. Make a 3D cartoon still of the character (free: Qwen Chat or the ChatGPT bridge).
 2. Run the notebook with it.
 3. Cut out the clips and build the ad from them.
+
+## Running it from Claude (Kaggle API, 2026-11-29)
+- The user's Kaggle account is `zarkhaizashar`, and its API token works here: GPU T4 x2, 30 h a week.
+- Put the token in `~/.kaggle/access_token` (outside the repo, never commit it). The token saved as a network
+  secret for api.kaggle.com is not enough on its own: the CLI first checks the token by sending it in the request
+  body, and the proxy cannot fill that in.
+- To change the character image, update the private dataset `zarkhaizashar/outputdm-character`
+  (`api/dataset-metadata.json`; `kaggle datasets version -p <folder> -m note`).
+- Run: `bash api/run.sh`. It pushes the notebook as `zarkhaizashar/wan22-character-test`, runs it on `NvidiaTeslaT4`,
+  waits, and downloads the outputs to `out/`.
+- First run (version 1): the v2 master in photoreal style, 2 clips (talk, wave), `fast` preset.
