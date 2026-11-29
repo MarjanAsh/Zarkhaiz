@@ -144,6 +144,9 @@ def track():
                     p[k2] = E.EYE_OPEN + .5 * (p[k2] - E.EYE_OPEN)
                 elif k2 not in ("pitch", "yaw", "roll", "gx", "gy", "lip") and isinstance(p[k2], (int, float)):
                     p[k2] = .5 * p[k2]
+            # Nov 29 (the user: "sar bada ho jata hai"): the speech head motion is added after the 3.5 degree limit and
+            # pushed pitch to 4.4; LivePortrait then crumples the v2 face and draws the head about 7 % bigger. Limit again.
+            p["pitch"] = max(-2.5, min(2.5, p["pitch"])); p["yaw"] = max(-3.5, min(3.5, p["yaw"]))
         p = {k2: round(float(v), 3 if k2 in ("smile", "eye", "lip") else 1) for k2, v in p.items()}
         p["st"] = round(t, 4) if s["speaking"] > .001 else -1       # the mouth is looked up from this time
         ts.append(t); out.append(p)

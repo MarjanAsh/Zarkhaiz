@@ -1,6 +1,6 @@
 """Rigid hands for the arm clips (v021): replace FILM's melted hands with the key hands moved as rigid pieces.
 
-Usage: python3 fix_hands.py [--only SEGMENT ...] [--dry]      (after build_anim.py; works in place on ../out)
+Usage: python3 fix_hands.py [--all] [--only SEGMENT ...] [--dry]   (--all: every arm move, used for v2)      (after build_anim.py; works in place on ../out)
 
 Why: FILM interpolates the sleeve well, but when an open hand turns over (palm down -> palm to camera, the wave, the
 present gesture) it melts the fingers for a few frames, even between close keys. The user wants a character that is
@@ -69,7 +69,12 @@ def hand_of(rgb, al, excl, straight):
     piece = cv2.erode(piece, np.ones((3, 3), np.uint8))                   # feather inside the piece, not outside
     pa = cv2.GaussianBlur(piece.astype(np.float32), (0, 0), 1.2) * al     # the key's own alpha keeps its clean edge
     return {"mask": m, "k": k, "area": float(m.sum()), "c": (cx, cy), "th": th, "s": float(np.sqrt(m.sum())),
-            "rgb": straight, "pa": pa, "white": int(whitish(rgb, al).sum())}
+            "rgb": straight, "pa": pa, "white": int(whitish(rgb, al).sum()), "semi": semi(rgb, al, excl)}
+
+
+def semi(rgb, al, excl):
+    """Half-transparent skin: FILM's ghost of a hand fading in or out (v2: a second, see-through hand)."""
+    return int((skin(rgb) & (al > .15) & (al < .85) & ~excl).sum())
 
 
 def warp(h, c, rot, scale, shape):
@@ -93,19 +98,28 @@ def melted(rgb, al, excl, A, B, f):
     if s < .75 * e: why.append(f"skin {s:.0f}<{.75 * e:.0f}")
     if s > 1.5 * e: why.append(f"skin {s:.0f}>{1.5 * e:.0f}")
     if k >= max(A["k"], B["k"]) + 2 and s < .9 * e: why.append(f"{k} pieces")
+    reg = A["zone"]
+    gs = semi(rgb, al, excl | ~reg); ge = max(A["zs"], B["zs"])
+    if gs > 1.25 * ge + 120: why.append(f"ghost {gs}>{1.25 * ge + 120:.0f}")
     # (a "light smear" test was dropped: on the clean clips it fired on every frame, from light edge pixels)
     return why
 
 
-def fix_segment(side, name, files, excl, dry=False):
+def fix_segment(side, name, files, excl, dry=False, force=False):
     ka, kb, mids = files[0], files[-1], files[1:-1]
     ra, aa, xa = load(ka); rb, ab, xb = load(kb)
     A, B = hand_of(ra, aa, excl, xa[:, :, :3]), hand_of(rb, ab, excl, xb[:, :, :3])
     if A is None or B is None:
         return None, "no hand in a key"
+    # the zone where both key hands sit; a see-through hand there in an in-between is FILM's ghost
+    zone = cv2.dilate((A["mask"] | B["mask"]).astype(np.uint8), np.ones((25, 25), np.uint8)) > 0
+    A["zone"] = zone
+    A["zs"], B["zs"] = semi(ra, aa, excl | ~zone), semi(rb, ab, excl | ~zone)
     n = len(mids)
     frames = [load(p) for p in mids]
     reasons = [melted(r, a, excl, A, B, (i + 1) / (n + 1)) for i, (r, a, _) in enumerate(frames)]
+    if force:   # v2: FILM melts hands that keep their skin total, so the melt test misses them; rigid hands everywhere
+        reasons = [w or ["forced"] for w in reasons]
     if not any(reasons):
         return None, "clean"
     if dry:
@@ -153,6 +167,7 @@ def fix_segment(side, name, files, excl, dry=False):
 def main():
     args = sys.argv[1:]
     dry = "--dry" in args
+    force = "--all" in args
     only = set(args[args.index("--only") + 1:]) if "--only" in args else None
     meta = json.loads((OUT / "anim.json").read_text())
     logp = OUT / ".hands.json"
@@ -168,7 +183,7 @@ def main():
                 continue
             if f"{side}:{name}" in log and not dry:
                 continue
-            changed, why = fix_segment(side, name, files, excl, dry)
+            changed, why = fix_segment(side, name, files, excl, dry, force)
             if changed is None:
                 continue
             print(f"{side} {name}: {'would fix' if dry else f'fixed {len(changed)} frames'} ({why})", flush=True)
