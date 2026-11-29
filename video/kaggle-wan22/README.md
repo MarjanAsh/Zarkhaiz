@@ -1,0 +1,34 @@
+# Wan 2.2 on Kaggle (free GPU): character image -> moving clip
+
+The user's decisions (2026-11-29):
+- The v2 character video was not good enough ("character bht shit hai"). The user wants a 3D cartoon character
+  that really moves.
+- Stay on free tools only: OpenRouter is free tier, with no Qwen or image/video models there.
+- Wan 3.0 is closed (API only, paid).
+- So: Wan 2.2 (open weights, Apache 2.0) on Kaggle's free GPU.
+
+File: `wan22_i2v_kaggle.ipynb` (diffusers `WanImageToVideoPipeline`, model `Wan-AI/Wan2.2-TI2V-5B-Diffusers`).
+
+## How it fits a 16 GB T4
+- The repo stores the transformer in fp32: 34 GB to download, cached in `/tmp/hf`.
+- The text encoder (UMT5) runs once on the CPU in fp32 for all prompts, then it is deleted.
+- The transformer is loaded in fp16 (or bf16 via `DTYPE`) with `enable_model_cpu_offload()`. The VAE runs in fp32 with
+  tiling.
+- The official `generate.py` needs 24 GB even with offload, so the notebook does not use it.
+
+## Presets and output
+- `fast`: 480x832, 81 frames, 30 steps.
+- `hd`: 704x1280, 121 frames, 40 steps.
+- Output: 24 fps mp4 files in `/kaggle/working/out` plus `wan_clips.zip`. For the reels, cut out the plain grey
+  background (rembg) and bring the clips to 60 fps with FILM.
+
+## Tested and not tested
+- Tested here, on CPU: the image preparation, with `raw_v2/master_cut.png` in both presets; the tokenizer; and that
+  diffusers 0.43 accepts `text_encoder=None` and skips it in the offload.
+- Not tested: a GPU run. There is no GPU here. The times in the notebook are estimates, so expect one fix after
+  the first Kaggle run.
+
+## Next
+1. Make a 3D cartoon still of the character (free: Qwen Chat or the ChatGPT bridge).
+2. Run the notebook with it.
+3. Cut out the clips and build the ad from them.

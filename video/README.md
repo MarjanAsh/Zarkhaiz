@@ -572,3 +572,8 @@ Open: a soft hand in some arm in-betweens; head size wobble in a few frames.
   (14 frames). `build_face.py` limits pitch to 2.5 / yaw to 3.5 after the speech motion for v2. Scaling the heads to the
   master was tried and dropped (the LP face is already master size; only the hair is thinner).
 - Output `video/outputdm-ad03/out/outputdm_ad03_v004.mp4`, QA `qa/v004`. Open: a very faint fringe on a few hand frames.
+
+## Kaggle Wan 2.2 notebook (2026-11-29)
+The user rejected the v2 character's look and motion and wants a 3D cartoon character that really moves, using
+free tools only. `video/kaggle-wan22/` has a Kaggle notebook that animates one character image with Wan 2.2 TI2V-5B
+on the free T4 GPU (five motion prompts: talk, wave, present, thumbs, shrug). See its README for what was tested.

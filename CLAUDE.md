@@ -27,6 +27,8 @@ and `mascot/README.md` (the character images).
   the script and the real word times (`acting.json`). QA in `video/outputdm-reel/qa/v021/qa.md`. v020 to v012 kept.
 - New character v2 (2026-11-28, the user approved it): `mascot/anim/raw_v2/` (new_master + 46 keys made with ChatGPT through
   the bridge, read `mascot/anim/README.md`, "v2 character"). Wired in with ANIM_SET=v2; current: Ad 03 v004 (`video/outputdm-ad03/out/outputdm_ad03_v004.mp4`, hands and head fixed; for v2 run `fix_hands.py --all`).
+- Next character (2026-11-29, the user: v2 "bht shit hai", wants a 3D cartoon that really moves, FREE tools only;
+  OpenRouter stays free tier, Wan 3.0 is paid/closed): Wan 2.2 on Kaggle's free GPU, notebook `video/kaggle-wan22/` (README there).
 - Ad 01 (2026-11-26, viral ad with the user's nine-beat script, also for paid ads): `video/outputdm-ad01/` (make.sh,
   AD_COPY.md, `video/README.md` "Ad 01"). Same character pipeline with REEL_DIR / ANIM_TAG=ad01.
 - Ad 02 (followers) `video/outputdm-ad02/`, Ad 03 (website, Nov 27) `video/outputdm-ad03/`. For the next
