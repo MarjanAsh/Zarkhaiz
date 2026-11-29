@@ -151,3 +151,18 @@ of the master body and of the face patches.
 ## 360 turn + lip sync (2026-11-19)
 `mascot/turn/`: a full 360 of the library body (six angles + FILM in-betweens, black/white difference matting) and
 mouth shapes read from the voice. Used by `video/turn360/`. Read `mascot/turn/README.md` (method, rebuild, limits).
+
+## Real 3D model of the v2 character (2026-11-29, plan only, nothing made yet)
+The user asked for a 3D cartoon character ("3D cartoon character banana hai") and chose: the v2 character
+(`anim/raw_v2/new_master.png`, approved Nov 28) as a REAL 3D model (mesh + skeleton, any angle, natural arms), not
+more 3D-look images. No preference on the image-to-3D tool, so the plan recommends the free route first.
+Found on this Mac (M5, 16 GB, MPS works): no Blender, no 3D app, 18 GB disk free; Muse VPS `codex` route signed in
+and takes PNG/JPEG references. Plan given in chat, waiting for the user's go-ahead:
+1. A-pose turnaround (front, side, back, other side) of the v2 master through the Codex bridge (user's ChatGPT plan).
+2. Image to 3D mesh + texture with Hunyuan3D / TRELLIS on Hugging Face (free; the images go to a public Space,
+   needs the user's yes). If quality or quota fails: state the cost of Meshy / Tripo and ask.
+3. Gate: turntable stills (front, 3/4, side, back, face zoom) for the user to approve the likeness.
+4. Rig: Mixamo auto-rig (user signs in to Adobe) or a Blender auto-rig; 2-3 short test motions as stills first.
+5. Face: mouth/brow shape keys in Blender driven by the voice timing (riskiest part), 3-second test.
+6. Only then into an ad/reel, with `video-export-qa` after the render.
+Blender install (free, Homebrew cask, about 1 GB) needs the user's yes.
