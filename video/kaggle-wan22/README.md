@@ -43,3 +43,7 @@ File: `wan22_i2v_kaggle.ipynb` (diffusers `WanImageToVideoPipeline`, model `Wan-
 - Run: `bash api/run.sh`. It pushes the notebook as `zarkhaizashar/wan22-character-test`, runs it on `NvidiaTeslaT4`,
   waits, and downloads the outputs to `out/`.
 - First run (version 1): the v2 master in photoreal style, 2 clips (talk, wave), `fast` preset.
+- Version 1 (2026-11-29) failed: Kaggle ran it with NO GPU and NO internet, although the metadata asked for both
+  (`enable_gpu`, `enable_internet`, `machine_shape: NvidiaTeslaT4`). Kaggle does this for accounts that are not
+  phone-verified. The notebook now stops at once with that reason, and `ftfy` is optional. Waiting for the user to
+  verify the phone at kaggle.com/settings.

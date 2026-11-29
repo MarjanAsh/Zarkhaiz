@@ -1,0 +1,63 @@
+[{"stream_name":"stderr","time":8.955513546,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.955563347,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.955569929,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.955574011,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.68829114,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.688355638,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.688365841,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.688371274,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":44.036279316,"data":"\u001b[33mWARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/diffusers/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":76.504142641,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/diffusers/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":109.518575283,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/diffusers/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":143.552120531,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/diffusers/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":179.569463099,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/diffusers/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":243.582390399,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/accelerate/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":276.089527378,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/accelerate/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":309.112415956,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/accelerate/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":343.118556224,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/accelerate/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":379.12746187,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/accelerate/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":443.163881217,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/ftfy/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":475.686929812,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/ftfy/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":508.694117371,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/ftfy/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":542.688221998,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/ftfy/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":578.701693156,"data":"\u001b[0m\u001b[33mWARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError(\"HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)\")': /simple/ftfy/\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":610.715267588,"data":"\u001b[0m\u001b[31mERROR: Could not find a version that satisfies the requirement ftfy (from versions: none)\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":610.715313121,"data":"\u001b[0m\u001b[31mERROR: No matching distribution found for ftfy\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":610.912439414,"data":"\u001b[0m/bin/bash: line 1: nvidia-smi: command not found\r\n"}
+,{"stream_name":"stdout","time":611.030937971,"data":"overlay         8.0T  5.6T  2.5T  70% /\r\n"}
+,{"stream_name":"stdout","time":611.230822244,"data":"image: /kaggle/input/datasets/zarkhaizashar/outputdm-character/character_v2.png\n"}
+,{"stream_name":"stderr","time":616.106914112,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":616.107536251,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":616.107557571,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":616.107593296,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":616.107598954,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":616.107603182,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":616.107606998,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":616.107610819,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":616.107614945,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":616.107618593,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":616.107621403,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":616.107624113,"data":"Exception encountered at \"In [4]\":\n"}
+,{"stream_name":"stderr","time":616.107626634,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":616.107628979,"data":"ModuleNotFoundError                       Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":616.107631923,"data":"/tmp/ipykernel_16/1427423705.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":616.107635609,"data":"      1 # 4) Prompts ko text encoder se encode karna (CPU par, phir memory khali)\n"}
+,{"stream_name":"stderr","time":616.107639511,"data":"----\u003e 2 import gc, html, re, torch, ftfy\n"}
+,{"stream_name":"stderr","time":616.107643181,"data":"      3 from transformers import AutoTokenizer, UMT5EncoderModel\n"}
+,{"stream_name":"stderr","time":616.107646868,"data":"      4 MODEL = \"Wan-AI/Wan2.2-TI2V-5B-Diffusers\"\n"}
+,{"stream_name":"stderr","time":616.107651083,"data":"      5 TD = {\"fp16\": torch.float16, \"bf16\": torch.bfloat16}[DTYPE]\n"}
+,{"stream_name":"stderr","time":616.107655316,"data":"\n"}
+,{"stream_name":"stderr","time":616.107659063,"data":"ModuleNotFoundError: No module named 'ftfy'\n"}
+,{"stream_name":"stderr","time":616.107662886,"data":"\n"}
+,{"stream_name":"stderr","time":618.926221198,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":618.926255738,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":619.106031795,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":619.1060573,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":619.959494921,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":620.056404911,"data":"[NbConvertApp] Writing 109068 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":623.138415484,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":623.80245864,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":623.802489852,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":623.802822308,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":623.802971412,"data":"[NbConvertApp] Writing 317260 bytes to __results__.html\n"}
+]
