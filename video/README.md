@@ -564,3 +564,11 @@ The user approved the new Codex/ChatGPT character (`mascot/anim/raw_v2`) and ask
 `ANIM_SET=v2` (build_anim, fix_hands, director, build_face read raw_v2/out_v2; v2 face at half expression strength).
 Muse could not take a reference image, so the codex route made the keys. Output `video/outputdm-ad03/out/outputdm_ad03_v003.mp4`.
 Open: a soft hand in some arm in-betweens; head size wobble in a few frames.
+
+## Ad 03 v004 (2026-11-29): hands and head fixed (the user: "haath aur sar wali kamiyan theek karo")
+- Hands: FILM melted or doubled the v2 hands but kept the skin total, so the melt test missed them. `fix_hands.py --all`
+  now draws rigid key hands on every arm move (43 segments), and cuts the light fringe around the hand's path.
+- Head: the speech head motion pushed pitch to 4.4 degrees; LivePortrait then crumpled the v2 face and drew it ~7 % bigger
+  (14 frames). `build_face.py` limits pitch to 2.5 / yaw to 3.5 after the speech motion for v2. Scaling the heads to the
+  master was tried and dropped (the LP face is already master size; only the hair is thinner).
+- Output `video/outputdm-ad03/out/outputdm_ad03_v004.mp4`, QA `qa/v004`. Open: a very faint fringe on a few hand frames.
