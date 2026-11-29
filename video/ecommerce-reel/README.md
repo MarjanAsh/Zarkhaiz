@@ -3,7 +3,7 @@
 A 30-60 s Instagram Reel (1080x1920, 30 fps, H.264/AAC, -14 LUFS) cut from two selfie clips of the speaker in a car.
 His message: e-commerce needs patience; no agency or hire has a magic lamp; follow a process.
 
-Final files: none yet. Current preview: `work/previews/ecom_reel_v005_preview_mastered.mp4` (88.9 s, local), waiting for the user's review.
+Final files: `work/previews/ecom_reel_v005_preview_mastered.mp4` (88.9 s, -14.1 LUFS, local). The user accepted v005 as it is on 2026-11-29 ("dont need final its ok"); no separate final render was made.
 
 ## Sources (local only, never committed or uploaded)
 - `raw footage/clip02_E2AF3BE1.mp4`: 5:00, 720x1280 portrait, the START of the talk.
