@@ -58,4 +58,7 @@ File: `wan22_i2v_kaggle.ipynb` (diffusers `WanImageToVideoPipeline`, model `Wan-
   gave no reason, so it was either Kaggle or the user. The quota API reports 6 h of GPU a week
   (`totalTimeAllowed: 21600s`, refresh 2026-12-05), not the 30 h the CLI table shows. P100 is retired on Kaggle;
   T4 x2 (`NvidiaTeslaT4`) is the only GPU.
-- Version 5 (same notebook, pushed again through the API at 10:37 UTC with `--accelerator NvidiaTeslaT4`): queued.
+- Version 5 (same notebook, pushed again through the API at 10:37 UTC with `--accelerator NvidiaTeslaT4`): still
+  QUEUED at 13:40 UTC, 3 hours later, GPU time used 0 s. Open question: why Kaggle gives this account no T4 (the user
+  was asked to look for a message on the notebook page). Free fallbacks to check if it stays stuck: Colab free T4,
+  Lightning AI free hours.
