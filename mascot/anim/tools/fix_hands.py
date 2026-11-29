@@ -148,16 +148,22 @@ def fix_segment(side, name, files, excl, dry=False, force=False):
         # the frame under the hand, as straight colour + alpha: the built frame, or the inpainted pixels where FILM's
         # hand was removed (their alpha from the colour against the white background, as build_anim.save does)
         ak = np.clip((255 - base.min(2) - 10) / 40, 0, 1); ak = ak * ak * (3 - 2 * ak)
-        b_al = np.where(rem, ak, al)
+        # v2 (Nov 29): only solid jacket survives in the removed area; half-transparent inpaint left a light halo
+        ak = np.clip((ak - .7) / .25, 0, 1)
+        b_al = np.where(rem, np.minimum(ak, al), al)
         b_rgb = np.where(rem[:, :, None], (base - (1 - ak[:, :, None]) * 255) / np.maximum(ak, .05)[:, :, None], raw[:, :, :3])
         alpha = a_p + (1 - a_p) * b_al                                          # the hand drawn over the frame
         rgb_new = (col * a_p[:, :, None] + b_rgb * (b_al * (1 - a_p))[:, :, None]) / np.maximum(alpha, 1e-3)[:, :, None]
         region = rem | (a_p > .01)
         rgb_new = np.where(region[:, :, None], np.clip(rgb_new, 0, 255), raw[:, :, :3])
         alpha = np.where(region, alpha, al)
+        # v2: FILM's light fringe (the white page showing through a moving sleeve) around the hand's path is cut away
+        halo = near & ~excl & (a_p < .05) & (rgb_new.min(2) > 95) & ~skin(rgb_new) & (alpha < .98)
+        alpha = np.where(halo, 0, alpha)
+        region = region | halo
         img = np.dstack([rgb_new, alpha * 255]).astype(np.uint8)
         cl = edges.clean(img)
-        reg = cv2.dilate(rem.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0    # only the inpainted edge is cleaned again
+        reg = cv2.dilate((rem | halo).astype(np.uint8), np.ones((5, 5), np.uint8)) > 0    # only the inpainted edge is cleaned again
         img[:, :, 3] = np.where(reg, cl[:, :, 3], img[:, :, 3])
         Image.fromarray(img).save(OUT / mids[i], "WEBP", quality=90, method=6)
         changed.append(mids[i])
