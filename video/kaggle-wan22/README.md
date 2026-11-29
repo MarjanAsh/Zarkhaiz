@@ -47,3 +47,8 @@ File: `wan22_i2v_kaggle.ipynb` (diffusers `WanImageToVideoPipeline`, model `Wan-
   (`enable_gpu`, `enable_internet`, `machine_shape: NvidiaTeslaT4`). Kaggle does this for accounts that are not
   phone-verified. The notebook now stops at once with that reason, and `ftfy` is optional. Waiting for the user to
   verify the phone at kaggle.com/settings.
+- Version 2 (after the user verified the phone) also ran with no GPU and no internet. The GPU quota still showed
+  `hasEverRun: false`. The likely cause: Kaggle asks for a one-time confirmation in the web UI the first time GPU and
+  internet are turned on. Version 3 (Quick Save, not run) checks GPU and internet first, before pip, so it fails in
+  seconds. Next step: the user turns on GPU T4 x2 and Internet once in the web editor and runs it from there; later
+  runs can go through the API again.
