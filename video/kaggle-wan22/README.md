@@ -52,3 +52,10 @@ File: `wan22_i2v_kaggle.ipynb` (diffusers `WanImageToVideoPipeline`, model `Wan-
   internet are turned on. Version 3 (Quick Save, not run) checks GPU and internet first, before pip, so it fails in
   seconds. Next step: the user turns on GPU T4 x2 and Internet once in the web editor and runs it from there; later
   runs can go through the API again.
+- Version 4 (the user ran it from the web editor with GPU T4 x2 and Internet on, 2026-11-29 09:14 UTC). After that
+  the GPU quota showed `hasEverRun: true`, so the one-time GPU confirmation is done. But version 4 never left the
+  queue: it stayed QUEUED for 82 minutes and was cancelled at 10:35 UTC (log empty, GPU time used 0 s). The cancel
+  gave no reason, so it was either Kaggle or the user. The quota API reports 6 h of GPU a week
+  (`totalTimeAllowed: 21600s`, refresh 2026-12-05), not the 30 h the CLI table shows. P100 is retired on Kaggle;
+  T4 x2 (`NvidiaTeslaT4`) is the only GPU.
+- Version 5 (same notebook, pushed again through the API at 10:37 UTC with `--accelerator NvidiaTeslaT4`): queued.
