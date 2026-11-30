@@ -8,7 +8,7 @@ token here has no `workflow` scope, so a workflow of its own could not be pushed
 Jobs: modal/h3d_jobs.json. Outputs per job: modal/out/h3d21_<name>/ (input_rgba.png, shape.glb,
 textured_mesh.obj/.mtl + textures, textured_mesh.glb, report.json); copy them to mascot/model3d/mesh/.
 
-The image follows the official Dockerfile of Tencent-Hunyuan/Hunyuan3D-2.1 (CUDA 12.4 devel, Python 3.10,
+The image follows the official Dockerfile of Tencent-Hunyuan/Hunyuan3D-2.1 (CUDA 12.4 devel, Python 3.11 (Modal's 2026.10 builder has no 3.10; bpy 4.2.0 instead of 4.0),
 torch 2.5.1+cu124, custom_rasterizer and the mesh painter compiled, RealESRGAN weights). Model weights (about 20 GB)
 are cached in the Modal volume "hunyuan3d-models", downloaded once on CPU.
 TRELLIS.2 was not used: its image encoder facebook/dinov3-vitl16 is gated with manual approval.
@@ -30,7 +30,7 @@ app = modal.App("outputdm-hunyuan3d")
 vol = modal.Volume.from_name("hunyuan3d-models", create_if_missing=True)
 
 image = (
-    modal.Image.from_registry("nvidia/cuda:12.4.1-devel-ubuntu22.04", add_python="3.10")
+    modal.Image.from_registry("nvidia/cuda:12.4.1-devel-ubuntu22.04", add_python="3.11")
     .apt_install(
         "build-essential", "git", "wget", "unzip", "cmake", "pkg-config", "libglib2.0-0", "libgl1", "libglx0",
         "libegl1", "libgles2", "libglvnd0", "libegl1-mesa-dev", "libgl1-mesa-dev", "libxrender1", "libxi6",
@@ -43,7 +43,7 @@ image = (
     .run_commands(
         f"git clone --depth 1 https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1 {REPO}",
         # the Chinese pip mirrors are slow from the US; the demo-only web server packages are not needed
-        f"cd {REPO} && sed -i '/mirrors\\./d;/^gradio/d;/^fastapi/d;/^uvicorn/d' requirements.txt",
+        f"cd {REPO} && sed -i '/mirrors\\./d;/^gradio/d;/^fastapi/d;/^uvicorn/d;s/^bpy==4.0$/bpy==4.2.0/' requirements.txt",
         f"cd {REPO} && pip install -r requirements.txt",
         f"cd {REPO}/hy3dpaint/custom_rasterizer && CUDA_NVCC_FLAGS=-allow-unsupported-compiler "
         "pip install --no-build-isolation -e .",
