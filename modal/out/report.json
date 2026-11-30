@@ -1,0 +1,53 @@
+{
+  "started": "2026-11-30 05:21:54",
+  "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+  "clips": [
+    {
+      "name": "line01",
+      "gen_s": 113.3,
+      "load_s": 27.9
+    },
+    {
+      "name": "line02",
+      "gen_s": 110.9,
+      "load_s": 27.9
+    },
+    {
+      "name": "line03",
+      "gen_s": 111.0,
+      "load_s": 27.9
+    },
+    {
+      "name": "line04",
+      "gen_s": 110.9,
+      "load_s": 27.9
+    },
+    {
+      "name": "line05",
+      "gen_s": 110.9,
+      "load_s": 27.9
+    },
+    {
+      "name": "line06",
+      "gen_s": 111.0,
+      "load_s": 27.9
+    },
+    {
+      "name": "line07",
+      "gen_s": 111.0,
+      "load_s": 27.9
+    },
+    {
+      "name": "line08",
+      "gen_s": 111.0,
+      "load_s": 27.9
+    },
+    {
+      "name": "line09",
+      "gen_s": 111.1,
+      "load_s": 27.9
+    }
+  ],
+  "download": "downloaded in 183s",
+  "finished": "2026-11-30 05:42:19"
+}
