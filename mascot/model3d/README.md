@@ -44,6 +44,12 @@ install, images through the ChatGPT bridge, upload of the views to a public Hugg
 - Waiting for the user's choice: free retry when the quota resets, HF PRO, or a local Mac route (Hunyuan3D 2.1
   community Mac ports: shape works on MPS, texture only in one port; about 10 GB of weights with 18 GB disk free).
 
+- User (Dec 1): "use the VPS bridge, and Modal". Checked: the VPS (Codex shell, job 4bae955e...) has 4 CPU cores,
+  7 GB RAM, 82 GB disk, NO GPU, no Modal CLI or token; Codex there only makes images, not meshes. Modal is not set
+  up on the Mac either (no CLI, no ~/.modal.toml, no connector). Open options: Modal (user runs `modal token new`;
+  TRELLIS.2 on an L40S, about $1.95/GPU-hour, inside the $30/month Starter credits) or Hunyuan3D-2mv on the Mac's GPU
+  (multi-view from our 4 views, turbo weights 4.9 GB + VAE 0.4 GB; disk 16 GB free; texture projected in Blender).
+
 ### Step 3: turntable stills, not done (no model yet)
 `turntable.py` is written and was run on a dummy model in Blender 5.3 (EEVEE renders, five stills).
 
