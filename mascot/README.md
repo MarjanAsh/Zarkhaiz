@@ -166,3 +166,5 @@ and takes PNG/JPEG references. Plan given in chat, waiting for the user's go-ahe
 5. Face: mouth/brow shape keys in Blender driven by the voice timing (riskiest part), 3-second test.
 6. Only then into an ad/reel, with `video-export-qa` after the render.
 Blender install (free, Homebrew cask, about 1 GB) needs the user's yes.
+Dec 1: go-ahead for steps 1-3; progress and results in `model3d/README.md` (views done, 3D model waiting on the
+free Hugging Face GPU quota).

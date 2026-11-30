@@ -18,7 +18,11 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 OUT = HERE / "views"
 BRIDGE = "https://zarkhaiz.duckdns.org/muse-bridge/accounts/chatgpt"
-RAW = "https://raw.githubusercontent.com/MarjanAsh/Zarkhaiz/ccr-e371ce1b-168zzm"
+# Refs by commit id, not branch name: a freshly pushed file can stay 404 behind the raw CDN cache for the branch URL
+# (Dec 1: three jobs got NO_REFS / 404 right after a push). HEAD must be pushed before a job runs.
+import subprocess
+RAW = "https://raw.githubusercontent.com/MarjanAsh/Zarkhaiz/" + subprocess.run(
+    ["git", "rev-parse", "HEAD"], cwd=HERE, capture_output=True, text=True).stdout.strip()
 MASTER = ROOT / "mascot/anim/raw_v2/new_master.png"
 IDREFS = [ROOT / "mascot/anim/raw_v2/refs/source.png", ROOT / "mascot/character/refs/sheet1.jpg"]
 

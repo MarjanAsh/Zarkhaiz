@@ -68,7 +68,6 @@ cam_d.lens = 85
 
 def shoot(name, turn_deg, target_z, frame_h):
     root.rotation_euler = (0, 0, math.radians(yaw + turn_deg))
-    dist = frame_h / (2 * math.tan(cam_d.angle_y / 2)) if hasattr(cam_d, "angle_y") else frame_h * 2.8
     cam_d.sensor_fit = "VERTICAL"
     dist = frame_h / (2 * math.tan(cam_d.angle_y / 2))
     cam.location = (0, -dist, target_z)

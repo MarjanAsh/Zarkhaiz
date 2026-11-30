@@ -20,5 +20,37 @@ install, images through the ChatGPT bridge, upload of the views to a public Hugg
 - Hugging Face: the HF MCP tool's `dynamic_space` only reaches MCP-enabled Spaces (TRELLIS.2 and Hunyuan3D-2.1 gave
   404); `gradio_client` reaches them directly. No HF token on the Mac (anonymous ZeroGPU quota).
 
-## Results
-(filled in below as each step finishes)
+## Results (Dec 1)
+### Step 1: A-pose views, done
+`views/sheet.jpg` = master, front_b, left, back, right. All through the bridge, 1 try each (front: 2 candidates).
+- `views/front_b.png` (chosen): clean symmetric A-pose, arms about 40 degrees out, open hands with five fingers, same
+  face/glasses/beard/suit/pocket square/watch. Head difference to the master 5.6 grey levels, top -1 px, feet -10 px.
+- `views/front_a.png`: the other candidate, head difference 12.4 (face drifted more); kept, not used.
+- `views/left.png`, `views/right.png`, `views/back.png`: edits of front_b (job ids in the script log). Profiles face the
+  right way (pocket square and watch on his left side only), back shows hair and the jacket seam. Side views sit a few
+  px higher (top -7 / -16).
+- First try of the three side/back jobs failed: the worker got 404 for the branch raw URL right after the push (CDN
+  cache). `gen_views.py` now uses commit-id raw URLs.
+
+### Step 2: 3D model, blocked on the free GPU quota
+- `microsoft/TRELLIS.2` without a token: "You have exceeded your ZeroGPU quota ... Try again in 23:59:54"
+  (anonymous quota). Its background removal ran: `mesh/trellis2_front_b_v001_input.png`.
+- Through the HF MCP connector (the user's account "Zarkhaiz", free) on the MCP-enabled TRELLIS.2 copy
+  `prithivMLmods/Image-to-3D-Video-Asset-Generator`: "You have exceeded your ZeroGPU runs limit".
+- Every image-to-3D Space checked runs on ZeroGPU (TRELLIS, TRELLIS.2, Hunyuan3D-2/2.1/2mv/2mini, TripoSG,
+  stable-fast-3d, image-to-rigged-3d), so all share that quota. Free accounts get about 5 GPU minutes a day (HF docs;
+  forum reports also a limit of about 3 runs), reset 24 h after the first use; PRO ($9/month) gives 40 minutes.
+  One TRELLIS.2 run asks for 120 s.
+- Waiting for the user's choice: free retry when the quota resets, HF PRO, or a local Mac route (Hunyuan3D 2.1
+  community Mac ports: shape works on MPS, texture only in one port; about 10 GB of weights with 18 GB disk free).
+
+### Step 3: turntable stills, not done (no model yet)
+`turntable.py` is written and was run on a dummy model in Blender 5.3 (EEVEE renders, five stills).
+
+### Rerun
+```
+python3 mascot/model3d/gen_views.py front --tag b          # then left right back --base front_b (after a push)
+python3 mascot/model3d/check_views.py views/front_b.png views/left.png views/back.png views/right.png
+~/.video-pipeline/venvs/char3d/bin/python mascot/model3d/gen_mesh.py mascot/model3d/views/front_b.png mascot/model3d/mesh/trellis2_front_b_v001.glb
+blender -b -P mascot/model3d/turntable.py -- mascot/model3d/mesh/trellis2_front_b_v001.glb mascot/model3d/stills/v001
+```
