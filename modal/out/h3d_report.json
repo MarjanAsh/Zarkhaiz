@@ -1,25 +1,25 @@
 {
-  "started": "2026-12-01 00:38:22",
+  "started": "2026-12-01 01:39:34",
   "jobs": [
     {
-      "name": "front_b_v002",
+      "name": "wig_v001",
       "gpu": "NVIDIA L40S",
-      "shape_s": 136.7,
-      "shape_faces": 585880,
-      "paint_s": 107.9,
+      "shape_s": 145.4,
+      "shape_faces": 2681484,
+      "paint_s": 151.1,
       "files": {
-        "input_rgba.png": 671421,
-        "shape.glb": 10546688,
-        "textured_mesh.glb": 4571368,
-        "textured_mesh.jpg": 502200,
+        "input_rgba.png": 1524500,
+        "shape.glb": 48262116,
+        "textured_mesh.glb": 6658540,
+        "textured_mesh.jpg": 935829,
         "textured_mesh.mtl": 161,
-        "textured_mesh.obj": 2675079,
-        "textured_mesh_metallic.jpg": 414648,
-        "textured_mesh_roughness.jpg": 558669,
-        "white_mesh_remesh.obj": 1462516
+        "textured_mesh.obj": 3314492,
+        "textured_mesh_metallic.jpg": 641613,
+        "textured_mesh_roughness.jpg": 830154,
+        "white_mesh_remesh.obj": 1437918
       }
     }
   ],
   "download": "cached",
-  "finished": "2026-12-01 00:43:11"
+  "finished": "2026-12-01 01:47:25"
 }
