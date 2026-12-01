@@ -3,6 +3,8 @@
     {"name": "front_b_v001", "image": "mascot/model3d/views/front_b.png", "seed": 1234, "steps": 50,
      "guidance": 5.0, "octree": 384, "views": 6, "tex_res": 512},
     {"name": "front_b_v002", "image": "mascot/model3d/views/front_b.png", "seed": 1234, "steps": 50,
-     "guidance": 5.0, "octree": 512, "views": 9, "tex_res": 768}
+     "guidance": 5.0, "octree": 512, "views": 9, "tex_res": 768},
+    {"name": "wig_v001", "image": "mascot/model3d/design/wig.png", "seed": 1234, "steps": 50,
+     "guidance": 5.0, "octree": 512, "views": 8, "tex_res": 768}
   ]
 }
