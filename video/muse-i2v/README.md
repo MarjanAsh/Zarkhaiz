@@ -26,3 +26,19 @@ Frame strips: `tests/*_frames.jpg`. Waiting for the user's verdict on the look b
 - Clips are 5 s and each starts from one image: continuity between clips and identical framing need a fixed start
   frame per shot; identity is not guaranteed by the tool, so every clip needs the frame check above.
 - Cost per clip is not visible from the worker; the user should check the Muse account's usage.
+
+## Decisions and the lip-sync test (Dec 1, later)
+The user approved the look of the two Muse tests ("Haan, yehi look") and chose: first video = the founder reel
+(`video/outputdm-reel`, 9 lines, voice files in `vo/`), and a lip-sync test before deciding how the mouth moves.
+- Base clip: `tests/talk_base_l02_v001.mp4` (Muse, head_front as first frame, mouth closed, greeting nod; 1 try).
+- Lip-sync: LatentSync 1.6 (ByteDance, Apache-2.0) on a Modal L40S, script `modal/lipsync.py` on branch
+  `modal-lipsync` (run like the Hunyuan job: `gh workflow run wan22-modal.yml --ref modal-lipsync`; inputs in
+  `modal/in/`, jobs in `modal/lipsync_jobs.json`). First run: image build about 2 min, weights 44 s, the 5 s clip
+  200 s of GPU (30 steps). Output 960x960, 25 fps (LatentSync's rate).
+- Result: `tests/lipsync_l02_v001.mp4` = voice line 2 ("Assalam o Alaikum! Main Zarkhaiz, OutputDM ka founder.",
+  starting at 0.7 s) on the base clip; frames in `tests/lipsync_l02_v001_frames.jpg`. The mouth opens and closes with the
+  words and the face stays the same person; the mouth area is a little softer than the rest. Acting flaw of the BASE
+  clip, not of the lip-sync: he bows deeply with closed eyes during the first words. Next base clips: eyes open, head
+  within about 10 degrees while he speaks, bow only before or after the line.
+- Not checked: lip-sync timing measured against the audio (judged by eye only); a full-body shot (small face).
+Waiting for the user's verdict on the lip-sync before the nine shots of the reel are planned.
