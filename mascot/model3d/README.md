@@ -150,3 +150,36 @@ Limits to report: Muse routes answer but the worker reports `worker_supports_ref
 images now (ChatGPT does the image work); the Modal balance cannot be read from here (Starter plan: $30 credits a
 month; a card is on the account, so a budget cap in the Modal dashboard is the user's safeguard); an automatic
 pipeline gives a consistent rigged character but not a hand-sculpted studio face, so step 2 is the gate.
+
+## Step 2 done (Dec 1, the user: "karo mac pe"): rigged character v3_001, `rig/`
+One rigged model built in Blender 5.3 on the Mac with MPFB 2.0.18 (MakeHuman plugin, free, output CC0).
+Sheet: `rig/sheet/character_sheet_v001.jpg` (front, 3/4, profile; body and head), comparison with the originals:
+`rig/sheet/compare_v001.jpg`. Waiting for the user's review before step 3 (face test).
+- Rebuild: `zsh mascot/model3d/rig/make.sh <out_dir> 1024 --save file.blend` (about 4 min). Everything that defines the
+  character is `rig/params.json`. A built copy: `~/.video-pipeline/models/char3d_cache/zarkhaiz_v3_001.blend` (not in git).
+- Design views of the ORIGINAL head through the ChatGPT bridge (`gen_design.py`, `design/`): head_front, head_noglasses,
+  head_34, head_profile, wig (hair on a mannequin). All 1 try each.
+- Face shape: `fit_export.py` + `fit_metrics.py` solve MPFB face sliders so 15 front-view ratios (MediaPipe landmarks,
+  `face_metrics.py`) match the design; sliders that distort the expression are excluded (a first solve gave an angry
+  frown). A full landmark fit (`fit_face.py`) moved too little and is kept only as a record.
+- Face colour: `prep_face_texture.py` warps head_noglasses onto the model's landmarks; the build projects it from the
+  front with a mask (brows, eyes, nose, lips, moustache come from the reference).
+- Hair: `prep_hair.py` cuts the hair off the Hunyuan3D wig mesh (Modal, job wig_v001, 5 GPU-min) and sizes it from the
+  design (hair width 2.47 x eye distance); the build remeshes it smooth, tucks the skull inside, paints the scalp
+  and sideburns dark. Trap: trimesh gives raw geometry, the GLB node rotation must be applied first.
+- Parts: suit male_elegantsuit01 + shoes01 recoloured black, glasses kwnet_at_optical_glasses (clear), beard
+  grinsegold_full_beard shrink-wrapped 3 mm onto the face, gold pocket square, head bone scale 1.46, 163-bone rig,
+  75 face shape keys (ARKit-style units + visemes) loaded and tested (blink, smile, jaw open render correctly).
+- Measured, model vs original: heads tall 5.63 vs 5.59; head width 0.152 vs 0.160; belly 0.220 vs 0.233; neck 0.079 vs
+  0.084. Face ratios vs design head_front (share of eye distance): face width 1.593/1.605, jaw 1.340/1.367, cheeks
+  1.489/1.508, nose width 0.485/0.466, mouth width 0.608/0.590, eyes to mouth 0.692/0.667, brow to eye 0.205/0.212;
+  worst two: inner eye gap 0.370/0.398 and mouth to chin 0.533/0.577.
+- Known gaps (by eye): beard longer and higher on the cheeks than his short boxed beard; hair is a smooth sculpted
+  mass without strands; jacket shoulders narrower and softer than the original suit, no belt, buttons or watch; the
+  profile of the face is flatter (depth was not fitted); glasses frame is a plain rectangle (his has a double bridge);
+  lower teeth look bluish with the jaw open.
+- Tools added on the Mac: MPFB + asset packs (system, faceunits01, visemes01/02, suits01, glasses01/02, bodyparts05/06,
+  hair01/02; zips in `~/.video-pipeline/models/mpfb_packs`), mediapipe + scipy + networkx in the char3d venv, the
+  MediaPipe face model in `char3d_cache/`. Xcode.app appeared on Dec 1 with its licence not accepted, so
+  /usr/bin/git and python3 fail until the user runs `sudo xcodebuild -license accept`; workaround in every command:
+  `export DEVELOPER_DIR=/Library/Developer/CommandLineTools`.

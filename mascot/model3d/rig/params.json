@@ -1,16 +1,123 @@
 {
-  "macros": {"gender": 1.0, "age": 0.5, "muscle": 0.45, "weight": 0.85, "height": 0.45, "proportions": 0.5,
-             "race": {"asian": 0.25, "caucasian": 0.70, "african": 0.05}},
-  "targets": {
-    "head-round": 0.6, "head-fat-incr": 0.7,
-    "l-cheek-volume-incr": 0.5, "r-cheek-volume-incr": 0.5,
-    "neck-double-incr": 0.3, "measure-neck-circ-incr": 0.5
+ "macros": {
+  "gender": 1.0,
+  "age": 0.5,
+  "muscle": 0.45,
+  "weight": 1.0,
+  "height": 0.45,
+  "proportions": 0.5,
+  "race": {
+   "asian": 0.25,
+   "caucasian": 0.7,
+   "african": 0.05
+  }
+ },
+ "targets": {
+  "head-fat-incr": 0.095,
+  "head-oval": 0.053,
+  "head-scale-horiz-decr": 0.622,
+  "head-scale-vert-decr": 1.0,
+  "l-cheek-volume-incr": 0.898,
+  "r-cheek-volume-incr": 0.898,
+  "chin-bones-incr": 0.402,
+  "chin-width-decr": 1.0,
+  "l-eye-scale-decr": 0.35,
+  "r-eye-scale-decr": 0.35,
+  "l-eye-trans-up": 0.284,
+  "r-eye-trans-up": 0.284,
+  "nose-base-up": 0.133,
+  "nose-scale-vert-decr": 0.249,
+  "nose-trans-up": 0.133,
+  "mouth-scale-horiz-incr": 0.115,
+  "mouth-scale-vert-decr": 0.134,
+  "mouth-trans-up": 1.0,
+  "mouth-upperlip-middle-up": 0.137,
+  "mouth-upperlip-width-incr": 0.108,
+  "eyebrows-trans-up": 1.0,
+  "l-eye-height3-incr": 0.271,
+  "r-eye-height3-incr": 0.271,
+  "chin-height-incr": 0.8,
+  "l-eye-trans-in": 0.166,
+  "r-eye-trans-in": 0.166,
+  "chin-jaw-drop-incr": 0.5
+ },
+ "head_scale": 1.46,
+ "rig": "default",
+ "skin": "young_caucasian_male/young_caucasian_male.mhmat",
+ "parts": {
+  "Eyes": "eyes/high-poly/high-poly.mhclo",
+  "Eyelashes": "eyelashes/eyelashes01/eyelashes01.mhclo",
+  "Teeth": "teeth/teeth_base/teeth_base.mhclo",
+  "Tongue": "tongue/tongue01/tongue01.mhclo"
+ },
+ "clothes": [
+  "male_elegantsuit01",
+  "shoes01"
+ ],
+ "body_targets": {
+  "stomach-pregnant-incr": 0.38,
+  "measure-waist-circ-incr": 1.0,
+  "torso-scale-horiz-incr": 0.7,
+  "measure-neck-circ-incr": 1.0,
+  "neck-double-incr": 0.4,
+  "measure-hips-circ-incr": 0.3
+ },
+ "glasses": "kwnet_at_optical_glasses",
+ "beard": "grinsegold_full_beard",
+ "colors": {
+  "suit": [
+   0.012,
+   0.012,
+   0.014
+  ],
+  "shoes": [
+   0.01,
+   0.01,
+   0.01
+  ],
+  "hair": [
+   0.018,
+   0.012,
+   0.01
+  ],
+  "skin_tint": [
+   1.0,
+   0.86,
+   0.74
+  ],
+  "glasses": [
+   0.42,
+   0.46,
+   0.5
+  ]
+ },
+ "fit_note": "targets solved by fit_metrics.py against design/head_noglasses.png (lam 0.6), Dec 1; then hand corrections measured on the textured render: eye-scale-decr 0.35 (inner eye gap), chin-height-incr 0.8 and chin-jaw-drop-incr 0.5 instead of jaw-drop-decr (lower face length). Moving the eyes outward was tried and undone (it made the face read narrower).",
+ "beard_offset": 0.003,
+ "glasses_alpha": 0.55,
+ "hair": {
+  "file": "hair/hair.glb",
+  "voxel": 0.0022,
+  "thickness": 0.006,
+  "smooth": 12,
+  "tuck": 0.007,
+  "max_faces": 90000
+ },
+ "pocket_x": 0.66,
+ "face_shapes": true,
+ "relax_arms": 30,
+ "expr_tests": {
+  "blink": {
+   "eyeBlinkLeft": 1.0,
+   "eyeBlinkRight": 1.0
   },
-  "head_scale": 1.0,
-  "rig": "default",
-  "skin": "young_caucasian_male/young_caucasian_male.mhmat",
-  "parts": {"Eyes": "eyes/high-poly/high-poly.mhclo", "Eyebrows": "eyebrows/eyebrow001/eyebrow001.mhclo",
-            "Eyelashes": "eyelashes/eyelashes01/eyelashes01.mhclo", "Teeth": "teeth/teeth_base/teeth_base.mhclo",
-            "Tongue": "tongue/tongue01/tongue01.mhclo"},
-  "clothes": ["male_elegantsuit01/male_elegantsuit01.mhclo", "shoes01/shoes01.mhclo"]
+  "smile": {
+   "mouthSmileLeft": 0.8,
+   "mouthSmileRight": 0.8,
+   "cheekSquintLeft": 0.4,
+   "cheekSquintRight": 0.4
+  },
+  "aa": {
+   "jawOpen": 0.5
+  }
+ }
 }

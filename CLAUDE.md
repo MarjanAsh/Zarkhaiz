@@ -35,7 +35,10 @@ and `mascot/README.md` (the character images).
   On the Mac: Blender 5.3 (Homebrew), uv venv `~/.video-pipeline/venvs/char3d` (gradio_client, trimesh).
 - Rebuild brief (Dec 1, the user): likeness first, ONE rigged model, originals (`mascot/rig/source.webp`,
   `mascot/character/refs/`, `mascot/office-v2/`) are the source of truth for face and proportions, not the v2
-  master. Comparison and the plan: `mascot/model3d/README.md`, "Rebuild brief". Waiting for the go-ahead for step 2.
+  master. Step 2 is built: rigged character v3_001 in `mascot/model3d/rig/` (MPFB in Blender on the Mac; sheet
+  `rig/sheet/character_sheet_v001.jpg`; rebuild `zsh mascot/model3d/rig/make.sh`). Waiting for the user's review
+  before step 3 (face test). If git or python3 fail with an Xcode licence message, prefix commands with
+  `export DEVELOPER_DIR=/Library/Developer/CommandLineTools`.
 - GPU work: Modal through GitHub Actions (repo secrets MODAL_TOKEN_ID / MODAL_TOKEN_SECRET, payment card on the
   account; the user, Dec 1: "modal to connect kia tha ... github repo pe bhi attach hai"). Not on the Mac or the VPS
   (VPS: 4 CPU, 7 GB RAM, no GPU). The gh token has no `workflow` scope, so new GPU jobs reuse `wan22-modal.yml` on
