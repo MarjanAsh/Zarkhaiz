@@ -2,7 +2,7 @@
  "macros": {
   "gender": 1.0,
   "age": 0.5,
-  "muscle": 0.45,
+  "muscle": 0.6,
   "weight": 1.0,
   "height": 0.45,
   "proportions": 0.5,
@@ -39,7 +39,9 @@
   "chin-height-incr": 0.8,
   "l-eye-trans-in": 0.166,
   "r-eye-trans-in": 0.166,
-  "chin-jaw-drop-incr": 0.5
+  "chin-jaw-drop-incr": 0.5,
+  "nose-scale-depth-incr": 0.6,
+  "chin-prominent-incr": 0.3
  },
  "head_scale": 1.46,
  "rig": "default",
@@ -60,7 +62,8 @@
   "torso-scale-horiz-incr": 0.7,
   "measure-neck-circ-incr": 1.0,
   "neck-double-incr": 0.4,
-  "measure-hips-circ-incr": 0.3
+  "measure-hips-circ-incr": 0.3,
+  "measure-shoulder-dist-incr": 0.8
  },
  "glasses": "kwnet_at_optical_glasses",
  "beard": "grinsegold_full_beard",
@@ -96,9 +99,9 @@
  "glasses_alpha": 0.55,
  "hair": {
   "file": "hair/hair.glb",
-  "voxel": 0.0022,
+  "voxel": 0.0018,
   "thickness": 0.006,
-  "smooth": 12,
+  "smooth": 8,
   "tuck": 0.007,
   "max_faces": 90000
  },
@@ -119,5 +122,12 @@
   "aa": {
    "jawOpen": 0.5
   }
+ },
+ "beard_shape": {
+  "cheek_curve": 0.9,
+  "mouth_dz": 0.0,
+  "ear_dz": 0.012,
+  "chin_dz": -0.024,
+  "lobe_dz": -0.022
  }
 }

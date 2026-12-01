@@ -40,6 +40,7 @@ def patch(i, r=14):
 skin = np.median(np.concatenate([patch(i) for i in (50, 280, 151, 9, 205, 425)]), 0)           # cheeks, forehead
 meta = {"cz": float(cz), "scale": float(scale), "T": T, "z_forehead_top": float(Xm[10, 2]), "z_chin": float(Xm[152, 2]),
         "x_face_half": float((Xm[454, 0] - Xm[234, 0]) / 2), "skin_srgb": [round(float(c) / 255, 4) for c in skin],
-        "z_eyes": float((Xm[33, 2] + Xm[263, 2]) / 2), "z_brow": float((Xm[105, 2] + Xm[334, 2]) / 2),
+        "z_eyes": float((Xm[33, 2] + Xm[263, 2]) / 2), "z_mouth": float((Xm[61, 2] + Xm[291, 2]) / 2),
+        "x_mouth_half": float((Xm[291, 0] - Xm[61, 0]) / 2), "z_nose_base": float(Xm[2, 2]), "z_brow": float((Xm[105, 2] + Xm[334, 2]) / 2),
         "warp_px_median": float(np.median(np.linalg.norm(f(mod[keep]) - Lr[keep], axis=1)))}
 Path(str(out) + ".json").write_text(json.dumps(meta, indent=1)); print(json.dumps(meta))

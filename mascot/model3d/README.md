@@ -183,3 +183,19 @@ Sheet: `rig/sheet/character_sheet_v001.jpg` (front, 3/4, profile; body and head)
   MediaPipe face model in `char3d_cache/`. Xcode.app appeared on Dec 1 with its licence not accepted, so
   /usr/bin/git and python3 fail until the user runs `sudo xcodebuild -license accept`; workaround in every command:
   `export DEVELOPER_DIR=/Library/Developer/CommandLineTools`.
+
+### v3_002 (Dec 1, the user: "pehle kamiyan theek"): beard, hair, suit, profile
+Sheet `rig/sheet/character_sheet_v002.jpg`, comparison `rig/sheet/compare_v002.jpg`; built copy
+`~/.video-pipeline/models/char3d_cache/zarkhaiz_v3_002.blend`. Waiting for the user's review before step 3.
+- Beard: `trim_beard()` fades the hair cards out above a cheek line (mouth corner -> front of the ear) and below a jaw
+  line, as a vertex attribute multiplied into the alpha (`beard_shape` in params.json). First values cut it down to a
+  thin chin strap; the saved ones give a boxed band from the sideburn to the chin.
+- Hair: strand streaks (stretched noise as bump and colour variation), less smoothing, finer voxels (80k faces).
+- Suit: `measure-shoulder-dist-incr` 0.8 and muscle 0.6 for broader shoulders; two jacket buttons (`stick()`).
+- Profile: `nose-scale-depth-incr` 0.6, `chin-prominent-incr` 0.3. Teeth: warm white.
+- Measured: heads tall 5.72 vs 5.59, head width 0.153 vs 0.160, belly 0.213 vs 0.233. Face vs design: face width
+  1.596/1.605, jaw 1.355/1.367, cheeks 1.506/1.508, brow to eye 0.214/0.212, eye opening 0.084/0.082, mouth width
+  0.597/0.590; still off: inner eye gap 0.364/0.398, mouth to chin 0.514/0.577, eyes to mouth 0.699/0.667.
+- Still open (by eye): the glasses top bar is built but does not show in the renders; under the chin a pale band of
+  skin shows in the 3/4 view (his beard covers it); the beard comes to a slight point at the chin; jacket lapels and
+  shoulders are softer than the original tailored suit, no belt or watch; hair reads brown-grey under this light.

@@ -87,6 +87,37 @@ arm = base.parent if base.parent and base.parent.type == "ARMATURE" else None
 print("ARMATURE", arm.name if arm else None, "bones", len(arm.data.bones) if arm else 0)
 
 # ------------------------------------------------------------------ materials
+def ss(a, b, x):
+    t = min(1.0, max(0.0, (x - a) / (b - a))); return t * t * (3 - 2 * t)
+
+
+def trim_beard(b):
+    """Fade the beard out above a cheek line (mouth corner -> front of the ear) and below the jaw line (chin -> ear lobe):
+    his beard is short and boxed. The fade is a vertex attribute multiplied into the alpha, so the edge stays soft."""
+    meta = json.loads((HERE / "tex" / "face_proj.png.json").read_text()); bt = P.get("beard_shape", {})
+    eg = base.vertex_groups.get("ears")
+    ev = [v.co for v in base.data.vertices if any(g.group == eg.index and g.weight > 0.5 for g in v.groups)]
+    yf = min(q.y for q in ev); ze = sum(q.z for q in ev) / len(ev); zl = min(q.z for q in ev)
+    zm, xm, xh, zc = meta["z_mouth"], meta["x_mouth_half"], meta["x_face_half"], meta["z_chin"]
+    co = [b.matrix_world @ v.co for v in b.data.vertices]; y0 = min(q.y for q in co)
+    col = b.data.color_attributes.new("keep", "FLOAT_COLOR", "POINT")
+    for i, q in enumerate(co):
+        t = min(1.0, max(0.0, (abs(q.x) - xm) / max(1e-4, xh - xm))) ** bt.get("cheek_curve", 1.6)
+        z_up = (zm + bt.get("mouth_dz", -0.004)) * (1 - t) + (ze + bt.get("ear_dz", -0.006)) * t
+        if q.y > yf - 0.022: z_up = max(z_up, ze + 0.03)                    # sideburn in front of the ear
+        u = min(1.0, max(0.0, (q.y - y0) / max(1e-4, yf - y0)))
+        z_low = (zc + bt.get("chin_dz", -0.010)) * (1 - u) + (zl + bt.get("lobe_dz", -0.012)) * u
+        k = ss(z_low - 0.006, z_low + 0.006, q.z) * (1.0 - ss(z_up - 0.008, z_up + 0.006, q.z))
+        col.data[i].color = (k, k, k, 1.0)
+    for m in b.data.materials:
+        bb = bsdf(m); nt = m.node_tree; al = bb.inputs["Alpha"]
+        at = nt.nodes.new("ShaderNodeAttribute"); at.attribute_name = "keep"
+        mul = nt.nodes.new("ShaderNodeMath"); mul.operation = "MULTIPLY"
+        if al.links: nt.links.new(al.links[0].from_socket, mul.inputs[0])
+        else: mul.inputs[0].default_value = 1.0
+        nt.links.new(at.outputs["Fac"], mul.inputs[1]); nt.links.new(mul.outputs[0], al)
+
+
 def materials():
     for name in P["clothes"]:
         o = child(name)
@@ -111,6 +142,9 @@ def materials():
         if P.get("beard_offset") is not None:      # pull the hair cards onto the face: a short boxed beard, not long strands
             sw = b.modifiers.new("hug", "SHRINKWRAP"); sw.target = base; sw.wrap_method = "NEAREST_SURFACEPOINT"
             sw.wrap_mode = "ABOVE_SURFACE"; sw.offset = P["beard_offset"]
+        if P.get("beard_trim", True): trim_beard(b)
+    t = child("teeth_base")
+    if t: flat(t, C.get("teeth", [0.80, 0.77, 0.70]), rough=0.3, keep_alpha=False, spec=0.4)
     for n in ("eyebrow", "eyelashes"):
         for o in [o for o in bpy.context.scene.objects if o.type == "MESH" and n in o.name]:
             flat(o, C.get("hair", [0.02, 0.014, 0.012]), rough=0.6, spec=0.1)
@@ -125,7 +159,6 @@ def project_face():
     for loop in me.loops:
         co = me.vertices[loop.vertex_index].co
         uv.data[loop.index].uv = (co.x / scale + 0.5, (co.z - cz) / scale + 0.5)
-    def ss(a, b, x): t = min(1.0, max(0.0, (x - a) / (b - a))); return t * t * (3 - 2 * t)
     col = me.color_attributes.new("projmask", "FLOAT_COLOR", "POINT")
     zt, zc, xh = meta["z_forehead_top"], meta["z_chin"], meta["x_face_half"]
     for v in me.vertices:
@@ -181,6 +214,15 @@ def add_hair():
     m = bpy.data.materials.new("hair"); m.use_nodes = True; b = bsdf(m)
     b.inputs["Base Color"].default_value = (*C.get("hair", [0.02, 0.014, 0.012]), 1.0); b.inputs["Roughness"].default_value = 0.5
     if "Specular IOR Level" in b.inputs: b.inputs["Specular IOR Level"].default_value = 0.25
+    nt = m.node_tree; tc = nt.nodes.new("ShaderNodeTexCoord"); mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = tuple(hp.get("strand_scale", [420, 22, 420])); nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
+    nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 1.0; nz.inputs["Detail"].default_value = 3.0
+    nt.links.new(mp.outputs["Vector"], nz.inputs["Vector"])
+    bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = hp.get("strand_bump", 0.6); bp.inputs["Distance"].default_value = 0.0015
+    nt.links.new(nz.outputs["Fac"], bp.inputs["Height"]); nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
+    cr = nt.nodes.new("ShaderNodeMix"); cr.data_type = "RGBA"; hc_ = C.get("hair", [0.02, 0.014, 0.012])
+    sock(cr, "A_Color").default_value = (*[c * 0.55 for c in hc_], 1.0); sock(cr, "B_Color").default_value = (*[min(1.0, c * 2.6) for c in hc_], 1.0)
+    nt.links.new(nz.outputs["Fac"], sock(cr, "Factor_Float")); nt.links.new(sock(cr, "Result_Color", True), b.inputs["Base Color"])
     h.data.materials.clear(); h.data.materials.append(m)
     # skull inside the hair: ray from the head centre through each skull vertex; pull it in where the hair is close
     me = base.data; hg = base.vertex_groups.get("head")
@@ -247,28 +289,50 @@ def add_hair():
     bpy.context.view_layer.objects.active = base
 if not LINEUP and P.get("hair") and (HERE / P["hair"]["file"]).exists(): step("hair", add_hair)
 
-# ------------------------------------------------------------------ pocket square
-def pocket_square():
+# ------------------------------------------------------------------ small parts stuck on the suit and the glasses
+def stick(name, target, x, z, outline, faces, mat, lift=0.004, at_y=None):
+    """A small flat mesh on the front of target at (x, z): found by a ray from the front (or placed at depth at_y),
+    weighted like the nearest vertex."""
     from mathutils.bvhtree import BVHTree
-    suit = child(P["clothes"][0]); dgl = bpy.context.evaluated_depsgraph_get()
-    bvh = BVHTree.FromObject(suit, dgl)
-    sh = arm.data.bones["shoulder01.L"].head_local; sp = arm.data.bones["spine02"].head_local
-    x = sh.x * P.get("pocket_x", 0.52); z = sp.z + (sh.z - sp.z) * P.get("pocket_z", 0.45)
-    hit = bvh.ray_cast(Vector((x, -1.0, z)), Vector((0, 1, 0)))
-    assert hit[0] is not None, "no suit under the pocket ray"
-    p0, n = hit[0], hit[1]; wd, ht = 0.052, 0.042; t = Vector((1, 0, 0)); up = Vector((0, 0, 1))
-    pts = [p0 - t * wd / 2, p0 + t * wd / 2, p0 + t * wd * 0.12 + up * ht, p0 - t * wd * 0.22 + up * ht * 0.62]
-    pts = [q + n * 0.004 for q in pts]
-    me = bpy.data.meshes.new("pocket"); me.from_pydata([tuple(q) for q in pts], [], [(0, 1, 2), (0, 2, 3)]); me.update()
-    o = bpy.data.objects.new("Human.pocket", me); bpy.context.scene.collection.objects.link(o)
-    m = bpy.data.materials.new("gold"); m.use_nodes = True; b = bsdf(m)
-    b.inputs["Base Color"].default_value = (0.80, 0.56, 0.16, 1); b.inputs["Metallic"].default_value = 0.55; b.inputs["Roughness"].default_value = 0.38
-    me.materials.append(m)
-    sm = suit.data; near = min(sm.vertices, key=lambda v: (v.co - p0).length_squared)
+    if at_y is None:
+        bvh = BVHTree.FromObject(target, bpy.context.evaluated_depsgraph_get())
+        hit = bvh.ray_cast(Vector((x, -1.0, z)), Vector((0, 1, 0)))
+        assert hit[0] is not None, f"nothing under the ray for {name}"
+        p0, n = hit[0], hit[1]
+    else:
+        p0, n = Vector((x, at_y, z)), Vector((0, -1, 0))
+    pts = [tuple(p0 + Vector((dx, 0, dz)) + n * lift) for dx, dz in outline]
+    me = bpy.data.meshes.new(name); me.from_pydata(pts, [], faces); me.update(); me.materials.append(mat)
+    o = bpy.data.objects.new("Human." + name, me); bpy.context.scene.collection.objects.link(o)
+    near = min(target.data.vertices, key=lambda v: ((target.matrix_world @ v.co) - p0).length_squared)
     for g in near.groups:
-        vg = o.vertex_groups.new(name=suit.vertex_groups[g.group].name); vg.add([0, 1, 2, 3], g.weight, "REPLACE")
-    o.parent = arm; md = o.modifiers.new("Armature", "ARMATURE"); md.object = arm
-if not LINEUP and arm and P.get("pocket", True): step("pocket square", pocket_square)
+        o.vertex_groups.new(name=target.vertex_groups[g.group].name).add(list(range(len(pts))), g.weight, "REPLACE")
+    o.parent = arm; md = o.modifiers.new("Armature", "ARMATURE"); md.object = arm; return o
+
+
+def small_parts():
+    suit = child(P["clothes"][0])
+    gold = bpy.data.materials.new("gold"); gold.use_nodes = True; b = bsdf(gold)
+    b.inputs["Base Color"].default_value = (0.80, 0.56, 0.16, 1); b.inputs["Metallic"].default_value = 0.55; b.inputs["Roughness"].default_value = 0.38
+    sh = arm.data.bones["shoulder01.L"].head_local; sp = arm.data.bones["spine02"].head_local
+    x = sh.x * P.get("pocket_x", 0.52); z = sp.z + (sh.z - sp.z) * P.get("pocket_z", 0.45); wd, ht = 0.052, 0.042
+    stick("pocket", suit, x, z, [(-wd / 2, 0), (wd / 2, 0), (wd * 0.12, ht), (-wd * 0.22, ht * 0.62)], [(0, 1, 2), (0, 2, 3)], gold)
+    dark = bpy.data.materials.new("button"); dark.use_nodes = True; b = bsdf(dark)
+    b.inputs["Base Color"].default_value = (0.03, 0.03, 0.035, 1); b.inputs["Roughness"].default_value = 0.25
+    r = 0.011; ring = [(0.0, 0.0)] + [(r * math.cos(i * math.pi / 6), r * math.sin(i * math.pi / 6)) for i in range(12)]
+    fan = [(0, i + 1, (i + 1) % 12 + 1) for i in range(12)]
+    for i, zf in enumerate(P.get("buttons_z", [0.602, 0.548])):
+        stick(f"button{i}", suit, P.get("buttons_x", 0.006), zf * 1.69, ring, fan, dark, lift=0.003)
+    g = child(P.get("glasses") or "-")
+    if g and P.get("glasses_top_bar", True):               # his frame has a straight second bar across the top
+        co = [g.matrix_world @ v.co for v in g.data.vertices]; yfr = min(q.y for q in co)
+        fr = [q for q in co if q.y < yfr + 0.012]; w_ = max(q.x for q in fr) - min(q.x for q in fr); zt = max(q.z for q in fr)
+        gm = g.data.materials[0].copy(); bb = bsdf(gm)
+        for l in list(bb.inputs["Alpha"].links): gm.node_tree.links.remove(l)
+        bb.inputs["Alpha"].default_value = P.get("glasses_alpha", 0.6)
+        hw, th = w_ * P.get("top_bar_width", 0.30), 0.0016
+        stick("glassbar", g, 0.0, zt - 0.004, [(-hw, -th / 2), (hw, -th / 2), (hw, th / 2), (-hw, th / 2)], [(0, 1, 2), (0, 2, 3)], gm, lift=0.0, at_y=yfr + 0.001)
+if not LINEUP and arm and P.get("pocket", True): step("small parts", small_parts)
 
 # ------------------------------------------------------------------ face shape keys
 def face_shapes():
@@ -305,7 +369,7 @@ if not LINEUP and arm and P.get("relax_arms"): step("relax arms", lambda: relax_
 
 # ------------------------------------------------------------------ finish
 for o in [o for o in bpy.context.scene.objects if o.type == "MESH"]:
-    if o.name not in ("Human.hair", "Human.pocket") and not any(m.type == "SUBSURF" for m in o.modifiers):
+    if o.name not in ("Human.hair", "Human.pocket", "Human.glassbar") and not o.name.startswith("Human.button") and not any(m.type == "SUBSURF" for m in o.modifiers):
         m = o.modifiers.new("subdiv", "SUBSURF"); m.levels = 1; m.render_levels = 1
     for poly in o.data.polygons: poly.use_smooth = True
 if arm and P.get("head_scale", 1.0) != 1.0:
