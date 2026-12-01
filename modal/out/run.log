@@ -1,6 +1,6 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/marjanash/main/ap-UQa1j8t6Il4v065iYssf9e
-Building image im-VynYSiar4YoQbliC4e4Vtx
+https://modal.com/apps/marjanash/main/ap-ZQdJ9cMPOAw1fOagBky4qc
+Building image im-xU4SuBYFa5TipsC9Bq4zBH
 
 => Step 0: FROM base
 
@@ -110,7 +110,7 @@ Collecting torchdiffeq (from -r requirements.txt (line 61))
   Downloading torchdiffeq-0.2.5-py3-none-any.whl.metadata (440 bytes)
 Collecting deepspeed (from -r requirements.txt (line 62))
   Downloading deepspeed-0.20.2.tar.gz (2.3 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 64.5 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 76.5 MB/s  0:00:00
   Installing build dependencies: started
   Installing build dependencies: finished with status 'done'
   Getting requirements to build wheel: started
@@ -412,68 +412,68 @@ Reason for being yanked: incorrect metadata related to supported python versions
 Downloading ninja-1.11.1.1-py2.py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl (307 kB)
 Downloading pybind11-2.13.4-py3-none-any.whl (240 kB)
 Downloading transformers-4.46.0-py3-none-any.whl (10.0 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.0/10.0 MB 159.4 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.0/10.0 MB 160.5 MB/s  0:00:00
 Downloading huggingface_hub-0.30.2-py3-none-any.whl (481 kB)
 Downloading diffusers-0.30.0-py3-none-any.whl (2.6 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.6/2.6 MB 191.8 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.6/2.6 MB 204.1 MB/s  0:00:00
 Downloading accelerate-1.1.1-py3-none-any.whl (333 kB)
 Downloading numpy-1.24.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.3 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.3/17.3 MB 1.0 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.3/17.3 MB 925.2 MB/s  0:00:00
 Downloading pytorch_lightning-1.9.5-py3-none-any.whl (829 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 829.5/829.5 kB 1.1 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 829.5/829.5 kB 655.3 MB/s  0:00:00
 Downloading safetensors-0.4.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (435 kB)
 Downloading scipy-1.14.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (41.2 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 41.2/41.2 MB 1.2 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 41.2/41.2 MB 910.1 MB/s  0:00:00
 Downloading einops-0.8.0-py3-none-any.whl (43 kB)
 Downloading pandas-2.2.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.0 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.0/13.0 MB 1.0 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.0/13.0 MB 749.0 MB/s  0:00:00
 Downloading opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (62.5 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.5/62.5 MB 1.3 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.5/62.5 MB 926.3 MB/s  0:00:00
 Downloading imageio-2.36.0-py3-none-any.whl (315 kB)
 Downloading scikit_image-0.24.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (14.9 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.9/14.9 MB 1.1 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.9/14.9 MB 781.7 MB/s  0:00:00
 Downloading rembg-2.0.65-py3-none-any.whl (41 kB)
 Downloading realesrgan-0.3.0-py3-none-any.whl (26 kB)
 Downloading tb_nightly-2.18.0a20240726-py3-none-any.whl (5.5 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 183.5 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 170.5 MB/s  0:00:00
 Downloading trimesh-4.4.7-py3-none-any.whl (696 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 696.2/696.2 kB 924.1 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 696.2/696.2 kB 942.3 MB/s  0:00:00
 Downloading pymeshlab-2022.2.post3-cp311-cp311-manylinux1_x86_64.whl (59.8 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.8/59.8 MB 8.0 MB/s  0:00:07
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.8/59.8 MB 159.1 MB/s  0:00:00
 Downloading xatlas-0.0.9-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (229 kB)
 Downloading open3d-0.18.0-cp311-cp311-manylinux_2_27_x86_64.whl (399.7 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 399.7/399.7 MB 79.2 MB/s  0:00:05
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 399.7/399.7 MB 147.0 MB/s  0:00:02
 Downloading omegaconf-2.3.0-py3-none-any.whl (79 kB)
 Downloading PyYAML-6.0.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (762 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 763.0/763.0 kB 1.1 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 763.0/763.0 kB 1.2 GB/s  0:00:00
 Downloading ConfigArgParse-1.7-py3-none-any.whl (25 kB)
 Downloading tqdm-4.66.5-py3-none-any.whl (78 kB)
 Downloading psutil-6.0.0-cp36-abi3-manylinux_2_12_x86_64.manylinux2010_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (290 kB)
 Downloading cupy_cuda12x-13.4.1-cp311-cp311-manylinux2014_x86_64.whl (105.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 105.4/105.4 MB 14.4 MB/s  0:00:07
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 105.4/105.4 MB 149.8 MB/s  0:00:00
 Downloading bpy-4.2.0-cp311-cp311-manylinux_2_28_x86_64.whl (519.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 519.4/519.4 MB 1.5 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 519.4/519.4 MB 1.4 GB/s  0:00:00
 Downloading onnxruntime-1.16.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (6.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.4/6.4 MB 11.3 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.4/6.4 MB 189.7 MB/s  0:00:00
 Downloading torchmetrics-1.6.0-py3-none-any.whl (926 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 926.4/926.4 kB 510.6 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 926.4/926.4 kB 1.1 GB/s  0:00:00
 Downloading pydantic-2.10.6-py3-none-any.whl (431 kB)
 Downloading pydantic_core-2.27.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.0 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 996.4 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 972.5 MB/s  0:00:00
 Downloading protobuf-4.25.9-cp37-abi3-manylinux2014_x86_64.whl (295 kB)
 Downloading tensorboard_data_server-0.7.2-py3-none-manylinux_2_31_x86_64.whl (6.6 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 1.2 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 1.1 GB/s  0:00:00
 Downloading tokenizers-0.20.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 1.4 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 1.1 GB/s  0:00:00
 Downloading timm-1.0.31-py3-none-any.whl (2.8 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.8/2.8 MB 1.5 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.8/2.8 MB 1.2 GB/s  0:00:00
 Downloading pythreejs-2.4.2-py3-none-any.whl (3.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 243.9 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 232.7 MB/s  0:00:00
 Downloading torchdiffeq-0.2.5-py3-none-any.whl (32 kB)
 Downloading absl_py-2.5.1-py3-none-any.whl (137 kB)
 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
 Downloading dash-4.5.2-py3-none-any.whl (9.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.4/9.4 MB 177.9 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.4/9.4 MB 1.1 GB/s  0:00:00
 Downloading flask-3.1.3-py3-none-any.whl (103 kB)
 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
@@ -484,7 +484,7 @@ Downloading typing_inspect-0.9.0-py3-none-any.whl (8.8 kB)
 Downloading facexlib-0.3.0-py3-none-any.whl (59 kB)
 Downloading fastrlock-0.8.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (64 kB)
 Downloading aiohttp-3.14.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.9 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 1.5 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 959.0 MB/s  0:00:00
 Downloading multidict-7.2.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (510 kB)
 Downloading yarl-1.25.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (117 kB)
 Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
@@ -493,16 +493,16 @@ Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
 Downloading frozenlist-1.8.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (231 kB)
 Downloading gfpgan-1.3.8-py3-none-any.whl (52 kB)
 Downloading grpcio-1.86.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (7.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.4/7.4 MB 1.2 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.4/7.4 MB 171.4 MB/s  0:00:00
 Downloading idna-3.20-py3-none-any.whl (69 kB)
 Downloading ipydatawidgets-4.3.5-py2.py3-none-any.whl (271 kB)
 Downloading ipywidgets-8.1.9-py3-none-any.whl (140 kB)
 Downloading jupyterlab_widgets-3.0.17-py3-none-any.whl (217 kB)
 Downloading widgetsnbextension-4.0.16-py3-none-any.whl (2.2 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 1.3 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 1.1 GB/s  0:00:00
 Downloading comm-0.2.3-py3-none-any.whl (7.3 kB)
 Downloading ipython-9.10.1-py3-none-any.whl (622 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 622.8/622.8 kB 375.6 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 622.8/622.8 kB 937.1 MB/s  0:00:00
 Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
 Downloading decorator-5.3.2-py3-none-any.whl (11 kB)
 Downloading ipython_pygments_lexers-1.1.1-py3-none-any.whl (8.1 kB)
@@ -519,9 +519,9 @@ Downloading matplotlib-3.10.9-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x8
 Downloading contourpy-1.3.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (326 kB)
 Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
 Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 1.2 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 1.1 GB/s  0:00:00
 Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 1.2 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 977.6 MB/s  0:00:00
 Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
 Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
 Downloading nbformat-5.11.1-py3-none-any.whl (79 kB)
@@ -533,21 +533,21 @@ Downloading packaging-26.4-py3-none-any.whl (140 kB)
 Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
 Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
 Downloading plotly-7.2.0-py3-none-any.whl (9.7 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 1.2 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 1.1 GB/s  0:00:00
 Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
 Downloading propcache-0.5.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (235 kB)
 Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
 Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 754.7 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 1.0 GB/s  0:00:00
 Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
 Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
 Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
 Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
 Downloading regex-2026.11.30-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (813 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 813.5/813.5 kB 982.7 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 813.5/813.5 kB 555.5 MB/s  0:00:00
 Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (375 kB)
 Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.3 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 1.4 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 1.1 GB/s  0:00:00
 Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
 Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
@@ -560,12 +560,12 @@ Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
 Downloading traittypes-0.2.3-py2.py3-none-any.whl (8.1 kB)
 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
 Downloading wcwidth-0.9.5-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (822 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 822.7/822.7 kB 710.5 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 822.7/822.7 kB 1.1 GB/s  0:00:00
 Downloading addict-2.4.0-py3-none-any.whl (3.8 kB)
 Downloading coloredlogs-15.0.1-py2.py3-none-any.whl (46 kB)
 Downloading humanfriendly-10.0-py2.py3-none-any.whl (86 kB)
 Downloading cython-3.3.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.5 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 822.8 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 1.0 GB/s  0:00:00
 Downloading deprecated-1.3.1-py2.py3-none-any.whl (11 kB)
 Downloading wrapt-2.5.2-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (240 kB)
 Downloading filterpy-2.0.0-py3-none-any.whl (111 kB)
@@ -576,15 +576,15 @@ Downloading importlib_metadata-10.2.0-py3-none-any.whl (34 kB)
 Downloading lazy_importer-0.1.0-py3-none-any.whl (12 kB)
 Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
 Downloading lmdb-3.0.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (564 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 564.3/564.3 kB 737.1 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 564.3/564.3 kB 930.9 MB/s  0:00:00
 Downloading msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (480 kB)
 Downloading nest_asyncio-1.6.0-py3-none-any.whl (5.2 kB)
 Downloading numba-0.68.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (3.8 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.8/3.8 MB 949.8 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.8/3.8 MB 1.1 GB/s  0:00:00
 Downloading llvmlite-0.50.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (59.7 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.7/59.7 MB 1.4 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.7/59.7 MB 1.3 GB/s  0:00:00
 Downloading opencv_python_headless-4.11.0.86-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (50.0 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 50.0/50.0 MB 1.5 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 50.0/50.0 MB 1.3 GB/s  0:00:00
 Downloading pooch-1.9.0-py3-none-any.whl (67 kB)
 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
 Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
@@ -597,24 +597,24 @@ Downloading pyquaternion-0.9.9-py3-none-any.whl (14 kB)
 Downloading retrying-1.4.2-py3-none-any.whl (10 kB)
 Downloading yapf-0.43.0-py3-none-any.whl (256 kB)
 Downloading zstandard-0.25.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.6 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.6/5.6 MB 1.3 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.6/5.6 MB 1.1 GB/s  0:00:00
 Building wheels for collected packages: basicsr, pygltflib, antlr4-python3-runtime, deepspeed
   Building wheel for basicsr (pyproject.toml): started
   Building wheel for basicsr (pyproject.toml): finished with status 'done'
-  Created wheel for basicsr: filename=basicsr-1.4.2-py3-none-any.whl size=214908 sha256=84556dc86af2a28a1222119853ecf9719b09824f60e2451270c75d94ab9b3c77
-  Stored in directory: /tmp/pip-ephem-wheel-cache-4q3zgy9k/wheels/22/3e/0b/e6e787296ab8178267565929ddb1fe4741de15f511cf794284
+  Created wheel for basicsr: filename=basicsr-1.4.2-py3-none-any.whl size=214907 sha256=c55dc584654439c3d6f8ca15775af20f56f8055a19e4dfbaffaa820e7da2834a
+  Stored in directory: /tmp/pip-ephem-wheel-cache-lgd5u31j/wheels/22/3e/0b/e6e787296ab8178267565929ddb1fe4741de15f511cf794284
   Building wheel for pygltflib (pyproject.toml): started
   Building wheel for pygltflib (pyproject.toml): finished with status 'done'
   Created wheel for pygltflib: filename=pygltflib-1.16.3-py3-none-any.whl size=27491 sha256=117496470a346acd6cc6ef396b872937f84cc51b26f14ecf8e1bf72d49b09b42
-  Stored in directory: /tmp/pip-ephem-wheel-cache-4q3zgy9k/wheels/fb/ec/9b/3d12d482bbf577c3f8faf12c02bfe655de1324c8ee8feb90ea
+  Stored in directory: /tmp/pip-ephem-wheel-cache-lgd5u31j/wheels/fb/ec/9b/3d12d482bbf577c3f8faf12c02bfe655de1324c8ee8feb90ea
   Building wheel for antlr4-python3-runtime (pyproject.toml): started
   Building wheel for antlr4-python3-runtime (pyproject.toml): finished with status 'done'
   Created wheel for antlr4-python3-runtime: filename=antlr4_python3_runtime-4.9.3-py3-none-any.whl size=144590 sha256=6861b0349563ec5e561ea13e1cc0fa808e61fd19560e6a5445c8966cc17b7fb0
-  Stored in directory: /tmp/pip-ephem-wheel-cache-4q3zgy9k/wheels/29/da/7b/136088a164518218ec530901d5f4e2c557f6135c3da6bf56ef
+  Stored in directory: /tmp/pip-ephem-wheel-cache-lgd5u31j/wheels/29/da/7b/136088a164518218ec530901d5f4e2c557f6135c3da6bf56ef
   Building wheel for deepspeed (pyproject.toml): started
   Building wheel for deepspeed (pyproject.toml): finished with status 'done'
   Created wheel for deepspeed: filename=deepspeed-0.20.2-py3-none-any.whl size=2465266 sha256=d9828467b0bcf3a9fee390cda3424d974bcca3f7afa2b3180d7e1b6965e95f4a
-  Stored in directory: /tmp/pip-ephem-wheel-cache-4q3zgy9k/wheels/3d/c2/ab/7033d425ea6e28aa268966cbbfcbcf9b6fcac6d6c2964ea73f
+  Stored in directory: /tmp/pip-ephem-wheel-cache-lgd5u31j/wheels/3d/c2/ab/7033d425ea6e28aa268966cbbfcbcf9b6fcac6d6c2964ea73f
 Successfully built basicsr pygltflib antlr4-python3-runtime deepspeed
 Installing collected packages: pytz, py-cpuinfo, pure-eval, ptyprocess, ninja, hjson, flatbuffers, fastrlock, antlr4-python3-runtime, addict, zstandard, zipp, wrapt, widgetsnbextension, werkzeug, wcwidth, urllib3, tzdata, traitlets, tqdm, threadpoolctl, tensorboard-data-server, six, safetensors, rpds-py, retrying, regex, pyyaml, pyparsing, pygments, pydantic-core, pybind11, psutil, protobuf, propcache, platformdirs, pexpect, parso, packaging, numpy, nest-asyncio, narwhals, mypy-extensions, multidict, msgpack, markdown, lmdb, llvmlite, lazy-importer, kiwisolver, jupyterlab_widgets, janus, itsdangerous, idna, humanfriendly, grpcio, future, frozenlist, fonttools, fastjsonschema, executing, einops, decorator, cython, cycler, configargparse, comm, cloudpickle, click, charset_normalizer, certifi, blinker, attrs, asttokens, annotated-types, aiohappyeyeballs, absl-py, yarl, yapf, xatlas, typing-inspect, trimesh, traittypes, tifffile, tb_nightly, stack_data, scipy, requests, referencing, python-dateutil, pyquaternion, pymeshlab, pydantic, prompt_toolkit, plotly, opencv-python-headless, opencv-python, omegaconf, numba, matplotlib-inline, marshmallow, lightning-utilities, lazy-loader, jupyter-core, joblib, jedi, ipython-pygments-lexers, importlib-metadata, imageio, Flask, deprecated, cupy-cuda12x, contourpy, coloredlogs, aiosignal, scikit-learn, scikit-image, pymatting, pooch, pandas, onnxruntime, matplotlib, jsonschema-specifications, ipython, huggingface-hub, dataclasses-json, dash, bpy, aiohttp, torchmetrics, torchdiffeq, tokenizers, pygltflib, jsonschema, ipywidgets, filterpy, diffusers, deepspeed, accelerate, transformers, timm, rembg, pytorch-lightning, nbformat, ipydatawidgets, facexlib, basicsr, pythreejs, open3d, gfpgan, realesrgan
   Attempting uninstall: numpy
@@ -627,60 +627,318 @@ Successfully installed Flask-3.1.3 absl-py-2.5.1 accelerate-1.1.1 addict-2.4.0 a
 [notice] A new release of pip is available: 26.2.2 -> 26.3
 [notice] To update, run: pip install --upgrade pip
 
-=> Step 4: RUN pip install 'setuptools<70'
-Looking in indexes: http://pypi-mirror.modal.local:5555/simple
-Collecting setuptools<70
-  Downloading setuptools-69.5.1-py3-none-any.whl.metadata (6.2 kB)
-Downloading setuptools-69.5.1-py3-none-any.whl (894 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 894.6/894.6 kB 816.0 MB/s  0:00:00
-Installing collected packages: setuptools
-  Attempting uninstall: setuptools
-    Found existing installation: setuptools 84.2.0
-    Uninstalling setuptools-84.2.0:
-      Successfully uninstalled setuptools-84.2.0
-Successfully installed setuptools-69.5.1
-
-[notice] A new release of pip is available: 26.2.2 -> 26.3
-[notice] To update, run: pip install --upgrade pip
-
-=> Step 5: RUN cd /opt/h3d/hy3dpaint/custom_rasterizer && CUDA_NVCC_FLAGS=-allow-unsupported-compiler pip install --no-build-isolation -e .
+=> Step 4: RUN cd /opt/h3d/hy3dpaint/custom_rasterizer && CUDA_NVCC_FLAGS=-allow-unsupported-compiler pip install --no-build-isolation -e .
 Looking in indexes: http://pypi-mirror.modal.local:5555/simple
 Obtaining file:///opt/h3d/hy3dpaint/custom_rasterizer
   Checking if build backend supports build_editable: started
   Checking if build backend supports build_editable: finished with status 'done'
   Preparing editable metadata (pyproject.toml): started
-  Preparing editable metadata (pyproject.toml): finished with status 'error'
-  error: subprocess-exited-with-error
-  
-  × Preparing editable metadata (pyproject.toml) did not run successfully.
-  │ exit code: 1
-  ╰─> [11 lines of output]
-      No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
-      running dist_info
-      creating /tmp/pip-modern-metadata-blouepi9/custom_rasterizer.egg-info
-      writing /tmp/pip-modern-metadata-blouepi9/custom_rasterizer.egg-info/PKG-INFO
-      writing dependency_links to /tmp/pip-modern-metadata-blouepi9/custom_rasterizer.egg-info/dependency_links.txt
-      writing top-level names to /tmp/pip-modern-metadata-blouepi9/custom_rasterizer.egg-info/top_level.txt
-      writing manifest file '/tmp/pip-modern-metadata-blouepi9/custom_rasterizer.egg-info/SOURCES.txt'
-      reading manifest file '/tmp/pip-modern-metadata-blouepi9/custom_rasterizer.egg-info/SOURCES.txt'
-      writing manifest file '/tmp/pip-modern-metadata-blouepi9/custom_rasterizer.egg-info/SOURCES.txt'
-      creating '/tmp/pip-modern-metadata-blouepi9/custom_rasterizer-0.1.dist-info'
-      error: invalid command 'bdist_wheel'
-      [end of output]
-  
-  note: This error originates from a subprocess, and is likely not a problem with pip.
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: custom_rasterizer
+  Building editable for custom_rasterizer (pyproject.toml): started
+  Building editable for custom_rasterizer (pyproject.toml): still running...
+  Building editable for custom_rasterizer (pyproject.toml): finished with status 'done'
+  Created wheel for custom_rasterizer: filename=custom_rasterizer-0.1-0.editable-cp311-cp311-linux_x86_64.whl size=1286 sha256=3f4a9bb9361c006a9ea8126a575743002bb5c8f95a9276c237daf9d883e1dc41
+  Stored in directory: /tmp/pip-ephem-wheel-cache-gh8jgis4/wheels/8e/51/7d/c039684026b085eda5fd0f03a792330f8610d63e3df42cad05
+Successfully built custom_rasterizer
+Installing collected packages: custom_rasterizer
+Successfully installed custom_rasterizer-0.1
 
 [notice] A new release of pip is available: 26.2.2 -> 26.3
 [notice] To update, run: pip install --upgrade pip
-error: metadata-generation-failed
 
-× Encountered error while generating package metadata.
-╰─> from file:///opt/h3d/hy3dpaint/custom_rasterizer
+=> Step 5: RUN cd /opt/h3d/hy3dpaint/DifferentiableRenderer && c++ -O3 -Wall -shared -std=c++11 -fPIC $(python -m pybind11 --includes) mesh_inpaint_processor.cpp -o mesh_inpaint_processor$(python -c 'import sysconfig;print(sysconfig.get_config_var("EXT_SUFFIX"))')
 
-note: This is an issue with the package mentioned above, not pip.
-hint: See above for details.
-Terminating task due to error: failed to run builder command "cd /opt/h3d/hy3dpaint/custom_rasterizer && CUDA_NVCC_FLAGS=-allow-unsupported-compiler pip install --no-build-isolation -e .": container exit status: 1
-Stopping app - uncaught exception raised locally: ImageBuildError('Image build for im-VynYSiar4YoQbliC4e4Vtx failed.\nView the build logs:\n  modal image logs im-VynYSiar4YoQbliC4e4Vtx').
-Error: Image build for im-VynYSiar4YoQbliC4e4Vtx failed.
-View the build logs:
-  modal image logs im-VynYSiar4YoQbliC4e4Vtx
+=> Step 6: RUN mkdir -p /opt/h3d/hy3dpaint/ckpt && wget -q https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth -P /opt/h3d/hy3dpaint/ckpt
+
+=> Step 7: RUN cd /opt/h3d/hy3dpaint && sed -i 's/self\.multiview_cfg_path = "cfgs\/hunyuan-paint-pbr\.yaml"/self.multiview_cfg_path = "hy3dpaint\/cfgs\/hunyuan-paint-pbr.yaml"/' textureGenPipeline.py
+
+=> Step 8: RUN cd /opt/h3d/hy3dpaint/utils && sed -i 's/custom_pipeline = config\.custom_pipeline/custom_pipeline = os.path.join(os.path.dirname(__file__),"..","hunyuanpaintpbr")/' multiview_utils.py
+
+=> Step 9: RUN pip install 'setuptools<70' wheel
+Looking in indexes: http://pypi-mirror.modal.local:5555/simple
+Collecting setuptools<70
+  Downloading setuptools-69.5.1-py3-none-any.whl.metadata (6.2 kB)
+Collecting wheel
+  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)
+Requirement already satisfied: packaging>=24.0 in ./usr/local/lib/python3.11/site-packages (from wheel) (26.4)
+Downloading setuptools-69.5.1-py3-none-any.whl (894 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 894.6/894.6 kB 377.6 MB/s  0:00:00
+Downloading wheel-0.48.0-py3-none-any.whl (33 kB)
+Installing collected packages: wheel, setuptools
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 84.2.0
+    Uninstalling setuptools-84.2.0:
+      Successfully uninstalled setuptools-84.2.0
+
+Successfully installed setuptools-69.5.1 wheel-0.48.0
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Saving image...
+Image saved, took 7.54s
+
+Built image im-xU4SuBYFa5TipsC9Bq4zBH in 194.53s
+
+
+Building image im-1uC7qZu2IuRexgbgUGJace
+
+=> Step 0: FROM base
+
+=> Step 1: ENV HF_HOME=/models/hf
+
+=> Step 2: ENV HY3DGEN_MODELS=/models/hy3dgen
+
+=> Step 3: ENV HF_HUB_DISABLE_PROGRESS_BARS=1
+Saving image...
+Image saved, took 1.17s
+
+Built image im-1uC7qZu2IuRexgbgUGJace in 3.28s
+
+
+✓ Created objects.
+├── ✓ Uploaded /home/runner/work/Zarkhaiz/Zarkhaiz/modal/wan_clips.py
+├── ✓ Created Function download_models.
+└── ✓ Created Function make.
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.4.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+models: cached
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.4.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+Torchvision version: 0.20.1+cu124
+torchvision.transforms.functional_tensor not found, applying compatibility fix...
+Applied compatibility fix: created functional_tensor mock module
+Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2net.onnx' to file '/root/.u2net/u2net.onnx'.
+
+[1A  0%|                                               | 0.00/176M [00:00<?, ?B/s]
+[1A  3%|█▏                                    | 5.71M/176M [00:00<00:02, 57.1MB/s]
+[1A  7%|██▌                                   | 12.0M/176M [00:00<00:02, 60.3MB/s]
+[1A 10%|███▉                                  | 18.3M/176M [00:00<00:02, 61.6MB/s]
+[1A 14%|█████▎                                | 24.5M/176M [00:00<00:02, 61.9MB/s]
+[1A 18%|██████▋                               | 30.9M/176M [00:00<00:02, 62.7MB/s]
+[1A 21%|████████                              | 37.2M/176M [00:00<00:02, 62.1MB/s]
+[1A 25%|█████████▎                            | 43.4M/176M [00:00<00:02, 61.4MB/s]
+[1A 28%|██████████▋                           | 49.7M/176M [00:00<00:02, 61.9MB/s]
+[1A 32%|████████████                          | 56.1M/176M [00:00<00:01, 62.5MB/s]
+[1A 36%|█████████████▍                        | 62.5M/176M [00:01<00:01, 63.0MB/s]
+[1A 39%|██████████████▉                       | 68.9M/176M [00:01<00:01, 63.4MB/s]
+[1A 43%|████████████████▎                     | 75.3M/176M [00:01<00:01, 63.3MB/s]
+[1A 46%|█████████████████▌                    | 81.6M/176M [00:01<00:01, 62.6MB/s]
+[1A 50%|██████████████████▉                   | 88.0M/176M [00:01<00:01, 62.8MB/s]
+[1A 54%|████████████████████▎                 | 94.3M/176M [00:01<00:01, 63.1MB/s]
+[1A 57%|██████████████████████▎                | 101M/176M [00:01<00:01, 63.6MB/s]
+[1A 61%|███████████████████████▊               | 107M/176M [00:01<00:01, 64.3MB/s]
+[1A 65%|█████████████████████████▏             | 114M/176M [00:01<00:00, 63.8MB/s]
+[1A 68%|██████████████████████████▋            | 120M/176M [00:01<00:00, 62.8MB/s]
+[1A 72%|████████████████████████████           | 127M/176M [00:02<00:00, 62.9MB/s]
+[1A 75%|█████████████████████████████▍         | 133M/176M [00:02<00:00, 62.9MB/s]
+[1A 79%|██████████████████████████████▊        | 139M/176M [00:02<00:00, 63.1MB/s]
+[1A 83%|████████████████████████████████▎      | 146M/176M [00:02<00:00, 62.5MB/s]
+[1A 86%|█████████████████████████████████▋     | 152M/176M [00:02<00:00, 61.2MB/s]
+[1A 90%|██████████████████████████████████▉    | 158M/176M [00:02<00:00, 60.0MB/s]
+[1A 93%|████████████████████████████████████▎  | 164M/176M [00:02<00:00, 59.9MB/s]
+[1A 97%|█████████████████████████████████████▋ | 170M/176M [00:02<00:00, 60.2MB/s]
+[1A  0%|                                               | 0.00/176M [00:00<?, ?B/s]
+[1A100%|███████████████████████████████████████| 176M/176M [00:00<00:00, 1.01TB/s]
+2026-12-01 00:27:49,408 - hy3dgen.shapgen - INFO - Try to load model from local path: /models/hy3dgen/tencent/Hunyuan3D-2.1/hunyuan3d-dit-v2-1
+2026-12-01 00:27:49,416 - hy3dgen.shapgen - INFO - Loading model from /models/hy3dgen/tencent/Hunyuan3D-2.1/hunyuan3d-dit-v2-1/model.fp16.ckpt
+using moe
+using moe
+using moe
+using moe
+using moe
+using moe
+PointCrossAttentionEncoder INFO: pc_sharpedge_size is zero
+
+[1ADiffusion Sampling::   0%|          | 0/50 [00:00<?, ?it/s]/usr/local/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+
+[1ADiffusion Sampling::   2%|▏         | 1/50 [00:00<00:14,  3.32it/s]
+[1ADiffusion Sampling::   4%|▍         | 2/50 [00:00<00:12,  3.95it/s]
+[1ADiffusion Sampling::   6%|▌         | 3/50 [00:00<00:11,  4.19it/s]
+[1ADiffusion Sampling::   8%|▊         | 4/50 [00:00<00:10,  4.30it/s]
+[1ADiffusion Sampling::  10%|█         | 5/50 [00:01<00:10,  4.34it/s]
+[1ADiffusion Sampling::  12%|█▏        | 6/50 [00:01<00:10,  4.37it/s]
+[1ADiffusion Sampling::  14%|█▍        | 7/50 [00:01<00:09,  4.39it/s]
+[1ADiffusion Sampling::  16%|█▌        | 8/50 [00:01<00:09,  4.42it/s]
+[1ADiffusion Sampling::  18%|█▊        | 9/50 [00:02<00:09,  4.43it/s]
+[1ADiffusion Sampling::  20%|██        | 10/50 [00:02<00:09,  4.44it/s]
+[1ADiffusion Sampling::  22%|██▏       | 11/50 [00:02<00:08,  4.42it/s]
+[1ADiffusion Sampling::  24%|██▍       | 12/50 [00:02<00:08,  4.44it/s]
+[1ADiffusion Sampling::  26%|██▌       | 13/50 [00:02<00:08,  4.45it/s]
+[1ADiffusion Sampling::  28%|██▊       | 14/50 [00:03<00:08,  4.46it/s]
+[1ADiffusion Sampling::  30%|███       | 15/50 [00:03<00:07,  4.46it/s]
+[1ADiffusion Sampling::  32%|███▏      | 16/50 [00:03<00:07,  4.44it/s]
+[1ADiffusion Sampling::  34%|███▍      | 17/50 [00:03<00:07,  4.44it/s]
+[1ADiffusion Sampling::  36%|███▌      | 18/50 [00:04<00:07,  4.44it/s]
+[1ADiffusion Sampling::  38%|███▊      | 19/50 [00:04<00:06,  4.43it/s]
+[1ADiffusion Sampling::  40%|████      | 20/50 [00:04<00:06,  4.44it/s]
+[1ADiffusion Sampling::  42%|████▏     | 21/50 [00:04<00:06,  4.43it/s]
+[1ADiffusion Sampling::  44%|████▍     | 22/50 [00:05<00:06,  4.44it/s]
+[1ADiffusion Sampling::  46%|████▌     | 23/50 [00:05<00:06,  4.43it/s]
+[1ADiffusion Sampling::  48%|████▊     | 24/50 [00:05<00:05,  4.42it/s]
+[1ADiffusion Sampling::  50%|█████     | 25/50 [00:05<00:05,  4.42it/s]
+[1ADiffusion Sampling::  52%|█████▏    | 26/50 [00:05<00:05,  4.42it/s]
+[1ADiffusion Sampling::  54%|█████▍    | 27/50 [00:06<00:05,  4.43it/s]
+[1ADiffusion Sampling::  56%|█████▌    | 28/50 [00:06<00:04,  4.43it/s]
+[1ADiffusion Sampling::  58%|█████▊    | 29/50 [00:06<00:04,  4.42it/s]
+[1ADiffusion Sampling::  60%|██████    | 30/50 [00:06<00:04,  4.40it/s]
+[1ADiffusion Sampling::  62%|██████▏   | 31/50 [00:07<00:04,  4.39it/s]
+[1ADiffusion Sampling::  64%|██████▍   | 32/50 [00:07<00:04,  4.39it/s]
+[1ADiffusion Sampling::  66%|██████▌   | 33/50 [00:07<00:03,  4.40it/s]
+[1ADiffusion Sampling::  68%|██████▊   | 34/50 [00:07<00:03,  4.40it/s]
+[1ADiffusion Sampling::  70%|███████   | 35/50 [00:07<00:03,  4.41it/s]
+[1ADiffusion Sampling::  72%|███████▏  | 36/50 [00:08<00:03,  4.42it/s]
+[1ADiffusion Sampling::  74%|███████▍  | 37/50 [00:08<00:02,  4.42it/s]
+[1ADiffusion Sampling::  76%|███████▌  | 38/50 [00:08<00:02,  4.40it/s]
+[1ADiffusion Sampling::  78%|███████▊  | 39/50 [00:08<00:02,  4.39it/s]
+[1ADiffusion Sampling::  80%|████████  | 40/50 [00:09<00:02,  4.37it/s]
+[1ADiffusion Sampling::  82%|████████▏ | 41/50 [00:09<00:02,  4.37it/s]
+[1ADiffusion Sampling::  84%|████████▍ | 42/50 [00:09<00:01,  4.38it/s]
+[1ADiffusion Sampling::  86%|████████▌ | 43/50 [00:09<00:01,  4.37it/s]
+[1ADiffusion Sampling::  88%|████████▊ | 44/50 [00:10<00:01,  4.36it/s]
+[1ADiffusion Sampling::  90%|█████████ | 45/50 [00:10<00:01,  4.37it/s]
+[1ADiffusion Sampling::  92%|█████████▏| 46/50 [00:10<00:00,  4.35it/s]
+[1ADiffusion Sampling::  94%|█████████▍| 47/50 [00:10<00:00,  4.35it/s]
+[1ADiffusion Sampling::  96%|█████████▌| 48/50 [00:10<00:00,  4.35it/s]
+[1ADiffusion Sampling::  98%|█████████▊| 49/50 [00:11<00:00,  4.36it/s]
+[1ADiffusion Sampling:: 100%|██████████| 50/50 [00:11<00:00,  4.36it/s]
+[1ADiffusion Sampling:: 100%|██████████| 50/50 [00:11<00:00,  4.38it/s]
+
+[1AVolume Decoding:   0%|          | 0/286 [00:00<?, ?it/s]
+[1AVolume Decoding:  16%|█▋        | 47/286 [00:00<00:00, 360.97it/s]
+[1AVolume Decoding:  29%|██▉       | 84/286 [00:02<00:06, 32.65it/s] 
+[1AVolume Decoding:  35%|███▍      | 100/286 [00:03<00:06, 27.21it/s]
+[1AVolume Decoding:  38%|███▊      | 110/286 [00:03<00:07, 24.91it/s]
+[1AVolume Decoding:  41%|████      | 117/286 [00:04<00:07, 23.51it/s]
+[1AVolume Decoding:  43%|████▎     | 122/286 [00:04<00:07, 22.57it/s]
+[1AVolume Decoding:  44%|████▍     | 126/286 [00:04<00:07, 21.82it/s]
+[1AVolume Decoding:  45%|████▌     | 130/286 [00:04<00:07, 21.09it/s]
+[1AVolume Decoding:  47%|████▋     | 133/286 [00:04<00:07, 20.57it/s]
+[1AVolume Decoding:  48%|████▊     | 136/286 [00:05<00:07, 20.07it/s]
+[1AVolume Decoding:  49%|████▊     | 139/286 [00:05<00:07, 19.61it/s]
+[1AVolume Decoding:  50%|████▉     | 142/286 [00:05<00:07, 19.21it/s]
+[1AVolume Decoding:  51%|█████     | 145/286 [00:05<00:07, 18.86it/s]
+[1AVolume Decoding:  51%|█████▏    | 147/286 [00:05<00:07, 18.72it/s]
+[1AVolume Decoding:  52%|█████▏    | 149/286 [00:05<00:07, 18.51it/s]
+[1AVolume Decoding:  53%|█████▎    | 151/286 [00:05<00:07, 18.43it/s]
+[1AVolume Decoding:  53%|█████▎    | 153/286 [00:06<00:07, 18.31it/s]
+[1AVolume Decoding:  54%|█████▍    | 155/286 [00:06<00:07, 18.17it/s]
+[1AVolume Decoding:  55%|█████▍    | 157/286 [00:06<00:07, 18.07it/s]
+[1AVolume Decoding:  56%|█████▌    | 159/286 [00:06<00:07, 17.96it/s]
+[1AVolume Decoding:  56%|█████▋    | 161/286 [00:06<00:06, 17.99it/s]
+[1AVolume Decoding:  57%|█████▋    | 163/286 [00:06<00:06, 17.94it/s]
+[1AVolume Decoding:  58%|█████▊    | 165/286 [00:06<00:06, 17.82it/s]
+[1AVolume Decoding:  58%|█████▊    | 167/286 [00:06<00:06, 17.90it/s]
+[1AVolume Decoding:  59%|█████▉    | 169/286 [00:06<00:06, 17.86it/s]
+[1AVolume Decoding:  60%|█████▉    | 171/286 [00:07<00:06, 17.90it/s]
+[1AVolume Decoding:  60%|██████    | 173/286 [00:07<00:06, 17.92it/s]
+[1AVolume Decoding:  61%|██████    | 175/286 [00:07<00:06, 17.81it/s]
+[1AVolume Decoding:  62%|██████▏   | 177/286 [00:07<00:06, 17.87it/s]
+[1AVolume Decoding:  63%|██████▎   | 179/286 [00:07<00:06, 17.83it/s]
+[1AVolume Decoding:  63%|██████▎   | 181/286 [00:07<00:05, 17.91it/s]
+[1AVolume Decoding:  64%|██████▍   | 183/286 [00:07<00:05, 17.93it/s]
+[1AVolume Decoding:  65%|██████▍   | 185/286 [00:07<00:05, 17.83it/s]
+[1AVolume Decoding:  65%|██████▌   | 187/286 [00:07<00:05, 17.89it/s]
+[1AVolume Decoding:  66%|██████▌   | 189/286 [00:08<00:05, 17.82it/s]
+[1AVolume Decoding:  67%|██████▋   | 191/286 [00:08<00:05, 17.91it/s]
+[1AVolume Decoding:  67%|██████▋   | 193/286 [00:08<00:05, 17.89it/s]
+[1AVolume Decoding:  68%|██████▊   | 195/286 [00:08<00:05, 17.78it/s]
+[1AVolume Decoding:  69%|██████▉   | 197/286 [00:08<00:04, 17.86it/s]
+[1AVolume Decoding:  70%|██████▉   | 199/286 [00:08<00:04, 17.82it/s]
+[1AVolume Decoding:  70%|███████   | 201/286 [00:08<00:04, 17.87it/s]
+[1AVolume Decoding:  71%|███████   | 203/286 [00:08<00:04, 17.86it/s]
+[1AVolume Decoding:  72%|███████▏  | 205/286 [00:08<00:04, 17.79it/s]
+[1AVolume Decoding:  72%|███████▏  | 207/286 [00:09<00:04, 17.86it/s]
+[1AVolume Decoding:  73%|███████▎  | 209/286 [00:09<00:04, 17.83it/s]
+[1AVolume Decoding:  74%|███████▍  | 211/286 [00:09<00:04, 17.81it/s]
+[1AVolume Decoding:  74%|███████▍  | 213/286 [00:09<00:04, 17.87it/s]
+[1AVolume Decoding:  75%|███████▌  | 215/286 [00:09<00:03, 17.76it/s]
+[1AVolume Decoding:  76%|███████▌  | 217/286 [00:09<00:03, 17.84it/s]
+[1AVolume Decoding:  77%|███████▋  | 219/286 [00:09<00:03, 17.79it/s]
+[1AVolume Decoding:  77%|███████▋  | 221/286 [00:09<00:03, 17.72it/s]
+[1AVolume Decoding:  78%|███████▊  | 223/286 [00:09<00:03, 17.81it/s]
+[1AVolume Decoding:  79%|███████▊  | 225/286 [00:10<00:03, 17.79it/s]
+[1AVolume Decoding:  79%|███████▉  | 227/286 [00:10<00:03, 17.85it/s]
+[1AVolume Decoding:  80%|████████  | 229/286 [00:10<00:03, 17.84it/s]
+[1AVolume Decoding:  81%|████████  | 231/286 [00:10<00:03, 17.73it/s]
+[1AVolume Decoding:  81%|████████▏ | 233/286 [00:10<00:02, 17.83it/s]
+[1AVolume Decoding:  82%|████████▏ | 235/286 [00:10<00:02, 17.83it/s]
+[1AVolume Decoding:  83%|████████▎ | 237/286 [00:10<00:02, 17.93it/s]
+[1AVolume Decoding:  84%|████████▎ | 239/286 [00:10<00:02, 17.89it/s]
+[1AVolume Decoding:  84%|████████▍ | 241/286 [00:10<00:02, 17.84it/s]
+[1AVolume Decoding:  85%|████████▍ | 243/286 [00:11<00:02, 17.91it/s]
+[1AVolume Decoding:  86%|████████▌ | 245/286 [00:11<00:02, 17.87it/s]
+[1AVolume Decoding:  86%|████████▋ | 247/286 [00:11<00:02, 17.90it/s]
+[1AVolume Decoding:  87%|████████▋ | 249/286 [00:11<00:02, 17.90it/s]
+[1AVolume Decoding:  88%|████████▊ | 251/286 [00:11<00:01, 17.83it/s]
+[1AVolume Decoding:  88%|████████▊ | 253/286 [00:11<00:01, 17.88it/s]
+[1AVolume Decoding:  89%|████████▉ | 255/286 [00:11<00:01, 17.85it/s]
+[1AVolume Decoding:  90%|████████▉ | 257/286 [00:11<00:01, 17.86it/s]
+[1AVolume Decoding:  91%|█████████ | 259/286 [00:11<00:01, 17.85it/s]
+[1AVolume Decoding:  91%|█████████▏| 261/286 [00:12<00:01, 17.73it/s]
+[1AVolume Decoding:  92%|█████████▏| 263/286 [00:12<00:01, 17.82it/s]
+[1AVolume Decoding:  93%|█████████▎| 265/286 [00:12<00:01, 17.80it/s]
+[1AVolume Decoding:  93%|█████████▎| 267/286 [00:12<00:01, 17.68it/s]
+[1AVolume Decoding:  94%|█████████▍| 269/286 [00:12<00:00, 17.79it/s]
+[1AVolume Decoding:  95%|█████████▍| 271/286 [00:12<00:00, 17.77it/s]
+[1AVolume Decoding:  95%|█████████▌| 273/286 [00:12<00:00, 17.75it/s]
+[1AVolume Decoding:  96%|█████████▌| 275/286 [00:12<00:00, 17.73it/s]
+[1AVolume Decoding:  97%|█████████▋| 277/286 [00:12<00:00, 17.72it/s]
+[1AVolume Decoding:  98%|█████████▊| 279/286 [00:13<00:00, 17.79it/s]
+[1AVolume Decoding:  98%|█████████▊| 281/286 [00:13<00:00, 17.79it/s]
+[1AVolume Decoding:  99%|█████████▉| 283/286 [00:13<00:00, 17.72it/s]
+[1AVolume Decoding: 100%|█████████▉| 285/286 [00:13<00:00, 17.81it/s]Volume Decoding: 100%|██████████| 286/286 [00:13<00:00, 21.21it/s]
+could not get a list of mounted file-systems
+
+[1ALoading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  50%|█████     | 3/6 [00:00<00:00, 10.25it/s]
+[1ALoading pipeline components...:  83%|████████▎ | 5/6 [00:10<00:02,  2.48s/it]
+[1ALoading pipeline components...: 100%|██████████| 6/6 [00:10<00:00,  1.71s/it]
+Models Loaded.
+Loaded image from: '/tmp/out/textured_mesh.jpg'
+Loaded image from: '/tmp/out/textured_mesh_metallic.jpg'
+Loaded image from: '/tmp/out/textured_mesh_roughness.jpg'
+OBJ import of 'textured_mesh.obj' took 19.67 ms
+ERROR Draco mesh compression is not available because library could not be found at /opt/h3d/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+00:29:56 | INFO: Starting glTF 2.0 export
+00:29:56 | INFO: Extracting primitive: textured_mesh
+00:29:56 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+00:29:56 | INFO: Primitives created: 1
+00:29:56 | INFO: Finished glTF 2.0 export in 0.36313509941101074 s
+
+front_b_v001 {"name": "front_b_v001", "gpu": "NVIDIA L40S", "shape_s": 115.2, "shape_faces": 329026, "paint_s": 69.7, "files": {"input_rgba.png": 671404, "shape.glb": 5923340, "textured_mesh.glb": 4682956, "textured_mesh.jpg": 556092, "textured_mesh.mtl": 161, "textured_mesh.obj": 2676930, "textured_mesh_metallic.jpg": 433258, "textured_mesh_roughness.jpg": 592625, "white_mesh_remesh.obj": 1462790}}
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/marjanash/main/ap-ZQdJ9cMPOAw1fOagBky4qc

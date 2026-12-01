@@ -1,0 +1,18 @@
+{
+  "name": "front_b_v001",
+  "gpu": "NVIDIA L40S",
+  "shape_s": 115.2,
+  "shape_faces": 329026,
+  "paint_s": 69.7,
+  "files": {
+    "input_rgba.png": 671404,
+    "shape.glb": 5923340,
+    "textured_mesh.glb": 4682956,
+    "textured_mesh.jpg": 556092,
+    "textured_mesh.mtl": 161,
+    "textured_mesh.obj": 2676930,
+    "textured_mesh_metallic.jpg": 433258,
+    "textured_mesh_roughness.jpg": 592625,
+    "white_mesh_remesh.obj": 1462790
+  }
+}
