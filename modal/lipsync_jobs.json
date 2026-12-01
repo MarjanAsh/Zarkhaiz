@@ -55,6 +55,20 @@
    "audio": "in/s9.wav",
    "steps": 30,
    "guidance": 1.5
+  },
+  {
+   "name": "s4_a",
+   "video": "in/s4.mp4",
+   "audio": "in/s4.wav",
+   "steps": 30,
+   "guidance": 1.5
+  },
+  {
+   "name": "s6_a",
+   "video": "in/s6.mp4",
+   "audio": "in/s6.wav",
+   "steps": 30,
+   "guidance": 1.5
   }
  ]
 }
