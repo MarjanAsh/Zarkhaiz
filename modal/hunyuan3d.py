@@ -30,7 +30,7 @@ vol = modal.Volume.from_name("hunyuan3d-models", create_if_missing=True)
 image = (
     modal.Image.from_registry("nvidia/cuda:12.4.1-devel-ubuntu22.04", add_python="3.11")
     .apt_install(
-        "build-essential", "git", "wget", "unzip", "cmake", "pkg-config", "libglib2.0-0", "libgl1", "libglx0",
+        "build-essential", "clang", "git", "wget", "unzip", "cmake", "pkg-config", "libglib2.0-0", "libgl1", "libglx0",
         "libegl1", "libgles2", "libglvnd0", "libegl1-mesa-dev", "libgl1-mesa-dev", "libxrender1", "libxi6",
         "libxkbcommon-x11-0", "libsm6", "libxext6", "libxxf86vm1", "libxfixes3", "libgomp1", "libeigen3-dev",
     )
