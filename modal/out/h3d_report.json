@@ -1,0 +1,11 @@
+{
+  "started": "2026-12-01 00:12:58",
+  "jobs": [
+    {
+      "name": "front_b_v001",
+      "error": "ModuleNotFoundError(\"No module named 'pkg_resources'\")"
+    }
+  ],
+  "download": "downloaded in 163s",
+  "finished": "2026-12-01 00:18:11"
+}

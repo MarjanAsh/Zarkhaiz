@@ -1,249 +1,289 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/marjanash/main/ap-EiFUXYryEk0CGI9DmOXnty
-Building image im-bk2WnyaB6n7iszAnvzlSwP
-
-=> Step 0: FROM nvidia/cuda:12.4.1-devel-ubuntu22.04
-Getting image source signatures
-Copying blob sha256:312a542960e3345001fc709156a5139ff8a1d8cc21a51a50f83e87ec2982f579
-Copying blob sha256:56dc8550293751a1604e97ac949cfae82ba20cb2a28e034737bafd7382559609
-Copying blob sha256:3c645031de2917ade93ec54b118d5d3e45de72ef580b8f419a8cdc41e01d042c
-Copying blob sha256:0a7674e3e8fe69dcd7f1424fa29aa033b32c42269aab46cbe9818f8dd7154754
-Copying blob sha256:fd9cc1ad8dee47ca559003714d462f4eb79cb6315a2708927c240b84d022b55f
-Copying blob sha256:0d6448aff88945ea46a37cfe4330bdb0ada228268b80da6258a0fec63086f404
-Copying blob sha256:83525caeeb359731f869f1ee87a32acdfdd5efb8af4cab06d8f4fdcf1f317daa
-Copying blob sha256:47b8539d532f561cac6d7fb8ee2f46c902b66e4a60b103d19701829742a0d11e
-Copying blob sha256:8e79813a7b9d5784bb880ca2909887465549de5183411b24f6de72fab0802bcd
-Copying blob sha256:ec6d5f6c9ed94d2ee2eeaf048d90242af638325f57696909f1737b3158d838cf
-Copying blob sha256:b71b637b97c5efb435b9965058ad414f07afa99d320cf05e89f10441ec1becf4
-Copying config sha256:339fcd468f01f8d5fa54c5efdfbedb7006d54e6c53a330d5bbb137ef6269e82f
-Writing manifest to image destination
-Unpacking OCI image
-   • unpacking rootfs ...     
-   • ... done                 
-   • unpacked image rootfs: /tmp/task-data/ta-01M8QEBV6GZ5V4A730Y9SAZ4XB/registry-unpackXSEZZi
-Copied image in 745.94ms
-Saving image...
-Image saved, took 3.06s
-
-Built image im-bk2WnyaB6n7iszAnvzlSwP in 62.39s
-
-
-Building image im-BimYdKjgPqhyo19NxeSIp1
-
-=> Step 0: FROM base
-
-=> Step 1: COPY /python/. /usr/local
-
-=> Step 2: ENV TERMINFO_DIRS=/etc/terminfo:/lib/terminfo:/usr/share/terminfo:/usr/lib/terminfo
-Saving image...
-Image saved, took 7.44s
-
-Built image im-BimYdKjgPqhyo19NxeSIp1 in 13.89s
-
-
-Building image im-El2ZCS9nP8SYtHUhTLGyXe
+https://modal.com/apps/marjanash/main/ap-9Jkp0xMS5Zioyxt4F6aARA
+Building image im-vBzks8Pg9GYvJKltyf1qsq
 
 => Step 0: FROM base
 
 => Step 1: RUN apt-get update
-Get:1 http://archive.ubuntu.com/ubuntu jammy InRelease [270 kB]
-Get:2 http://archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
-Get:3 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64  InRelease [1578 B]
-Get:4 http://archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
-Get:5 http://security.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
-Get:6 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages [1792 kB]
-Get:7 http://archive.ubuntu.com/ubuntu jammy/multiverse amd64 Packages [266 kB]
-Get:8 http://archive.ubuntu.com/ubuntu jammy/restricted amd64 Packages [164 kB]
-Get:9 http://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages [17.5 MB]
-Get:10 http://archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [8489 kB]
-Get:11 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64  Packages [3299 kB]
-Get:12 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1645 kB]
-Get:13 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [4919 kB]
+Get:1 http://security.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+Get:2 http://archive.ubuntu.com/ubuntu jammy InRelease [270 kB]
+Get:3 http://archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+Get:4 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64  InRelease [1578 B]
+Get:5 http://archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+Get:6 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1344 kB]
+Get:7 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages [4583 kB]
+Get:8 http://security.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [96.7 kB]
+Get:9 http://security.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [8184 kB]
+Get:10 http://archive.ubuntu.com/ubuntu jammy/multiverse amd64 Packages [266 kB]
+Get:11 http://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages [17.5 MB]
+Get:12 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages [1792 kB]
+Get:13 http://archive.ubuntu.com/ubuntu jammy/restricted amd64 Packages [164 kB]
 Get:14 http://archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 Packages [104 kB]
-Get:15 http://archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages [35.6 kB]
-Get:16 http://archive.ubuntu.com/ubuntu jammy-backports/main amd64 Packages [82.9 kB]
-Get:17 http://security.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [8184 kB]
-Get:18 http://security.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [96.7 kB]
-Get:19 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1344 kB]
-Get:20 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages [4583 kB]
-Fetched 53.1 MB in 2s (24.7 MB/s)
+Get:15 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [4919 kB]
+Get:16 http://archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [8489 kB]
+Get:17 https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64  Packages [3299 kB]
+Get:18 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1645 kB]
+Get:19 http://archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages [35.6 kB]
+Get:20 http://archive.ubuntu.com/ubuntu jammy-backports/main amd64 Packages [82.9 kB]
+Fetched 53.1 MB in 2s (27.8 MB/s)
 Reading package lists...
 
-=> Step 2: RUN apt-get install -y build-essential git wget unzip cmake pkg-config libglib2.0-0 libgl1 libglx0 libegl1 libgles2 libglvnd0 libegl1-mesa-dev libgl1-mesa-dev libxrender1 libxi6 libxkbcommon-x11-0 libsm6 libxext6 libxxf86vm1 libxfixes3 libgomp1 libeigen3-dev
+=> Step 2: RUN apt-get install -y build-essential clang git wget unzip cmake pkg-config libglib2.0-0 libgl1 libglx0 libegl1 libgles2 libglvnd0 libegl1-mesa-dev libgl1-mesa-dev libxrender1 libxi6 libxkbcommon-x11-0 libsm6 libxext6 libxxf86vm1 libxfixes3 libgomp1 libeigen3-dev
 Reading package lists...
 Building dependency tree...
 Reading state information...
 build-essential is already the newest version (12.9ubuntu3).
 build-essential set to manually installed.
 The following additional packages will be installed:
-  cmake-data dh-elpa-helper emacsen-common gcc-12-base git-man less
-  libarchive13 libatomic1 libbrotli1 libbsd0 libcbor0.8 libcc1-0
-  libcurl3-gnutls libcurl4 libdrm-amdgpu1 libdrm-common libdrm-intel1
-  libdrm-nouveau2 libdrm-radeon1 libdrm2 libedit2 libegl-dev libegl-mesa0
-  libelf1 liberror-perl libexpat1 libfido2-1 libgbm1 libgcc-s1 libgl-dev
+  binfmt-support clang-14 cmake-data cpp-11 dh-elpa-helper emacsen-common
+  g++-11 gcc-11 gcc-11-base gcc-12-base git-man icu-devtools less lib32gcc-s1
+  lib32stdc++6 libarchive13 libasan6 libatomic1 libbrotli1 libbsd0
+  libc-dev-bin libc6 libc6-dev libc6-i386 libcbor0.8 libcc1-0
+  libclang-common-14-dev libclang-cpp14 libclang1-14 libcurl3-gnutls libcurl4
+  libdrm-amdgpu1 libdrm-common libdrm-intel1 libdrm-nouveau2 libdrm-radeon1
+  libdrm2 libedit2 libegl-dev libegl-mesa0 libelf1 liberror-perl libexpat1
+  libffi-dev libfido2-1 libgbm1 libgc1 libgcc-11-dev libgcc-s1 libgl-dev
   libgl1-amber-dri libgl1-mesa-dri libglapi-mesa libgles-dev libgles1
   libglib2.0-data libglvnd-core-dev libglvnd-dev libglx-dev libglx-mesa0
-  libice6 libicu70 libitm1 libjsoncpp25 libllvm15 liblsan0 libmd0
-  libnghttp2-14 libopengl-dev libopengl0 libpciaccess0 libpsl5
-  libpthread-stubs0-dev libquadmath0 librhash0 librtmp1 libsensors-config
-  libsensors5 libssh-4 libstdc++6 libubsan1 libuv1 libwayland-client0
+  libice6 libicu-dev libicu70 libitm1 libjsoncpp25 libllvm14 libllvm15
+  liblsan0 libmd0 libmpdec3 libncurses-dev libncurses6 libncursesw6
+  libnghttp2-14 libobjc-11-dev libobjc4 libopengl-dev libopengl0 libpciaccess0
+  libpfm4 libpipeline1 libpsl5 libpthread-stubs0-dev libpython3-stdlib
+  libpython3.10-minimal libpython3.10-stdlib libquadmath0 librhash0 librtmp1
+  libsensors-config libsensors5 libssh-4 libstdc++-11-dev libstdc++6
+  libtinfo-dev libtinfo6 libtsan0 libubsan1 libuv1 libwayland-client0
   libwayland-server0 libx11-6 libx11-data libx11-dev libx11-xcb1 libxau-dev
   libxau6 libxcb-dri2-0 libxcb-dri3-0 libxcb-glx0 libxcb-present0
   libxcb-randr0 libxcb-shm0 libxcb-sync1 libxcb-xfixes0 libxcb-xkb1 libxcb1
-  libxcb1-dev libxdmcp-dev libxdmcp6 libxkbcommon0 libxml2 libxmuu1
-  libxshmfence1 openssh-client publicsuffix shared-mime-info x11-common
-  x11proto-dev xauth xdg-user-dirs xkb-data xorg-sgml-doctools xtrans-dev
+  libxcb1-dev libxdmcp-dev libxdmcp6 libxkbcommon0 libxml2 libxml2-dev
+  libxmuu1 libxshmfence1 libyaml-0-2 libz3-4 libz3-dev llvm-14 llvm-14-dev
+  llvm-14-linker-tools llvm-14-runtime llvm-14-tools media-types
+  openssh-client publicsuffix python3 python3-minimal python3-pkg-resources
+  python3-pygments python3-yaml python3.10 python3.10-minimal shared-mime-info
+  x11-common x11proto-dev xauth xdg-user-dirs xkb-data xorg-sgml-doctools
+  xtrans-dev
 Suggested packages:
-  cmake-doc ninja-build cmake-format gettext-base git-daemon-run
+  clang-14-doc cmake-doc ninja-build cmake-format gcc-11-locales
+  g++-11-multilib gcc-11-doc gcc-11-multilib gettext-base git-daemon-run
   | git-daemon-sysvinit git-doc git-email git-gui gitk gitweb git-cvs
-  git-mediawiki git-svn lrzip libeigen3-doc libmpfrc++-dev pciutils lm-sensors
-  libx11-doc libxcb-doc keychain libpam-ssh monkeysphere ssh-askpass zip
+  git-mediawiki git-svn lrzip glibc-doc locales manpages-dev libeigen3-doc
+  libmpfrc++-dev icu-doc ncurses-doc pciutils lm-sensors libstdc++-11-doc
+  libx11-doc libxcb-doc llvm-14-doc keychain libpam-ssh monkeysphere
+  ssh-askpass python3-doc python3-tk python3-venv python3-setuptools
+  python-pygments-doc ttf-bitstream-vera python3.10-venv python3.10-doc zip
+Recommended packages:
+  manpages manpages-dev libc-devtools libnss-nis libnss-nisplus libgpm2
 The following NEW packages will be installed:
-  cmake cmake-data dh-elpa-helper emacsen-common git git-man less libarchive13
-  libbrotli1 libbsd0 libcbor0.8 libcurl3-gnutls libcurl4 libdrm-amdgpu1
+  binfmt-support clang clang-14 cmake cmake-data dh-elpa-helper emacsen-common
+  git git-man icu-devtools less lib32gcc-s1 lib32stdc++6 libarchive13
+  libbrotli1 libbsd0 libc6-i386 libcbor0.8 libclang-common-14-dev
+  libclang-cpp14 libclang1-14 libcurl3-gnutls libcurl4 libdrm-amdgpu1
   libdrm-common libdrm-intel1 libdrm-nouveau2 libdrm-radeon1 libdrm2 libedit2
   libegl-dev libegl-mesa0 libegl1 libegl1-mesa-dev libeigen3-dev libelf1
-  liberror-perl libexpat1 libfido2-1 libgbm1 libgl-dev libgl1 libgl1-amber-dri
-  libgl1-mesa-dev libgl1-mesa-dri libglapi-mesa libgles-dev libgles1 libgles2
-  libglib2.0-0 libglib2.0-data libglvnd-core-dev libglvnd-dev libglvnd0
-  libglx-dev libglx-mesa0 libglx0 libice6 libicu70 libjsoncpp25 libllvm15
-  libmd0 libnghttp2-14 libopengl-dev libopengl0 libpciaccess0 libpsl5
-  libpthread-stubs0-dev librhash0 librtmp1 libsensors-config libsensors5
-  libsm6 libssh-4 libuv1 libwayland-client0 libwayland-server0 libx11-6
-  libx11-data libx11-dev libx11-xcb1 libxau-dev libxau6 libxcb-dri2-0
-  libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-randr0 libxcb-shm0
-  libxcb-sync1 libxcb-xfixes0 libxcb-xkb1 libxcb1 libxcb1-dev libxdmcp-dev
-  libxdmcp6 libxext6 libxfixes3 libxi6 libxkbcommon-x11-0 libxkbcommon0
-  libxml2 libxmuu1 libxrender1 libxshmfence1 libxxf86vm1 openssh-client
-  pkg-config publicsuffix shared-mime-info unzip wget x11-common x11proto-dev
-  xauth xdg-user-dirs xkb-data xorg-sgml-doctools xtrans-dev
+  liberror-perl libexpat1 libffi-dev libfido2-1 libgbm1 libgc1 libgl-dev
+  libgl1 libgl1-amber-dri libgl1-mesa-dev libgl1-mesa-dri libglapi-mesa
+  libgles-dev libgles1 libgles2 libglib2.0-0 libglib2.0-data libglvnd-core-dev
+  libglvnd-dev libglvnd0 libglx-dev libglx-mesa0 libglx0 libice6 libicu-dev
+  libicu70 libjsoncpp25 libllvm14 libllvm15 libmd0 libmpdec3 libncurses-dev
+  libnghttp2-14 libobjc-11-dev libobjc4 libopengl-dev libopengl0 libpciaccess0
+  libpfm4 libpipeline1 libpsl5 libpthread-stubs0-dev libpython3-stdlib
+  libpython3.10-minimal libpython3.10-stdlib librhash0 librtmp1
+  libsensors-config libsensors5 libsm6 libssh-4 libtinfo-dev libuv1
+  libwayland-client0 libwayland-server0 libx11-6 libx11-data libx11-dev
+  libx11-xcb1 libxau-dev libxau6 libxcb-dri2-0 libxcb-dri3-0 libxcb-glx0
+  libxcb-present0 libxcb-randr0 libxcb-shm0 libxcb-sync1 libxcb-xfixes0
+  libxcb-xkb1 libxcb1 libxcb1-dev libxdmcp-dev libxdmcp6 libxext6 libxfixes3
+  libxi6 libxkbcommon-x11-0 libxkbcommon0 libxml2 libxml2-dev libxmuu1
+  libxrender1 libxshmfence1 libxxf86vm1 libyaml-0-2 libz3-4 libz3-dev llvm-14
+  llvm-14-dev llvm-14-linker-tools llvm-14-runtime llvm-14-tools media-types
+  openssh-client pkg-config publicsuffix python3 python3-minimal
+  python3-pkg-resources python3-pygments python3-yaml python3.10
+  python3.10-minimal shared-mime-info unzip wget x11-common x11proto-dev xauth
+  xdg-user-dirs xkb-data xorg-sgml-doctools xtrans-dev
 The following packages will be upgraded:
-  gcc-12-base libatomic1 libcc1-0 libgcc-s1 libgomp1 libitm1 liblsan0
-  libquadmath0 libstdc++6 libubsan1
-10 upgraded, 109 newly installed, 0 to remove and 97 not upgraded.
-Need to get 75.9 MB of archives.
-After this operation, 306 MB of additional disk space will be used.
-Get:1 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libatomic1 amd64 12.3.0-1ubuntu1~22.04.3 [10.5 kB]
-Get:2 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libubsan1 amd64 12.3.0-1ubuntu1~22.04.3 [976 kB]
-Get:3 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 gcc-12-base amd64 12.3.0-1ubuntu1~22.04.3 [216 kB]
-Get:4 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libstdc++6 amd64 12.3.0-1ubuntu1~22.04.3 [699 kB]
+  cpp-11 g++-11 gcc-11 gcc-11-base gcc-12-base libasan6 libatomic1
+  libc-dev-bin libc6 libc6-dev libcc1-0 libgcc-11-dev libgcc-s1 libgomp1
+  libitm1 liblsan0 libncurses6 libncursesw6 libquadmath0 libstdc++-11-dev
+  libstdc++6 libtinfo6 libtsan0 libubsan1
+24 upgraded, 150 newly installed, 0 to remove and 83 not upgraded.
+Need to get 264 MB of archives.
+After this operation, 1034 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libc6-dev amd64 2.35-0ubuntu3.18 [2100 kB]
+Get:2 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libc-dev-bin amd64 2.35-0ubuntu3.18 [20.3 kB]
+Get:3 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libatomic1 amd64 12.3.0-1ubuntu1~22.04.3 [10.5 kB]
+Get:4 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libubsan1 amd64 12.3.0-1ubuntu1~22.04.3 [976 kB]
 Get:5 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libquadmath0 amd64 12.3.0-1ubuntu1~22.04.3 [154 kB]
 Get:6 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 liblsan0 amd64 12.3.0-1ubuntu1~22.04.3 [1069 kB]
 Get:7 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libitm1 amd64 12.3.0-1ubuntu1~22.04.3 [30.2 kB]
 Get:8 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgomp1 amd64 12.3.0-1ubuntu1~22.04.3 [127 kB]
-Get:9 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcc1-0 amd64 12.3.0-1ubuntu1~22.04.3 [48.3 kB]
+Get:9 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 gcc-12-base amd64 12.3.0-1ubuntu1~22.04.3 [216 kB]
 Get:10 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgcc-s1 amd64 12.3.0-1ubuntu1~22.04.3 [53.9 kB]
-Get:11 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 less amd64 590-1ubuntu0.22.04.3 [142 kB]
-Get:12 http://archive.ubuntu.com/ubuntu jammy/main amd64 libmd0 amd64 1.0.4-1build1 [23.0 kB]
-Get:13 http://archive.ubuntu.com/ubuntu jammy/main amd64 libbsd0 amd64 0.11.5-1 [44.8 kB]
-Get:14 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libelf1 amd64 0.186-1ubuntu0.2 [51.2 kB]
+Get:11 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcc1-0 amd64 12.3.0-1ubuntu1~22.04.3 [48.3 kB]
+Get:12 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libstdc++6 amd64 12.3.0-1ubuntu1~22.04.3 [699 kB]
+Get:13 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libc6 amd64 2.35-0ubuntu3.18 [3236 kB]
+Get:14 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpython3.10-minimal amd64 3.10.12-1~22.04.18 [817 kB]
 Get:15 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libexpat1 amd64 2.4.7-1ubuntu0.10 [104 kB]
-Get:16 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglib2.0-0 amd64 2.72.4-0ubuntu2.11 [1469 kB]
-Get:17 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglib2.0-data all 2.72.4-0ubuntu2.11 [5602 B]
-Get:18 http://archive.ubuntu.com/ubuntu jammy/main amd64 libicu70 amd64 70.1-2 [10.6 MB]
-Get:19 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxml2 amd64 2.9.13+dfsg-1ubuntu0.14 [765 kB]
-Get:20 http://archive.ubuntu.com/ubuntu jammy/main amd64 shared-mime-info amd64 2.1-2 [454 kB]
-Get:21 http://archive.ubuntu.com/ubuntu jammy/main amd64 xdg-user-dirs amd64 0.17-2ubuntu4 [53.9 kB]
-Get:22 http://archive.ubuntu.com/ubuntu jammy/main amd64 xkb-data all 2.33-1 [394 kB]
-Get:23 http://archive.ubuntu.com/ubuntu jammy/main amd64 libcbor0.8 amd64 0.8.0-2ubuntu1 [24.6 kB]
-Get:24 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libdrm-common all 2.4.113-2~ubuntu0.22.04.1 [5450 B]
-Get:25 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libdrm2 amd64 2.4.113-2~ubuntu0.22.04.1 [38.1 kB]
-Get:26 http://archive.ubuntu.com/ubuntu jammy/main amd64 libedit2 amd64 3.1-20210910-1build1 [96.8 kB]
-Get:27 http://archive.ubuntu.com/ubuntu jammy/main amd64 libfido2-1 amd64 1.10.0-1 [82.8 kB]
-Get:28 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libnghttp2-14 amd64 1.43.0-1ubuntu0.4 [76.9 kB]
-Get:29 http://archive.ubuntu.com/ubuntu jammy/main amd64 libpsl5 amd64 0.21.0-1.2build2 [58.4 kB]
-Get:30 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libuv1 amd64 1.43.0-1ubuntu0.1 [92.7 kB]
-Get:31 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxau6 amd64 1:1.0.9-1build5 [7634 B]
-Get:32 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxdmcp6 amd64 1:1.1.3-0ubuntu5 [10.9 kB]
-Get:33 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb1 amd64 1.14-3ubuntu3 [49.0 kB]
-Get:34 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-data all 2:1.7.5-1ubuntu0.4 [120 kB]
-Get:35 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-6 amd64 2:1.7.5-1ubuntu0.4 [668 kB]
-Get:36 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxext6 amd64 2:1.3.4-1build1 [31.8 kB]
-Get:37 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxmuu1 amd64 2:1.1.3-3 [10.2 kB]
-Get:38 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 openssh-client amd64 1:8.9p1-3ubuntu0.18 [905 kB]
-Get:39 http://archive.ubuntu.com/ubuntu jammy/main amd64 publicsuffix all 20211207.1025-1 [129 kB]
-Get:40 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 wget amd64 1.21.2-2ubuntu1.5 [339 kB]
-Get:41 http://archive.ubuntu.com/ubuntu jammy/main amd64 xauth amd64 1:1.1-1build2 [27.5 kB]
-Get:42 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libarchive13 amd64 3.6.0-1ubuntu1.9 [368 kB]
-Get:43 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libbrotli1 amd64 1.0.9-2ubuntu0.1 [315 kB]
-Get:44 http://archive.ubuntu.com/ubuntu jammy/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2build4 [58.2 kB]
-Get:45 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libssh-4 amd64 0.9.6-2ubuntu0.22.04.9 [188 kB]
-Get:46 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcurl4 amd64 7.81.0-1ubuntu1.30 [293 kB]
-Get:47 http://archive.ubuntu.com/ubuntu jammy/main amd64 libjsoncpp25 amd64 1.9.5-3 [80.0 kB]
-Get:48 http://archive.ubuntu.com/ubuntu jammy/main amd64 librhash0 amd64 1.4.2-1ubuntu1 [125 kB]
-Get:49 http://archive.ubuntu.com/ubuntu jammy/main amd64 dh-elpa-helper all 2.0.9ubuntu1 [7610 B]
-Get:50 http://archive.ubuntu.com/ubuntu jammy/main amd64 emacsen-common all 3.0.4 [14.9 kB]
-Get:51 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 cmake-data all 3.22.1-1ubuntu1.22.04.2 [1913 kB]
-Get:52 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 cmake amd64 3.22.1-1ubuntu1.22.04.2 [5010 kB]
-Get:53 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcurl3-gnutls amd64 7.81.0-1ubuntu1.30 [287 kB]
-Get:54 http://archive.ubuntu.com/ubuntu jammy/main amd64 liberror-perl all 0.17029-1 [26.5 kB]
-Get:55 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 git-man all 1:2.34.1-1ubuntu1.18 [954 kB]
-Get:56 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 git amd64 1:2.34.1-1ubuntu1.18 [3174 kB]
-Get:57 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libdrm-amdgpu1 amd64 2.4.113-2~ubuntu0.22.04.1 [19.9 kB]
-Get:58 http://archive.ubuntu.com/ubuntu jammy/main amd64 libpciaccess0 amd64 0.16-3 [19.1 kB]
-Get:59 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libdrm-intel1 amd64 2.4.113-2~ubuntu0.22.04.1 [66.7 kB]
-Get:60 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libdrm-nouveau2 amd64 2.4.113-2~ubuntu0.22.04.1 [17.5 kB]
-Get:61 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libdrm-radeon1 amd64 2.4.113-2~ubuntu0.22.04.1 [21.6 kB]
-Get:62 http://archive.ubuntu.com/ubuntu jammy/main amd64 libglvnd0 amd64 1.4.0-1 [73.6 kB]
-Get:63 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libwayland-server0 amd64 1.20.0-1ubuntu0.1 [34.3 kB]
-Get:64 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-randr0 amd64 1.14-3ubuntu3 [18.3 kB]
-Get:65 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgbm1 amd64 23.2.1-1ubuntu3.1~22.04.4 [33.7 kB]
-Get:66 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglapi-mesa amd64 23.2.1-1ubuntu3.1~22.04.4 [35.6 kB]
-Get:67 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libwayland-client0 amd64 1.20.0-1ubuntu0.1 [25.9 kB]
-Get:68 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-xcb1 amd64 2:1.7.5-1ubuntu0.4 [7792 B]
-Get:69 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-dri2-0 amd64 1.14-3ubuntu3 [7206 B]
-Get:70 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-dri3-0 amd64 1.14-3ubuntu3 [6968 B]
-Get:71 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-present0 amd64 1.14-3ubuntu3 [5734 B]
-Get:72 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-sync1 amd64 1.14-3ubuntu3 [9416 B]
-Get:73 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-xfixes0 amd64 1.14-3ubuntu3 [9996 B]
-Get:74 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxshmfence1 amd64 1.3-1build4 [5394 B]
-Get:75 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libegl-mesa0 amd64 23.2.1-1ubuntu3.1~22.04.4 [118 kB]
-Get:76 http://archive.ubuntu.com/ubuntu jammy/main amd64 libegl1 amd64 1.4.0-1 [28.6 kB]
-Get:77 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-glx0 amd64 1.14-3ubuntu3 [25.9 kB]
-Get:78 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-shm0 amd64 1.14-3ubuntu3 [5780 B]
-Get:79 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxfixes3 amd64 1:6.0.0-1 [11.7 kB]
-Get:80 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxxf86vm1 amd64 1:1.1.4-1build3 [10.4 kB]
-Get:81 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libllvm15 amd64 1:15.0.7-0ubuntu0.22.04.3 [25.4 MB]
-Get:82 http://archive.ubuntu.com/ubuntu jammy/main amd64 libsensors-config all 1:3.6.0-7ubuntu1 [5274 B]
-Get:83 http://archive.ubuntu.com/ubuntu jammy/main amd64 libsensors5 amd64 1:3.6.0-7ubuntu1 [26.3 kB]
-Get:84 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgl1-mesa-dri amd64 23.2.1-1ubuntu3.1~22.04.4 [8860 kB]
-Get:85 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglx-mesa0 amd64 23.2.1-1ubuntu3.1~22.04.4 [158 kB]
-Get:86 http://archive.ubuntu.com/ubuntu jammy/main amd64 libglx0 amd64 1.4.0-1 [41.0 kB]
-Get:87 http://archive.ubuntu.com/ubuntu jammy/main amd64 libgl1 amd64 1.4.0-1 [110 kB]
-Get:88 http://archive.ubuntu.com/ubuntu jammy/main amd64 xorg-sgml-doctools all 1:1.11-1.1 [10.9 kB]
-Get:89 http://archive.ubuntu.com/ubuntu jammy/main amd64 x11proto-dev all 2021.5-1 [604 kB]
-Get:90 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxau-dev amd64 1:1.0.9-1build5 [9724 B]
-Get:91 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxdmcp-dev amd64 1:1.1.3-0ubuntu5 [26.5 kB]
-Get:92 http://archive.ubuntu.com/ubuntu jammy/main amd64 xtrans-dev all 1.4.0-1 [68.9 kB]
-Get:93 http://archive.ubuntu.com/ubuntu jammy/main amd64 libpthread-stubs0-dev amd64 0.4-1build2 [5516 B]
-Get:94 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb1-dev amd64 1.14-3ubuntu3 [86.5 kB]
-Get:95 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-dev amd64 2:1.7.5-1ubuntu0.4 [745 kB]
-Get:96 http://archive.ubuntu.com/ubuntu jammy/main amd64 libglx-dev amd64 1.4.0-1 [14.1 kB]
-Get:97 http://archive.ubuntu.com/ubuntu jammy/main amd64 libgl-dev amd64 1.4.0-1 [101 kB]
-Get:98 http://archive.ubuntu.com/ubuntu jammy/main amd64 libegl-dev amd64 1.4.0-1 [18.0 kB]
-Get:99 http://archive.ubuntu.com/ubuntu jammy/main amd64 libglvnd-core-dev amd64 1.4.0-1 [12.7 kB]
-Get:100 http://archive.ubuntu.com/ubuntu jammy/main amd64 libgles1 amd64 1.4.0-1 [11.5 kB]
-Get:101 http://archive.ubuntu.com/ubuntu jammy/main amd64 libgles2 amd64 1.4.0-1 [18.0 kB]
-Get:102 http://archive.ubuntu.com/ubuntu jammy/main amd64 libgles-dev amd64 1.4.0-1 [49.4 kB]
-Get:103 http://archive.ubuntu.com/ubuntu jammy/main amd64 libopengl0 amd64 1.4.0-1 [36.5 kB]
-Get:104 http://archive.ubuntu.com/ubuntu jammy/main amd64 libopengl-dev amd64 1.4.0-1 [3400 B]
-Get:105 http://archive.ubuntu.com/ubuntu jammy/main amd64 libglvnd-dev amd64 1.4.0-1 [3162 B]
-Get:106 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libegl1-mesa-dev amd64 23.2.1-1ubuntu3.1~22.04.4 [11.3 kB]
-Get:107 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgl1-amber-dri amd64 21.3.9-0ubuntu1~22.04.2 [4211 kB]
-Get:108 http://archive.ubuntu.com/ubuntu jammy/main amd64 x11-common all 1:7.7+23ubuntu2 [23.4 kB]
-Get:109 http://archive.ubuntu.com/ubuntu jammy/main amd64 libice6 amd64 2:1.0.10-1build2 [42.6 kB]
-Get:110 http://archive.ubuntu.com/ubuntu jammy/main amd64 libsm6 amd64 2:1.2.3-1build2 [16.7 kB]
-Get:111 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-xkb1 amd64 1.14-3ubuntu3 [32.8 kB]
-Get:112 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxi6 amd64 2:1.8-1ubuntu0.1 [33.2 kB]
-Get:113 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxkbcommon0 amd64 1.4.0-1 [125 kB]
-Get:114 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxkbcommon-x11-0 amd64 1.4.0-1 [14.4 kB]
-Get:115 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxrender1 amd64 1:0.9.10-1ubuntu0.22.04.1 [19.8 kB]
-Get:116 http://archive.ubuntu.com/ubuntu jammy/main amd64 pkg-config amd64 0.29.2-1ubuntu3 [48.2 kB]
-Get:117 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 unzip amd64 6.0-26ubuntu3.2 [175 kB]
-Get:118 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libeigen3-dev all 3.4.0-2ubuntu2 [1056 kB]
-Get:119 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgl1-mesa-dev amd64 23.2.1-1ubuntu3.1~22.04.4 [7012 B]
+Get:16 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3.10-minimal amd64 3.10.12-1~22.04.18 [2277 kB]
+Get:17 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3-minimal amd64 3.10.6-1~22.04.1 [24.3 kB]
+Get:18 http://archive.ubuntu.com/ubuntu jammy/main amd64 media-types all 7.0.0 [25.5 kB]
+Get:19 http://archive.ubuntu.com/ubuntu jammy/main amd64 libmpdec3 amd64 2.5.1-2build2 [86.8 kB]
+Get:20 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libncurses6 amd64 6.3-2ubuntu0.3 [111 kB]
+Get:21 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libncursesw6 amd64 6.3-2ubuntu0.3 [147 kB]
+Get:22 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libtinfo6 amd64 6.3-2ubuntu0.3 [105 kB]
+Get:23 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpython3.10-stdlib amd64 3.10.12-1~22.04.18 [1850 kB]
+Get:24 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3.10 amd64 3.10.12-1~22.04.18 [508 kB]
+Get:25 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpython3-stdlib amd64 3.10.6-1~22.04.1 [6812 B]
+Get:26 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3 amd64 3.10.6-1~22.04.1 [22.8 kB]
+Get:27 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 less amd64 590-1ubuntu0.22.04.3 [142 kB]
+Get:28 http://archive.ubuntu.com/ubuntu jammy/main amd64 libmd0 amd64 1.0.4-1build1 [23.0 kB]
+Get:29 http://archive.ubuntu.com/ubuntu jammy/main amd64 libbsd0 amd64 0.11.5-1 [44.8 kB]
+Get:30 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libelf1 amd64 0.186-1ubuntu0.2 [51.2 kB]
+Get:31 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglib2.0-0 amd64 2.72.4-0ubuntu2.11 [1469 kB]
+Get:32 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglib2.0-data all 2.72.4-0ubuntu2.11 [5602 B]
+Get:33 http://archive.ubuntu.com/ubuntu jammy/main amd64 libicu70 amd64 70.1-2 [10.6 MB]
+Get:34 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxml2 amd64 2.9.13+dfsg-1ubuntu0.14 [765 kB]
+Get:35 http://archive.ubuntu.com/ubuntu jammy/main amd64 libyaml-0-2 amd64 0.2.2-1build2 [51.6 kB]
+Get:36 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3-pkg-resources all 59.6.0-1.2ubuntu0.22.04.3 [133 kB]
+Get:37 http://archive.ubuntu.com/ubuntu jammy/main amd64 python3-yaml amd64 5.4.1-1ubuntu1 [129 kB]
+Get:38 http://archive.ubuntu.com/ubuntu jammy/main amd64 shared-mime-info amd64 2.1-2 [454 kB]
+Get:39 http://archive.ubuntu.com/ubuntu jammy/main amd64 xdg-user-dirs amd64 0.17-2ubuntu4 [53.9 kB]
+Get:40 http://archive.ubuntu.com/ubuntu jammy/main amd64 xkb-data all 2.33-1 [394 kB]
+Get:41 http://archive.ubuntu.com/ubuntu jammy/main amd64 libcbor0.8 amd64 0.8.0-2ubuntu1 [24.6 kB]
+Get:42 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libdrm-common all 2.4.113-2~ubuntu0.22.04.1 [5450 B]
+Get:43 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libdrm2 amd64 2.4.113-2~ubuntu0.22.04.1 [38.1 kB]
+Get:44 http://archive.ubuntu.com/ubuntu jammy/main amd64 libedit2 amd64 3.1-20210910-1build1 [96.8 kB]
+Get:45 http://archive.ubuntu.com/ubuntu jammy/main amd64 libfido2-1 amd64 1.10.0-1 [82.8 kB]
+Get:46 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libnghttp2-14 amd64 1.43.0-1ubuntu0.4 [76.9 kB]
+Get:47 http://archive.ubuntu.com/ubuntu jammy/main amd64 libpipeline1 amd64 1.5.5-1 [23.5 kB]
+Get:48 http://archive.ubuntu.com/ubuntu jammy/main amd64 libpsl5 amd64 0.21.0-1.2build2 [58.4 kB]
+Get:49 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libuv1 amd64 1.43.0-1ubuntu0.1 [92.7 kB]
+Get:50 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxau6 amd64 1:1.0.9-1build5 [7634 B]
+Get:51 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxdmcp6 amd64 1:1.1.3-0ubuntu5 [10.9 kB]
+Get:52 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb1 amd64 1.14-3ubuntu3 [49.0 kB]
+Get:53 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-data all 2:1.7.5-1ubuntu0.4 [120 kB]
+Get:54 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-6 amd64 2:1.7.5-1ubuntu0.4 [668 kB]
+Get:55 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxext6 amd64 2:1.3.4-1build1 [31.8 kB]
+Get:56 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxmuu1 amd64 2:1.1.3-3 [10.2 kB]
+Get:57 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 openssh-client amd64 1:8.9p1-3ubuntu0.18 [905 kB]
+Get:58 http://archive.ubuntu.com/ubuntu jammy/main amd64 publicsuffix all 20211207.1025-1 [129 kB]
+Get:59 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 wget amd64 1.21.2-2ubuntu1.5 [339 kB]
+Get:60 http://archive.ubuntu.com/ubuntu jammy/main amd64 xauth amd64 1:1.1-1build2 [27.5 kB]
+Get:61 http://archive.ubuntu.com/ubuntu jammy/main amd64 binfmt-support amd64 2.2.1-2 [55.8 kB]
+Get:62 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libllvm14 amd64 1:14.0.0-1ubuntu1.1 [24.0 MB]
+Get:63 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libclang-cpp14 amd64 1:14.0.0-1ubuntu1.1 [12.1 MB]
+Get:64 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libasan6 amd64 11.4.0-1ubuntu1~22.04.3 [2283 kB]
+Get:65 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 g++-11 amd64 11.4.0-1ubuntu1~22.04.3 [11.4 MB]
+Get:66 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 gcc-11 amd64 11.4.0-1ubuntu1~22.04.3 [20.1 MB]
+Get:67 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libstdc++-11-dev amd64 11.4.0-1ubuntu1~22.04.3 [2101 kB]
+Get:68 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgcc-11-dev amd64 11.4.0-1ubuntu1~22.04.3 [2517 kB]
+Get:69 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libtsan0 amd64 11.4.0-1ubuntu1~22.04.3 [2260 kB]
+Get:70 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 cpp-11 amd64 11.4.0-1ubuntu1~22.04.3 [10.0 MB]
+Get:71 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 gcc-11-base amd64 11.4.0-1ubuntu1~22.04.3 [216 kB]
+Get:72 http://archive.ubuntu.com/ubuntu jammy/main amd64 libgc1 amd64 1:8.0.6-1.1build1 [96.8 kB]
+Get:73 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libobjc4 amd64 12.3.0-1ubuntu1~22.04.3 [48.7 kB]
+Get:74 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libobjc-11-dev amd64 11.4.0-1ubuntu1~22.04.3 [196 kB]
+Get:75 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libc6-i386 amd64 2.35-0ubuntu3.18 [2837 kB]
+Get:76 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 lib32gcc-s1 amd64 12.3.0-1ubuntu1~22.04.3 [63.9 kB]
+Get:77 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 lib32stdc++6 amd64 12.3.0-1ubuntu1~22.04.3 [739 kB]
+Get:78 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libclang-common-14-dev amd64 1:14.0.0-1ubuntu1.1 [5975 kB]
+Get:79 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 llvm-14-linker-tools amd64 1:14.0.0-1ubuntu1.1 [1355 kB]
+Get:80 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 libclang1-14 amd64 1:14.0.0-1ubuntu1.1 [6792 kB]
+Get:81 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 clang-14 amd64 1:14.0.0-1ubuntu1.1 [81.2 kB]
+Get:82 http://archive.ubuntu.com/ubuntu jammy/universe amd64 clang amd64 1:14.0-55~exp2 [3558 B]
+Get:83 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libarchive13 amd64 3.6.0-1ubuntu1.9 [368 kB]
+Get:84 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libbrotli1 amd64 1.0.9-2ubuntu0.1 [315 kB]
+Get:85 http://archive.ubuntu.com/ubuntu jammy/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2build4 [58.2 kB]
+Get:86 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libssh-4 amd64 0.9.6-2ubuntu0.22.04.9 [188 kB]
+Get:87 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcurl4 amd64 7.81.0-1ubuntu1.30 [293 kB]
+Get:88 http://archive.ubuntu.com/ubuntu jammy/main amd64 libjsoncpp25 amd64 1.9.5-3 [80.0 kB]
+Get:89 http://archive.ubuntu.com/ubuntu jammy/main amd64 librhash0 amd64 1.4.2-1ubuntu1 [125 kB]
+Get:90 http://archive.ubuntu.com/ubuntu jammy/main amd64 dh-elpa-helper all 2.0.9ubuntu1 [7610 B]
+Get:91 http://archive.ubuntu.com/ubuntu jammy/main amd64 emacsen-common all 3.0.4 [14.9 kB]
+Get:92 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 cmake-data all 3.22.1-1ubuntu1.22.04.2 [1913 kB]
+Get:93 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 cmake amd64 3.22.1-1ubuntu1.22.04.2 [5010 kB]
+Get:94 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcurl3-gnutls amd64 7.81.0-1ubuntu1.30 [287 kB]
+Get:95 http://archive.ubuntu.com/ubuntu jammy/main amd64 liberror-perl all 0.17029-1 [26.5 kB]
+Get:96 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 git-man all 1:2.34.1-1ubuntu1.18 [954 kB]
+Get:97 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 git amd64 1:2.34.1-1ubuntu1.18 [3174 kB]
+Get:98 http://archive.ubuntu.com/ubuntu jammy/main amd64 icu-devtools amd64 70.1-2 [197 kB]
+Get:99 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libdrm-amdgpu1 amd64 2.4.113-2~ubuntu0.22.04.1 [19.9 kB]
+Get:100 http://archive.ubuntu.com/ubuntu jammy/main amd64 libpciaccess0 amd64 0.16-3 [19.1 kB]
+Get:101 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libdrm-intel1 amd64 2.4.113-2~ubuntu0.22.04.1 [66.7 kB]
+Get:102 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libdrm-nouveau2 amd64 2.4.113-2~ubuntu0.22.04.1 [17.5 kB]
+Get:103 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libdrm-radeon1 amd64 2.4.113-2~ubuntu0.22.04.1 [21.6 kB]
+Get:104 http://archive.ubuntu.com/ubuntu jammy/main amd64 libglvnd0 amd64 1.4.0-1 [73.6 kB]
+Get:105 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libwayland-server0 amd64 1.20.0-1ubuntu0.1 [34.3 kB]
+Get:106 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-randr0 amd64 1.14-3ubuntu3 [18.3 kB]
+Get:107 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgbm1 amd64 23.2.1-1ubuntu3.1~22.04.4 [33.7 kB]
+Get:108 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglapi-mesa amd64 23.2.1-1ubuntu3.1~22.04.4 [35.6 kB]
+Get:109 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libwayland-client0 amd64 1.20.0-1ubuntu0.1 [25.9 kB]
+Get:110 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-xcb1 amd64 2:1.7.5-1ubuntu0.4 [7792 B]
+Get:111 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-dri2-0 amd64 1.14-3ubuntu3 [7206 B]
+Get:112 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-dri3-0 amd64 1.14-3ubuntu3 [6968 B]
+Get:113 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-present0 amd64 1.14-3ubuntu3 [5734 B]
+Get:114 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-sync1 amd64 1.14-3ubuntu3 [9416 B]
+Get:115 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-xfixes0 amd64 1.14-3ubuntu3 [9996 B]
+Get:116 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxshmfence1 amd64 1.3-1build4 [5394 B]
+Get:117 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libegl-mesa0 amd64 23.2.1-1ubuntu3.1~22.04.4 [118 kB]
+Get:118 http://archive.ubuntu.com/ubuntu jammy/main amd64 libegl1 amd64 1.4.0-1 [28.6 kB]
+Get:119 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-glx0 amd64 1.14-3ubuntu3 [25.9 kB]
+Get:120 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-shm0 amd64 1.14-3ubuntu3 [5780 B]
+Get:121 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxfixes3 amd64 1:6.0.0-1 [11.7 kB]
+Get:122 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxxf86vm1 amd64 1:1.1.4-1build3 [10.4 kB]
+Get:123 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libllvm15 amd64 1:15.0.7-0ubuntu0.22.04.3 [25.4 MB]
+Get:124 http://archive.ubuntu.com/ubuntu jammy/main amd64 libsensors-config all 1:3.6.0-7ubuntu1 [5274 B]
+Get:125 http://archive.ubuntu.com/ubuntu jammy/main amd64 libsensors5 amd64 1:3.6.0-7ubuntu1 [26.3 kB]
+Get:126 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgl1-mesa-dri amd64 23.2.1-1ubuntu3.1~22.04.4 [8860 kB]
+Get:127 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglx-mesa0 amd64 23.2.1-1ubuntu3.1~22.04.4 [158 kB]
+Get:128 http://archive.ubuntu.com/ubuntu jammy/main amd64 libglx0 amd64 1.4.0-1 [41.0 kB]
+Get:129 http://archive.ubuntu.com/ubuntu jammy/main amd64 libgl1 amd64 1.4.0-1 [110 kB]
+Get:130 http://archive.ubuntu.com/ubuntu jammy/main amd64 xorg-sgml-doctools all 1:1.11-1.1 [10.9 kB]
+Get:131 http://archive.ubuntu.com/ubuntu jammy/main amd64 x11proto-dev all 2021.5-1 [604 kB]
+Get:132 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxau-dev amd64 1:1.0.9-1build5 [9724 B]
+Get:133 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxdmcp-dev amd64 1:1.1.3-0ubuntu5 [26.5 kB]
+Get:134 http://archive.ubuntu.com/ubuntu jammy/main amd64 xtrans-dev all 1.4.0-1 [68.9 kB]
+Get:135 http://archive.ubuntu.com/ubuntu jammy/main amd64 libpthread-stubs0-dev amd64 0.4-1build2 [5516 B]
+Get:136 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb1-dev amd64 1.14-3ubuntu3 [86.5 kB]
+Get:137 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-dev amd64 2:1.7.5-1ubuntu0.4 [745 kB]
+Get:138 http://archive.ubuntu.com/ubuntu jammy/main amd64 libglx-dev amd64 1.4.0-1 [14.1 kB]
+Get:139 http://archive.ubuntu.com/ubuntu jammy/main amd64 libgl-dev amd64 1.4.0-1 [101 kB]
+Get:140 http://archive.ubuntu.com/ubuntu jammy/main amd64 libegl-dev amd64 1.4.0-1 [18.0 kB]
+Get:141 http://archive.ubuntu.com/ubuntu jammy/main amd64 libglvnd-core-dev amd64 1.4.0-1 [12.7 kB]
+Get:142 http://archive.ubuntu.com/ubuntu jammy/main amd64 libgles1 amd64 1.4.0-1 [11.5 kB]
+Get:143 http://archive.ubuntu.com/ubuntu jammy/main amd64 libgles2 amd64 1.4.0-1 [18.0 kB]
+Get:144 http://archive.ubuntu.com/ubuntu jammy/main amd64 libgles-dev amd64 1.4.0-1 [49.4 kB]
+Get:145 http://archive.ubuntu.com/ubuntu jammy/main amd64 libopengl0 amd64 1.4.0-1 [36.5 kB]
+Get:146 http://archive.ubuntu.com/ubuntu jammy/main amd64 libopengl-dev amd64 1.4.0-1 [3400 B]
+Get:147 http://archive.ubuntu.com/ubuntu jammy/main amd64 libglvnd-dev amd64 1.4.0-1 [3162 B]
+Get:148 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libegl1-mesa-dev amd64 23.2.1-1ubuntu3.1~22.04.4 [11.3 kB]
+Get:149 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgl1-amber-dri amd64 21.3.9-0ubuntu1~22.04.2 [4211 kB]
+Get:150 http://archive.ubuntu.com/ubuntu jammy/main amd64 x11-common all 1:7.7+23ubuntu2 [23.4 kB]
+Get:151 http://archive.ubuntu.com/ubuntu jammy/main amd64 libice6 amd64 2:1.0.10-1build2 [42.6 kB]
+Get:152 http://archive.ubuntu.com/ubuntu jammy/main amd64 libicu-dev amd64 70.1-2 [11.6 MB]
+Get:153 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libncurses-dev amd64 6.3-2ubuntu0.3 [381 kB]
+Get:154 http://archive.ubuntu.com/ubuntu jammy/main amd64 libsm6 amd64 2:1.2.3-1build2 [16.7 kB]
+Get:155 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libtinfo-dev amd64 6.3-2ubuntu0.3 [778 B]
+Get:156 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-xkb1 amd64 1.14-3ubuntu3 [32.8 kB]
+Get:157 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxi6 amd64 2:1.8-1ubuntu0.1 [33.2 kB]
+Get:158 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxkbcommon0 amd64 1.4.0-1 [125 kB]
+Get:159 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxkbcommon-x11-0 amd64 1.4.0-1 [14.4 kB]
+Get:160 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxml2-dev amd64 2.9.13+dfsg-1ubuntu0.14 [805 kB]
+Get:161 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxrender1 amd64 1:0.9.10-1ubuntu0.22.04.1 [19.8 kB]
+Get:162 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 llvm-14-runtime amd64 1:14.0.0-1ubuntu1.1 [484 kB]
+Get:163 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpfm4 amd64 4.11.1+git32-gd0b85fb-1ubuntu0.1 [345 kB]
+Get:164 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 llvm-14 amd64 1:14.0.0-1ubuntu1.1 [12.7 MB]
+Get:165 http://archive.ubuntu.com/ubuntu jammy/main amd64 libffi-dev amd64 3.4.2-4 [63.7 kB]
+Get:166 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3-pygments all 2.11.2+dfsg-2ubuntu0.1 [750 kB]
+Get:167 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 llvm-14-tools amd64 1:14.0.0-1ubuntu1.1 [404 kB]
+Get:168 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libz3-4 amd64 4.8.12-1 [5766 kB]
+Get:169 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libz3-dev amd64 4.8.12-1 [72.2 kB]
+Get:170 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 llvm-14-dev amd64 1:14.0.0-1ubuntu1.1 [37.8 MB]
+Get:171 http://archive.ubuntu.com/ubuntu jammy/main amd64 pkg-config amd64 0.29.2-1ubuntu3 [48.2 kB]
+Get:172 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 unzip amd64 6.0-26ubuntu3.2 [175 kB]
+Get:173 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libeigen3-dev all 3.4.0-2ubuntu2 [1056 kB]
+Get:174 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgl1-mesa-dev amd64 23.2.1-1ubuntu3.1~22.04.4 [7012 B]
 debconf: delaying package configuration, since apt-utils is not installed
-Fetched 75.9 MB in 1s (60.1 MB/s)
+Fetched 264 MB in 3s (94.2 MB/s)
 (Reading database ... 
 [1A(Reading database ... 5%
 [1A(Reading database ... 10%
@@ -251,13 +291,24 @@ Fetched 75.9 MB in 1s (60.1 MB/s)
 [1A(Reading database ... 20%
 [1A(Reading database ... 25%
 [1A(Reading database ... 30%
-[1A(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%
-[1A(Reading database ... 95%(Reading database ... 100%(Reading database ... 14807 files and directories currently installed.)
-Preparing to unpack .../libatomic1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+[1A(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14807 files and directories currently installed.)
+Preparing to unpack .../0-libc6-dev_2.35-0ubuntu3.18_amd64.deb ...
+Unpacking libc6-dev:amd64 (2.35-0ubuntu3.18) over (2.35-0ubuntu3.7) ...
+Preparing to unpack .../1-libc-dev-bin_2.35-0ubuntu3.18_amd64.deb ...
+Unpacking libc-dev-bin (2.35-0ubuntu3.18) over (2.35-0ubuntu3.7) ...
+Preparing to unpack .../2-libatomic1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
 Unpacking libatomic1:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
-Preparing to unpack .../libubsan1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+Preparing to unpack .../3-libubsan1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
 Unpacking libubsan1:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
-Preparing to unpack .../gcc-12-base_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+Preparing to unpack .../4-libquadmath0_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking libquadmath0:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+Preparing to unpack .../5-liblsan0_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking liblsan0:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+Preparing to unpack .../6-libitm1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking libitm1:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+Preparing to unpack .../7-libgomp1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking libgomp1:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+Preparing to unpack .../8-gcc-12-base_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
 Unpacking gcc-12-base:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
 Setting up gcc-12-base:amd64 (12.3.0-1ubuntu1~22.04.3) ...
 (Reading database ... 
@@ -268,6 +319,20 @@ Setting up gcc-12-base:amd64 (12.3.0-1ubuntu1~22.04.3) ...
 [1A(Reading database ... 25%
 [1A(Reading database ... 30%
 [1A(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14807 files and directories currently installed.)
+Preparing to unpack .../libgcc-s1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking libgcc-s1:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
+Setting up libgcc-s1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+(Reading database ... 
+[1A(Reading database ... 5%
+[1A(Reading database ... 10%
+[1A(Reading database ... 15%
+[1A(Reading database ... 20%
+[1A(Reading database ... 25%
+[1A(Reading database ... 30%
+[1A(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%
+[1A(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14807 files and directories currently installed.)
+Preparing to unpack .../libcc1-0_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking libcc1-0:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
 Preparing to unpack .../libstdc++6_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
 Unpacking libstdc++6:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
 Setting up libstdc++6:amd64 (12.3.0-1ubuntu1~22.04.3) ...
@@ -279,20 +344,16 @@ Setting up libstdc++6:amd64 (12.3.0-1ubuntu1~22.04.3) ...
 [1A(Reading database ... 25%
 [1A(Reading database ... 30%
 [1A(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14807 files and directories currently installed.)
-Preparing to unpack .../0-libquadmath0_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
-Unpacking libquadmath0:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
-Preparing to unpack .../1-liblsan0_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
-Unpacking liblsan0:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
-Preparing to unpack .../2-libitm1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
-Unpacking libitm1:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
-Preparing to unpack .../3-libgomp1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
-Unpacking libgomp1:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
-Preparing to unpack .../4-libcc1-0_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
-Unpacking libcc1-0:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
-Preparing to unpack .../5-libgcc-s1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
-Unpacking libgcc-s1:amd64 (12.3.0-1ubuntu1~22.04.3) over (12.3.0-1ubuntu1~22.04) ...
-Setting up libgcc-s1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
-Selecting previously unselected package less.
+Preparing to unpack .../libc6_2.35-0ubuntu3.18_amd64.deb ...
+debconf: unable to initialize frontend: Dialog
+debconf: (No usable dialog-like program is installed, so the dialog based frontend cannot be used. at /usr/share/perl5/Debconf/FrontEnd/Dialog.pm line 78.)
+debconf: falling back to frontend: Readline
+Unpacking libc6:amd64 (2.35-0ubuntu3.18) over (2.35-0ubuntu3.7) ...
+Setting up libc6:amd64 (2.35-0ubuntu3.18) ...
+debconf: unable to initialize frontend: Dialog
+debconf: (No usable dialog-like program is installed, so the dialog based frontend cannot be used. at /usr/share/perl5/Debconf/FrontEnd/Dialog.pm line 78.)
+debconf: falling back to frontend: Readline
+Selecting previously unselected package libpython3.10-minimal:amd64.
 (Reading database ... 
 [1A(Reading database ... 5%
 [1A(Reading database ... 10%
@@ -300,22 +361,83 @@ Selecting previously unselected package less.
 [1A(Reading database ... 20%
 [1A(Reading database ... 25%
 [1A(Reading database ... 30%
-[1A(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%
-[1A(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14807 files and directories currently installed.)
-Preparing to unpack .../000-less_590-1ubuntu0.22.04.3_amd64.deb ...
+[1A(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 14807 files and directories currently installed.)
+Preparing to unpack .../libpython3.10-minimal_3.10.12-1~22.04.18_amd64.deb ...
+Unpacking libpython3.10-minimal:amd64 (3.10.12-1~22.04.18) ...
+Selecting previously unselected package libexpat1:amd64.
+Preparing to unpack .../libexpat1_2.4.7-1ubuntu0.10_amd64.deb ...
+Unpacking libexpat1:amd64 (2.4.7-1ubuntu0.10) ...
+Selecting previously unselected package python3.10-minimal.
+Preparing to unpack .../python3.10-minimal_3.10.12-1~22.04.18_amd64.deb ...
+Unpacking python3.10-minimal (3.10.12-1~22.04.18) ...
+Setting up libpython3.10-minimal:amd64 (3.10.12-1~22.04.18) ...
+Setting up libexpat1:amd64 (2.4.7-1ubuntu0.10) ...
+Setting up python3.10-minimal (3.10.12-1~22.04.18) ...
+Selecting previously unselected package python3-minimal.
+(Reading database ... 
+[1A(Reading database ... 5%
+[1A(Reading database ... 10%
+[1A(Reading database ... 15%
+[1A(Reading database ... 20%
+[1A(Reading database ... 25%
+[1A(Reading database ... 30%
+[1A(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 15111 files and directories currently installed.)
+Preparing to unpack .../0-python3-minimal_3.10.6-1~22.04.1_amd64.deb ...
+Unpacking python3-minimal (3.10.6-1~22.04.1) ...
+Selecting previously unselected package media-types.
+Preparing to unpack .../1-media-types_7.0.0_all.deb ...
+Unpacking media-types (7.0.0) ...
+Selecting previously unselected package libmpdec3:amd64.
+Preparing to unpack .../2-libmpdec3_2.5.1-2build2_amd64.deb ...
+Unpacking libmpdec3:amd64 (2.5.1-2build2) ...
+Preparing to unpack .../3-libncurses6_6.3-2ubuntu0.3_amd64.deb ...
+Unpacking libncurses6:amd64 (6.3-2ubuntu0.3) over (6.3-2ubuntu0.1) ...
+Preparing to unpack .../4-libncursesw6_6.3-2ubuntu0.3_amd64.deb ...
+Unpacking libncursesw6:amd64 (6.3-2ubuntu0.3) over (6.3-2ubuntu0.1) ...
+Preparing to unpack .../5-libtinfo6_6.3-2ubuntu0.3_amd64.deb ...
+Unpacking libtinfo6:amd64 (6.3-2ubuntu0.3) over (6.3-2ubuntu0.1) ...
+Setting up libtinfo6:amd64 (6.3-2ubuntu0.3) ...
+Selecting previously unselected package libpython3.10-stdlib:amd64.
+(Reading database ... 
+[1A(Reading database ... 5%
+[1A(Reading database ... 10%
+[1A(Reading database ... 15%
+[1A(Reading database ... 20%
+[1A(Reading database ... 25%
+[1A(Reading database ... 30%
+[1A(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 15145 files and directories currently installed.)
+Preparing to unpack .../libpython3.10-stdlib_3.10.12-1~22.04.18_amd64.deb ...
+Unpacking libpython3.10-stdlib:amd64 (3.10.12-1~22.04.18) ...
+Selecting previously unselected package python3.10.
+Preparing to unpack .../python3.10_3.10.12-1~22.04.18_amd64.deb ...
+Unpacking python3.10 (3.10.12-1~22.04.18) ...
+Selecting previously unselected package libpython3-stdlib:amd64.
+Preparing to unpack .../libpython3-stdlib_3.10.6-1~22.04.1_amd64.deb ...
+Unpacking libpython3-stdlib:amd64 (3.10.6-1~22.04.1) ...
+Setting up python3-minimal (3.10.6-1~22.04.1) ...
+Selecting previously unselected package python3.
+(Reading database ... 
+[1A(Reading database ... 5%
+[1A(Reading database ... 10%
+[1A(Reading database ... 15%
+[1A(Reading database ... 20%
+[1A(Reading database ... 25%
+[1A(Reading database ... 30%
+[1A(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 15512 files and directories currently installed.)
+Preparing to unpack .../000-python3_3.10.6-1~22.04.1_amd64.deb ...
+Unpacking python3 (3.10.6-1~22.04.1) ...
+Selecting previously unselected package less.
+Preparing to unpack .../001-less_590-1ubuntu0.22.04.3_amd64.deb ...
 Unpacking less (590-1ubuntu0.22.04.3) ...
 Selecting previously unselected package libmd0:amd64.
-Preparing to unpack .../001-libmd0_1.0.4-1build1_amd64.deb ...
+Preparing to unpack .../002-libmd0_1.0.4-1build1_amd64.deb ...
 Unpacking libmd0:amd64 (1.0.4-1build1) ...
 Selecting previously unselected package libbsd0:amd64.
-Preparing to unpack .../002-libbsd0_0.11.5-1_amd64.deb ...
+Preparing to unpack .../003-libbsd0_0.11.5-1_amd64.deb ...
 Unpacking libbsd0:amd64 (0.11.5-1) ...
 Selecting previously unselected package libelf1:amd64.
-Preparing to unpack .../003-libelf1_0.186-1ubuntu0.2_amd64.deb ...
+Preparing to unpack .../004-libelf1_0.186-1ubuntu0.2_amd64.deb ...
 Unpacking libelf1:amd64 (0.186-1ubuntu0.2) ...
-Selecting previously unselected package libexpat1:amd64.
-Preparing to unpack .../004-libexpat1_2.4.7-1ubuntu0.10_amd64.deb ...
-Unpacking libexpat1:amd64 (2.4.7-1ubuntu0.10) ...
 Selecting previously unselected package libglib2.0-0:amd64.
 Preparing to unpack .../005-libglib2.0-0_2.72.4-0ubuntu2.11_amd64.deb ...
 Unpacking libglib2.0-0:amd64 (2.72.4-0ubuntu2.11) ...
@@ -328,307 +450,421 @@ Unpacking libicu70:amd64 (70.1-2) ...
 Selecting previously unselected package libxml2:amd64.
 Preparing to unpack .../008-libxml2_2.9.13+dfsg-1ubuntu0.14_amd64.deb ...
 Unpacking libxml2:amd64 (2.9.13+dfsg-1ubuntu0.14) ...
+Selecting previously unselected package libyaml-0-2:amd64.
+Preparing to unpack .../009-libyaml-0-2_0.2.2-1build2_amd64.deb ...
+Unpacking libyaml-0-2:amd64 (0.2.2-1build2) ...
+Selecting previously unselected package python3-pkg-resources.
+Preparing to unpack .../010-python3-pkg-resources_59.6.0-1.2ubuntu0.22.04.3_all.deb ...
+Unpacking python3-pkg-resources (59.6.0-1.2ubuntu0.22.04.3) ...
+Selecting previously unselected package python3-yaml.
+Preparing to unpack .../011-python3-yaml_5.4.1-1ubuntu1_amd64.deb ...
+Unpacking python3-yaml (5.4.1-1ubuntu1) ...
 Selecting previously unselected package shared-mime-info.
-Preparing to unpack .../009-shared-mime-info_2.1-2_amd64.deb ...
+Preparing to unpack .../012-shared-mime-info_2.1-2_amd64.deb ...
 Unpacking shared-mime-info (2.1-2) ...
 Selecting previously unselected package xdg-user-dirs.
-Preparing to unpack .../010-xdg-user-dirs_0.17-2ubuntu4_amd64.deb ...
+Preparing to unpack .../013-xdg-user-dirs_0.17-2ubuntu4_amd64.deb ...
 Unpacking xdg-user-dirs (0.17-2ubuntu4) ...
 Selecting previously unselected package xkb-data.
-Preparing to unpack .../011-xkb-data_2.33-1_all.deb ...
+Preparing to unpack .../014-xkb-data_2.33-1_all.deb ...
 Unpacking xkb-data (2.33-1) ...
 Selecting previously unselected package libcbor0.8:amd64.
-Preparing to unpack .../012-libcbor0.8_0.8.0-2ubuntu1_amd64.deb ...
+Preparing to unpack .../015-libcbor0.8_0.8.0-2ubuntu1_amd64.deb ...
 Unpacking libcbor0.8:amd64 (0.8.0-2ubuntu1) ...
 Selecting previously unselected package libdrm-common.
-Preparing to unpack .../013-libdrm-common_2.4.113-2~ubuntu0.22.04.1_all.deb ...
+Preparing to unpack .../016-libdrm-common_2.4.113-2~ubuntu0.22.04.1_all.deb ...
 Unpacking libdrm-common (2.4.113-2~ubuntu0.22.04.1) ...
 Selecting previously unselected package libdrm2:amd64.
-Preparing to unpack .../014-libdrm2_2.4.113-2~ubuntu0.22.04.1_amd64.deb ...
+Preparing to unpack .../017-libdrm2_2.4.113-2~ubuntu0.22.04.1_amd64.deb ...
 Unpacking libdrm2:amd64 (2.4.113-2~ubuntu0.22.04.1) ...
 Selecting previously unselected package libedit2:amd64.
-Preparing to unpack .../015-libedit2_3.1-20210910-1build1_amd64.deb ...
+Preparing to unpack .../018-libedit2_3.1-20210910-1build1_amd64.deb ...
 Unpacking libedit2:amd64 (3.1-20210910-1build1) ...
 Selecting previously unselected package libfido2-1:amd64.
-Preparing to unpack .../016-libfido2-1_1.10.0-1_amd64.deb ...
+Preparing to unpack .../019-libfido2-1_1.10.0-1_amd64.deb ...
 Unpacking libfido2-1:amd64 (1.10.0-1) ...
 Selecting previously unselected package libnghttp2-14:amd64.
-Preparing to unpack .../017-libnghttp2-14_1.43.0-1ubuntu0.4_amd64.deb ...
+Preparing to unpack .../020-libnghttp2-14_1.43.0-1ubuntu0.4_amd64.deb ...
 Unpacking libnghttp2-14:amd64 (1.43.0-1ubuntu0.4) ...
+Selecting previously unselected package libpipeline1:amd64.
+Preparing to unpack .../021-libpipeline1_1.5.5-1_amd64.deb ...
+Unpacking libpipeline1:amd64 (1.5.5-1) ...
 Selecting previously unselected package libpsl5:amd64.
-Preparing to unpack .../018-libpsl5_0.21.0-1.2build2_amd64.deb ...
+Preparing to unpack .../022-libpsl5_0.21.0-1.2build2_amd64.deb ...
 Unpacking libpsl5:amd64 (0.21.0-1.2build2) ...
 Selecting previously unselected package libuv1:amd64.
-Preparing to unpack .../019-libuv1_1.43.0-1ubuntu0.1_amd64.deb ...
+Preparing to unpack .../023-libuv1_1.43.0-1ubuntu0.1_amd64.deb ...
 Unpacking libuv1:amd64 (1.43.0-1ubuntu0.1) ...
 Selecting previously unselected package libxau6:amd64.
-Preparing to unpack .../020-libxau6_1%3a1.0.9-1build5_amd64.deb ...
+Preparing to unpack .../024-libxau6_1%3a1.0.9-1build5_amd64.deb ...
 Unpacking libxau6:amd64 (1:1.0.9-1build5) ...
 Selecting previously unselected package libxdmcp6:amd64.
-Preparing to unpack .../021-libxdmcp6_1%3a1.1.3-0ubuntu5_amd64.deb ...
+Preparing to unpack .../025-libxdmcp6_1%3a1.1.3-0ubuntu5_amd64.deb ...
 Unpacking libxdmcp6:amd64 (1:1.1.3-0ubuntu5) ...
 Selecting previously unselected package libxcb1:amd64.
-Preparing to unpack .../022-libxcb1_1.14-3ubuntu3_amd64.deb ...
+Preparing to unpack .../026-libxcb1_1.14-3ubuntu3_amd64.deb ...
 Unpacking libxcb1:amd64 (1.14-3ubuntu3) ...
 Selecting previously unselected package libx11-data.
-Preparing to unpack .../023-libx11-data_2%3a1.7.5-1ubuntu0.4_all.deb ...
+Preparing to unpack .../027-libx11-data_2%3a1.7.5-1ubuntu0.4_all.deb ...
 Unpacking libx11-data (2:1.7.5-1ubuntu0.4) ...
 Selecting previously unselected package libx11-6:amd64.
-Preparing to unpack .../024-libx11-6_2%3a1.7.5-1ubuntu0.4_amd64.deb ...
+Preparing to unpack .../028-libx11-6_2%3a1.7.5-1ubuntu0.4_amd64.deb ...
 Unpacking libx11-6:amd64 (2:1.7.5-1ubuntu0.4) ...
 Selecting previously unselected package libxext6:amd64.
-Preparing to unpack .../025-libxext6_2%3a1.3.4-1build1_amd64.deb ...
+Preparing to unpack .../029-libxext6_2%3a1.3.4-1build1_amd64.deb ...
 Unpacking libxext6:amd64 (2:1.3.4-1build1) ...
 Selecting previously unselected package libxmuu1:amd64.
-Preparing to unpack .../026-libxmuu1_2%3a1.1.3-3_amd64.deb ...
+Preparing to unpack .../030-libxmuu1_2%3a1.1.3-3_amd64.deb ...
 Unpacking libxmuu1:amd64 (2:1.1.3-3) ...
 Selecting previously unselected package openssh-client.
-Preparing to unpack .../027-openssh-client_1%3a8.9p1-3ubuntu0.18_amd64.deb ...
+Preparing to unpack .../031-openssh-client_1%3a8.9p1-3ubuntu0.18_amd64.deb ...
 Unpacking openssh-client (1:8.9p1-3ubuntu0.18) ...
 Selecting previously unselected package publicsuffix.
-Preparing to unpack .../028-publicsuffix_20211207.1025-1_all.deb ...
+Preparing to unpack .../032-publicsuffix_20211207.1025-1_all.deb ...
 Unpacking publicsuffix (20211207.1025-1) ...
 Selecting previously unselected package wget.
-Preparing to unpack .../029-wget_1.21.2-2ubuntu1.5_amd64.deb ...
+Preparing to unpack .../033-wget_1.21.2-2ubuntu1.5_amd64.deb ...
 Unpacking wget (1.21.2-2ubuntu1.5) ...
 Selecting previously unselected package xauth.
-Preparing to unpack .../030-xauth_1%3a1.1-1build2_amd64.deb ...
+Preparing to unpack .../034-xauth_1%3a1.1-1build2_amd64.deb ...
 Unpacking xauth (1:1.1-1build2) ...
+Selecting previously unselected package binfmt-support.
+Preparing to unpack .../035-binfmt-support_2.2.1-2_amd64.deb ...
+Unpacking binfmt-support (2.2.1-2) ...
+Selecting previously unselected package libllvm14:amd64.
+Preparing to unpack .../036-libllvm14_1%3a14.0.0-1ubuntu1.1_amd64.deb ...
+Unpacking libllvm14:amd64 (1:14.0.0-1ubuntu1.1) ...
+Selecting previously unselected package libclang-cpp14.
+Preparing to unpack .../037-libclang-cpp14_1%3a14.0.0-1ubuntu1.1_amd64.deb ...
+Unpacking libclang-cpp14 (1:14.0.0-1ubuntu1.1) ...
+Preparing to unpack .../038-libasan6_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking libasan6:amd64 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+Preparing to unpack .../039-g++-11_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking g++-11 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+Preparing to unpack .../040-gcc-11_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking gcc-11 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+Preparing to unpack .../041-libstdc++-11-dev_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking libstdc++-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+Preparing to unpack .../042-libgcc-11-dev_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking libgcc-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+Preparing to unpack .../043-libtsan0_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking libtsan0:amd64 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+Preparing to unpack .../044-cpp-11_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking cpp-11 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+Preparing to unpack .../045-gcc-11-base_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking gcc-11-base:amd64 (11.4.0-1ubuntu1~22.04.3) over (11.4.0-1ubuntu1~22.04) ...
+Selecting previously unselected package libgc1:amd64.
+Preparing to unpack .../046-libgc1_1%3a8.0.6-1.1build1_amd64.deb ...
+Unpacking libgc1:amd64 (1:8.0.6-1.1build1) ...
+Selecting previously unselected package libobjc4:amd64.
+Preparing to unpack .../047-libobjc4_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking libobjc4:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+Selecting previously unselected package libobjc-11-dev:amd64.
+Preparing to unpack .../048-libobjc-11-dev_11.4.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking libobjc-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+Selecting previously unselected package libc6-i386.
+Preparing to unpack .../049-libc6-i386_2.35-0ubuntu3.18_amd64.deb ...
+Unpacking libc6-i386 (2.35-0ubuntu3.18) ...
+Selecting previously unselected package lib32gcc-s1.
+Preparing to unpack .../050-lib32gcc-s1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking lib32gcc-s1 (12.3.0-1ubuntu1~22.04.3) ...
+Selecting previously unselected package lib32stdc++6.
+Preparing to unpack .../051-lib32stdc++6_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
+Unpacking lib32stdc++6 (12.3.0-1ubuntu1~22.04.3) ...
+Selecting previously unselected package libclang-common-14-dev.
+Preparing to unpack .../052-libclang-common-14-dev_1%3a14.0.0-1ubuntu1.1_amd64.deb ...
+Unpacking libclang-common-14-dev (1:14.0.0-1ubuntu1.1) ...
+Selecting previously unselected package llvm-14-linker-tools.
+Preparing to unpack .../053-llvm-14-linker-tools_1%3a14.0.0-1ubuntu1.1_amd64.deb ...
+Unpacking llvm-14-linker-tools (1:14.0.0-1ubuntu1.1) ...
+Selecting previously unselected package libclang1-14.
+Preparing to unpack .../054-libclang1-14_1%3a14.0.0-1ubuntu1.1_amd64.deb ...
+Unpacking libclang1-14 (1:14.0.0-1ubuntu1.1) ...
+Selecting previously unselected package clang-14.
+Preparing to unpack .../055-clang-14_1%3a14.0.0-1ubuntu1.1_amd64.deb ...
+Unpacking clang-14 (1:14.0.0-1ubuntu1.1) ...
+Selecting previously unselected package clang.
+Preparing to unpack .../056-clang_1%3a14.0-55~exp2_amd64.deb ...
+Unpacking clang (1:14.0-55~exp2) ...
 Selecting previously unselected package libarchive13:amd64.
-Preparing to unpack .../031-libarchive13_3.6.0-1ubuntu1.9_amd64.deb ...
+Preparing to unpack .../057-libarchive13_3.6.0-1ubuntu1.9_amd64.deb ...
 Unpacking libarchive13:amd64 (3.6.0-1ubuntu1.9) ...
 Selecting previously unselected package libbrotli1:amd64.
-Preparing to unpack .../032-libbrotli1_1.0.9-2ubuntu0.1_amd64.deb ...
+Preparing to unpack .../058-libbrotli1_1.0.9-2ubuntu0.1_amd64.deb ...
 Unpacking libbrotli1:amd64 (1.0.9-2ubuntu0.1) ...
 Selecting previously unselected package librtmp1:amd64.
-Preparing to unpack .../033-librtmp1_2.4+20151223.gitfa8646d.1-2build4_amd64.deb ...
+Preparing to unpack .../059-librtmp1_2.4+20151223.gitfa8646d.1-2build4_amd64.deb ...
 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build4) ...
 Selecting previously unselected package libssh-4:amd64.
-Preparing to unpack .../034-libssh-4_0.9.6-2ubuntu0.22.04.9_amd64.deb ...
+Preparing to unpack .../060-libssh-4_0.9.6-2ubuntu0.22.04.9_amd64.deb ...
 Unpacking libssh-4:amd64 (0.9.6-2ubuntu0.22.04.9) ...
 Selecting previously unselected package libcurl4:amd64.
-Preparing to unpack .../035-libcurl4_7.81.0-1ubuntu1.30_amd64.deb ...
+Preparing to unpack .../061-libcurl4_7.81.0-1ubuntu1.30_amd64.deb ...
 Unpacking libcurl4:amd64 (7.81.0-1ubuntu1.30) ...
 Selecting previously unselected package libjsoncpp25:amd64.
-Preparing to unpack .../036-libjsoncpp25_1.9.5-3_amd64.deb ...
+Preparing to unpack .../062-libjsoncpp25_1.9.5-3_amd64.deb ...
 Unpacking libjsoncpp25:amd64 (1.9.5-3) ...
 Selecting previously unselected package librhash0:amd64.
-Preparing to unpack .../037-librhash0_1.4.2-1ubuntu1_amd64.deb ...
+Preparing to unpack .../063-librhash0_1.4.2-1ubuntu1_amd64.deb ...
 Unpacking librhash0:amd64 (1.4.2-1ubuntu1) ...
 Selecting previously unselected package dh-elpa-helper.
-Preparing to unpack .../038-dh-elpa-helper_2.0.9ubuntu1_all.deb ...
+Preparing to unpack .../064-dh-elpa-helper_2.0.9ubuntu1_all.deb ...
 Unpacking dh-elpa-helper (2.0.9ubuntu1) ...
 Selecting previously unselected package emacsen-common.
-Preparing to unpack .../039-emacsen-common_3.0.4_all.deb ...
+Preparing to unpack .../065-emacsen-common_3.0.4_all.deb ...
 Unpacking emacsen-common (3.0.4) ...
 Selecting previously unselected package cmake-data.
-Preparing to unpack .../040-cmake-data_3.22.1-1ubuntu1.22.04.2_all.deb ...
+Preparing to unpack .../066-cmake-data_3.22.1-1ubuntu1.22.04.2_all.deb ...
 Unpacking cmake-data (3.22.1-1ubuntu1.22.04.2) ...
 Selecting previously unselected package cmake.
-Preparing to unpack .../041-cmake_3.22.1-1ubuntu1.22.04.2_amd64.deb ...
+Preparing to unpack .../067-cmake_3.22.1-1ubuntu1.22.04.2_amd64.deb ...
 Unpacking cmake (3.22.1-1ubuntu1.22.04.2) ...
 Selecting previously unselected package libcurl3-gnutls:amd64.
-Preparing to unpack .../042-libcurl3-gnutls_7.81.0-1ubuntu1.30_amd64.deb ...
+Preparing to unpack .../068-libcurl3-gnutls_7.81.0-1ubuntu1.30_amd64.deb ...
 Unpacking libcurl3-gnutls:amd64 (7.81.0-1ubuntu1.30) ...
 Selecting previously unselected package liberror-perl.
-Preparing to unpack .../043-liberror-perl_0.17029-1_all.deb ...
+Preparing to unpack .../069-liberror-perl_0.17029-1_all.deb ...
 Unpacking liberror-perl (0.17029-1) ...
 Selecting previously unselected package git-man.
-Preparing to unpack .../044-git-man_1%3a2.34.1-1ubuntu1.18_all.deb ...
+Preparing to unpack .../070-git-man_1%3a2.34.1-1ubuntu1.18_all.deb ...
 Unpacking git-man (1:2.34.1-1ubuntu1.18) ...
 Selecting previously unselected package git.
-Preparing to unpack .../045-git_1%3a2.34.1-1ubuntu1.18_amd64.deb ...
+Preparing to unpack .../071-git_1%3a2.34.1-1ubuntu1.18_amd64.deb ...
 Unpacking git (1:2.34.1-1ubuntu1.18) ...
+Selecting previously unselected package icu-devtools.
+Preparing to unpack .../072-icu-devtools_70.1-2_amd64.deb ...
+Unpacking icu-devtools (70.1-2) ...
 Selecting previously unselected package libdrm-amdgpu1:amd64.
-Preparing to unpack .../046-libdrm-amdgpu1_2.4.113-2~ubuntu0.22.04.1_amd64.deb ...
+Preparing to unpack .../073-libdrm-amdgpu1_2.4.113-2~ubuntu0.22.04.1_amd64.deb ...
 Unpacking libdrm-amdgpu1:amd64 (2.4.113-2~ubuntu0.22.04.1) ...
 Selecting previously unselected package libpciaccess0:amd64.
-Preparing to unpack .../047-libpciaccess0_0.16-3_amd64.deb ...
+Preparing to unpack .../074-libpciaccess0_0.16-3_amd64.deb ...
 Unpacking libpciaccess0:amd64 (0.16-3) ...
 Selecting previously unselected package libdrm-intel1:amd64.
-Preparing to unpack .../048-libdrm-intel1_2.4.113-2~ubuntu0.22.04.1_amd64.deb ...
+Preparing to unpack .../075-libdrm-intel1_2.4.113-2~ubuntu0.22.04.1_amd64.deb ...
 Unpacking libdrm-intel1:amd64 (2.4.113-2~ubuntu0.22.04.1) ...
 Selecting previously unselected package libdrm-nouveau2:amd64.
-Preparing to unpack .../049-libdrm-nouveau2_2.4.113-2~ubuntu0.22.04.1_amd64.deb ...
+Preparing to unpack .../076-libdrm-nouveau2_2.4.113-2~ubuntu0.22.04.1_amd64.deb ...
 Unpacking libdrm-nouveau2:amd64 (2.4.113-2~ubuntu0.22.04.1) ...
 Selecting previously unselected package libdrm-radeon1:amd64.
-Preparing to unpack .../050-libdrm-radeon1_2.4.113-2~ubuntu0.22.04.1_amd64.deb ...
+Preparing to unpack .../077-libdrm-radeon1_2.4.113-2~ubuntu0.22.04.1_amd64.deb ...
 Unpacking libdrm-radeon1:amd64 (2.4.113-2~ubuntu0.22.04.1) ...
 Selecting previously unselected package libglvnd0:amd64.
-Preparing to unpack .../051-libglvnd0_1.4.0-1_amd64.deb ...
+Preparing to unpack .../078-libglvnd0_1.4.0-1_amd64.deb ...
 Unpacking libglvnd0:amd64 (1.4.0-1) ...
 Selecting previously unselected package libwayland-server0:amd64.
-Preparing to unpack .../052-libwayland-server0_1.20.0-1ubuntu0.1_amd64.deb ...
+Preparing to unpack .../079-libwayland-server0_1.20.0-1ubuntu0.1_amd64.deb ...
 Unpacking libwayland-server0:amd64 (1.20.0-1ubuntu0.1) ...
 Selecting previously unselected package libxcb-randr0:amd64.
-Preparing to unpack .../053-libxcb-randr0_1.14-3ubuntu3_amd64.deb ...
+Preparing to unpack .../080-libxcb-randr0_1.14-3ubuntu3_amd64.deb ...
 Unpacking libxcb-randr0:amd64 (1.14-3ubuntu3) ...
 Selecting previously unselected package libgbm1:amd64.
-Preparing to unpack .../054-libgbm1_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+Preparing to unpack .../081-libgbm1_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
 Unpacking libgbm1:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
 Selecting previously unselected package libglapi-mesa:amd64.
-Preparing to unpack .../055-libglapi-mesa_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+Preparing to unpack .../082-libglapi-mesa_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
 Unpacking libglapi-mesa:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
 Selecting previously unselected package libwayland-client0:amd64.
-Preparing to unpack .../056-libwayland-client0_1.20.0-1ubuntu0.1_amd64.deb ...
+Preparing to unpack .../083-libwayland-client0_1.20.0-1ubuntu0.1_amd64.deb ...
 Unpacking libwayland-client0:amd64 (1.20.0-1ubuntu0.1) ...
 Selecting previously unselected package libx11-xcb1:amd64.
-Preparing to unpack .../057-libx11-xcb1_2%3a1.7.5-1ubuntu0.4_amd64.deb ...
+Preparing to unpack .../084-libx11-xcb1_2%3a1.7.5-1ubuntu0.4_amd64.deb ...
 Unpacking libx11-xcb1:amd64 (2:1.7.5-1ubuntu0.4) ...
 Selecting previously unselected package libxcb-dri2-0:amd64.
-Preparing to unpack .../058-libxcb-dri2-0_1.14-3ubuntu3_amd64.deb ...
+Preparing to unpack .../085-libxcb-dri2-0_1.14-3ubuntu3_amd64.deb ...
 Unpacking libxcb-dri2-0:amd64 (1.14-3ubuntu3) ...
 Selecting previously unselected package libxcb-dri3-0:amd64.
-Preparing to unpack .../059-libxcb-dri3-0_1.14-3ubuntu3_amd64.deb ...
+Preparing to unpack .../086-libxcb-dri3-0_1.14-3ubuntu3_amd64.deb ...
 Unpacking libxcb-dri3-0:amd64 (1.14-3ubuntu3) ...
 Selecting previously unselected package libxcb-present0:amd64.
-Preparing to unpack .../060-libxcb-present0_1.14-3ubuntu3_amd64.deb ...
+Preparing to unpack .../087-libxcb-present0_1.14-3ubuntu3_amd64.deb ...
 Unpacking libxcb-present0:amd64 (1.14-3ubuntu3) ...
 Selecting previously unselected package libxcb-sync1:amd64.
-Preparing to unpack .../061-libxcb-sync1_1.14-3ubuntu3_amd64.deb ...
+Preparing to unpack .../088-libxcb-sync1_1.14-3ubuntu3_amd64.deb ...
 Unpacking libxcb-sync1:amd64 (1.14-3ubuntu3) ...
 Selecting previously unselected package libxcb-xfixes0:amd64.
-Preparing to unpack .../062-libxcb-xfixes0_1.14-3ubuntu3_amd64.deb ...
+Preparing to unpack .../089-libxcb-xfixes0_1.14-3ubuntu3_amd64.deb ...
 Unpacking libxcb-xfixes0:amd64 (1.14-3ubuntu3) ...
 Selecting previously unselected package libxshmfence1:amd64.
-Preparing to unpack .../063-libxshmfence1_1.3-1build4_amd64.deb ...
+Preparing to unpack .../090-libxshmfence1_1.3-1build4_amd64.deb ...
 Unpacking libxshmfence1:amd64 (1.3-1build4) ...
 Selecting previously unselected package libegl-mesa0:amd64.
-Preparing to unpack .../064-libegl-mesa0_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+Preparing to unpack .../091-libegl-mesa0_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
 Unpacking libegl-mesa0:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
 Selecting previously unselected package libegl1:amd64.
-Preparing to unpack .../065-libegl1_1.4.0-1_amd64.deb ...
+Preparing to unpack .../092-libegl1_1.4.0-1_amd64.deb ...
 Unpacking libegl1:amd64 (1.4.0-1) ...
 Selecting previously unselected package libxcb-glx0:amd64.
-Preparing to unpack .../066-libxcb-glx0_1.14-3ubuntu3_amd64.deb ...
+Preparing to unpack .../093-libxcb-glx0_1.14-3ubuntu3_amd64.deb ...
 Unpacking libxcb-glx0:amd64 (1.14-3ubuntu3) ...
 Selecting previously unselected package libxcb-shm0:amd64.
-Preparing to unpack .../067-libxcb-shm0_1.14-3ubuntu3_amd64.deb ...
+Preparing to unpack .../094-libxcb-shm0_1.14-3ubuntu3_amd64.deb ...
 Unpacking libxcb-shm0:amd64 (1.14-3ubuntu3) ...
 Selecting previously unselected package libxfixes3:amd64.
-Preparing to unpack .../068-libxfixes3_1%3a6.0.0-1_amd64.deb ...
+Preparing to unpack .../095-libxfixes3_1%3a6.0.0-1_amd64.deb ...
 Unpacking libxfixes3:amd64 (1:6.0.0-1) ...
 Selecting previously unselected package libxxf86vm1:amd64.
-Preparing to unpack .../069-libxxf86vm1_1%3a1.1.4-1build3_amd64.deb ...
+Preparing to unpack .../096-libxxf86vm1_1%3a1.1.4-1build3_amd64.deb ...
 Unpacking libxxf86vm1:amd64 (1:1.1.4-1build3) ...
 Selecting previously unselected package libllvm15:amd64.
-Preparing to unpack .../070-libllvm15_1%3a15.0.7-0ubuntu0.22.04.3_amd64.deb ...
+Preparing to unpack .../097-libllvm15_1%3a15.0.7-0ubuntu0.22.04.3_amd64.deb ...
 Unpacking libllvm15:amd64 (1:15.0.7-0ubuntu0.22.04.3) ...
 Selecting previously unselected package libsensors-config.
-Preparing to unpack .../071-libsensors-config_1%3a3.6.0-7ubuntu1_all.deb ...
+Preparing to unpack .../098-libsensors-config_1%3a3.6.0-7ubuntu1_all.deb ...
 Unpacking libsensors-config (1:3.6.0-7ubuntu1) ...
 Selecting previously unselected package libsensors5:amd64.
-Preparing to unpack .../072-libsensors5_1%3a3.6.0-7ubuntu1_amd64.deb ...
+Preparing to unpack .../099-libsensors5_1%3a3.6.0-7ubuntu1_amd64.deb ...
 Unpacking libsensors5:amd64 (1:3.6.0-7ubuntu1) ...
 Selecting previously unselected package libgl1-mesa-dri:amd64.
-Preparing to unpack .../073-libgl1-mesa-dri_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+Preparing to unpack .../100-libgl1-mesa-dri_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
 Unpacking libgl1-mesa-dri:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
 Selecting previously unselected package libglx-mesa0:amd64.
-Preparing to unpack .../074-libglx-mesa0_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+Preparing to unpack .../101-libglx-mesa0_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
 Unpacking libglx-mesa0:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
 Selecting previously unselected package libglx0:amd64.
-Preparing to unpack .../075-libglx0_1.4.0-1_amd64.deb ...
+Preparing to unpack .../102-libglx0_1.4.0-1_amd64.deb ...
 Unpacking libglx0:amd64 (1.4.0-1) ...
 Selecting previously unselected package libgl1:amd64.
-Preparing to unpack .../076-libgl1_1.4.0-1_amd64.deb ...
+Preparing to unpack .../103-libgl1_1.4.0-1_amd64.deb ...
 Unpacking libgl1:amd64 (1.4.0-1) ...
 Selecting previously unselected package xorg-sgml-doctools.
-Preparing to unpack .../077-xorg-sgml-doctools_1%3a1.11-1.1_all.deb ...
+Preparing to unpack .../104-xorg-sgml-doctools_1%3a1.11-1.1_all.deb ...
 Unpacking xorg-sgml-doctools (1:1.11-1.1) ...
 Selecting previously unselected package x11proto-dev.
-Preparing to unpack .../078-x11proto-dev_2021.5-1_all.deb ...
+Preparing to unpack .../105-x11proto-dev_2021.5-1_all.deb ...
 Unpacking x11proto-dev (2021.5-1) ...
 Selecting previously unselected package libxau-dev:amd64.
-Preparing to unpack .../079-libxau-dev_1%3a1.0.9-1build5_amd64.deb ...
+Preparing to unpack .../106-libxau-dev_1%3a1.0.9-1build5_amd64.deb ...
 Unpacking libxau-dev:amd64 (1:1.0.9-1build5) ...
 Selecting previously unselected package libxdmcp-dev:amd64.
-Preparing to unpack .../080-libxdmcp-dev_1%3a1.1.3-0ubuntu5_amd64.deb ...
+Preparing to unpack .../107-libxdmcp-dev_1%3a1.1.3-0ubuntu5_amd64.deb ...
 Unpacking libxdmcp-dev:amd64 (1:1.1.3-0ubuntu5) ...
 Selecting previously unselected package xtrans-dev.
-Preparing to unpack .../081-xtrans-dev_1.4.0-1_all.deb ...
+Preparing to unpack .../108-xtrans-dev_1.4.0-1_all.deb ...
 Unpacking xtrans-dev (1.4.0-1) ...
 Selecting previously unselected package libpthread-stubs0-dev:amd64.
-Preparing to unpack .../082-libpthread-stubs0-dev_0.4-1build2_amd64.deb ...
+Preparing to unpack .../109-libpthread-stubs0-dev_0.4-1build2_amd64.deb ...
 Unpacking libpthread-stubs0-dev:amd64 (0.4-1build2) ...
 Selecting previously unselected package libxcb1-dev:amd64.
-Preparing to unpack .../083-libxcb1-dev_1.14-3ubuntu3_amd64.deb ...
+Preparing to unpack .../110-libxcb1-dev_1.14-3ubuntu3_amd64.deb ...
 Unpacking libxcb1-dev:amd64 (1.14-3ubuntu3) ...
 Selecting previously unselected package libx11-dev:amd64.
-Preparing to unpack .../084-libx11-dev_2%3a1.7.5-1ubuntu0.4_amd64.deb ...
+Preparing to unpack .../111-libx11-dev_2%3a1.7.5-1ubuntu0.4_amd64.deb ...
 Unpacking libx11-dev:amd64 (2:1.7.5-1ubuntu0.4) ...
 Selecting previously unselected package libglx-dev:amd64.
-Preparing to unpack .../085-libglx-dev_1.4.0-1_amd64.deb ...
+Preparing to unpack .../112-libglx-dev_1.4.0-1_amd64.deb ...
 Unpacking libglx-dev:amd64 (1.4.0-1) ...
 Selecting previously unselected package libgl-dev:amd64.
-Preparing to unpack .../086-libgl-dev_1.4.0-1_amd64.deb ...
+Preparing to unpack .../113-libgl-dev_1.4.0-1_amd64.deb ...
 Unpacking libgl-dev:amd64 (1.4.0-1) ...
 Selecting previously unselected package libegl-dev:amd64.
-Preparing to unpack .../087-libegl-dev_1.4.0-1_amd64.deb ...
+Preparing to unpack .../114-libegl-dev_1.4.0-1_amd64.deb ...
 Unpacking libegl-dev:amd64 (1.4.0-1) ...
 Selecting previously unselected package libglvnd-core-dev:amd64.
-Preparing to unpack .../088-libglvnd-core-dev_1.4.0-1_amd64.deb ...
+Preparing to unpack .../115-libglvnd-core-dev_1.4.0-1_amd64.deb ...
 Unpacking libglvnd-core-dev:amd64 (1.4.0-1) ...
 Selecting previously unselected package libgles1:amd64.
-Preparing to unpack .../089-libgles1_1.4.0-1_amd64.deb ...
+Preparing to unpack .../116-libgles1_1.4.0-1_amd64.deb ...
 Unpacking libgles1:amd64 (1.4.0-1) ...
 Selecting previously unselected package libgles2:amd64.
-Preparing to unpack .../090-libgles2_1.4.0-1_amd64.deb ...
+Preparing to unpack .../117-libgles2_1.4.0-1_amd64.deb ...
 Unpacking libgles2:amd64 (1.4.0-1) ...
 Selecting previously unselected package libgles-dev:amd64.
-Preparing to unpack .../091-libgles-dev_1.4.0-1_amd64.deb ...
+Preparing to unpack .../118-libgles-dev_1.4.0-1_amd64.deb ...
 Unpacking libgles-dev:amd64 (1.4.0-1) ...
 Selecting previously unselected package libopengl0:amd64.
-Preparing to unpack .../092-libopengl0_1.4.0-1_amd64.deb ...
+Preparing to unpack .../119-libopengl0_1.4.0-1_amd64.deb ...
 Unpacking libopengl0:amd64 (1.4.0-1) ...
 Selecting previously unselected package libopengl-dev:amd64.
-Preparing to unpack .../093-libopengl-dev_1.4.0-1_amd64.deb ...
+Preparing to unpack .../120-libopengl-dev_1.4.0-1_amd64.deb ...
 Unpacking libopengl-dev:amd64 (1.4.0-1) ...
 Selecting previously unselected package libglvnd-dev:amd64.
-Preparing to unpack .../094-libglvnd-dev_1.4.0-1_amd64.deb ...
+Preparing to unpack .../121-libglvnd-dev_1.4.0-1_amd64.deb ...
 Unpacking libglvnd-dev:amd64 (1.4.0-1) ...
 Selecting previously unselected package libegl1-mesa-dev:amd64.
-Preparing to unpack .../095-libegl1-mesa-dev_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+Preparing to unpack .../122-libegl1-mesa-dev_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
 Unpacking libegl1-mesa-dev:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
 Selecting previously unselected package libgl1-amber-dri:amd64.
-Preparing to unpack .../096-libgl1-amber-dri_21.3.9-0ubuntu1~22.04.2_amd64.deb ...
+Preparing to unpack .../123-libgl1-amber-dri_21.3.9-0ubuntu1~22.04.2_amd64.deb ...
 Unpacking libgl1-amber-dri:amd64 (21.3.9-0ubuntu1~22.04.2) ...
 Selecting previously unselected package x11-common.
-Preparing to unpack .../097-x11-common_1%3a7.7+23ubuntu2_all.deb ...
+Preparing to unpack .../124-x11-common_1%3a7.7+23ubuntu2_all.deb ...
 Unpacking x11-common (1:7.7+23ubuntu2) ...
 Selecting previously unselected package libice6:amd64.
-Preparing to unpack .../098-libice6_2%3a1.0.10-1build2_amd64.deb ...
+Preparing to unpack .../125-libice6_2%3a1.0.10-1build2_amd64.deb ...
 Unpacking libice6:amd64 (2:1.0.10-1build2) ...
+Selecting previously unselected package libicu-dev:amd64.
+Preparing to unpack .../126-libicu-dev_70.1-2_amd64.deb ...
+Unpacking libicu-dev:amd64 (70.1-2) ...
+Selecting previously unselected package libncurses-dev:amd64.
+Preparing to unpack .../127-libncurses-dev_6.3-2ubuntu0.3_amd64.deb ...
+Unpacking libncurses-dev:amd64 (6.3-2ubuntu0.3) ...
 Selecting previously unselected package libsm6:amd64.
-Preparing to unpack .../099-libsm6_2%3a1.2.3-1build2_amd64.deb ...
+Preparing to unpack .../128-libsm6_2%3a1.2.3-1build2_amd64.deb ...
 Unpacking libsm6:amd64 (2:1.2.3-1build2) ...
+Selecting previously unselected package libtinfo-dev:amd64.
+Preparing to unpack .../129-libtinfo-dev_6.3-2ubuntu0.3_amd64.deb ...
+Unpacking libtinfo-dev:amd64 (6.3-2ubuntu0.3) ...
 Selecting previously unselected package libxcb-xkb1:amd64.
-Preparing to unpack .../100-libxcb-xkb1_1.14-3ubuntu3_amd64.deb ...
+Preparing to unpack .../130-libxcb-xkb1_1.14-3ubuntu3_amd64.deb ...
 Unpacking libxcb-xkb1:amd64 (1.14-3ubuntu3) ...
 Selecting previously unselected package libxi6:amd64.
-Preparing to unpack .../101-libxi6_2%3a1.8-1ubuntu0.1_amd64.deb ...
+Preparing to unpack .../131-libxi6_2%3a1.8-1ubuntu0.1_amd64.deb ...
 Unpacking libxi6:amd64 (2:1.8-1ubuntu0.1) ...
 Selecting previously unselected package libxkbcommon0:amd64.
-Preparing to unpack .../102-libxkbcommon0_1.4.0-1_amd64.deb ...
+Preparing to unpack .../132-libxkbcommon0_1.4.0-1_amd64.deb ...
 Unpacking libxkbcommon0:amd64 (1.4.0-1) ...
 Selecting previously unselected package libxkbcommon-x11-0:amd64.
-Preparing to unpack .../103-libxkbcommon-x11-0_1.4.0-1_amd64.deb ...
+Preparing to unpack .../133-libxkbcommon-x11-0_1.4.0-1_amd64.deb ...
 Unpacking libxkbcommon-x11-0:amd64 (1.4.0-1) ...
+Selecting previously unselected package libxml2-dev:amd64.
+Preparing to unpack .../134-libxml2-dev_2.9.13+dfsg-1ubuntu0.14_amd64.deb ...
+Unpacking libxml2-dev:amd64 (2.9.13+dfsg-1ubuntu0.14) ...
 Selecting previously unselected package libxrender1:amd64.
-Preparing to unpack .../104-libxrender1_1%3a0.9.10-1ubuntu0.22.04.1_amd64.deb ...
+Preparing to unpack .../135-libxrender1_1%3a0.9.10-1ubuntu0.22.04.1_amd64.deb ...
 Unpacking libxrender1:amd64 (1:0.9.10-1ubuntu0.22.04.1) ...
+Selecting previously unselected package llvm-14-runtime.
+Preparing to unpack .../136-llvm-14-runtime_1%3a14.0.0-1ubuntu1.1_amd64.deb ...
+Unpacking llvm-14-runtime (1:14.0.0-1ubuntu1.1) ...
+Selecting previously unselected package libpfm4:amd64.
+Preparing to unpack .../137-libpfm4_4.11.1+git32-gd0b85fb-1ubuntu0.1_amd64.deb ...
+Unpacking libpfm4:amd64 (4.11.1+git32-gd0b85fb-1ubuntu0.1) ...
+Selecting previously unselected package llvm-14.
+Preparing to unpack .../138-llvm-14_1%3a14.0.0-1ubuntu1.1_amd64.deb ...
+Unpacking llvm-14 (1:14.0.0-1ubuntu1.1) ...
+Selecting previously unselected package libffi-dev:amd64.
+Preparing to unpack .../139-libffi-dev_3.4.2-4_amd64.deb ...
+Unpacking libffi-dev:amd64 (3.4.2-4) ...
+Selecting previously unselected package python3-pygments.
+Preparing to unpack .../140-python3-pygments_2.11.2+dfsg-2ubuntu0.1_all.deb ...
+Unpacking python3-pygments (2.11.2+dfsg-2ubuntu0.1) ...
+Selecting previously unselected package llvm-14-tools.
+Preparing to unpack .../141-llvm-14-tools_1%3a14.0.0-1ubuntu1.1_amd64.deb ...
+Unpacking llvm-14-tools (1:14.0.0-1ubuntu1.1) ...
+Selecting previously unselected package libz3-4:amd64.
+Preparing to unpack .../142-libz3-4_4.8.12-1_amd64.deb ...
+Unpacking libz3-4:amd64 (4.8.12-1) ...
+Selecting previously unselected package libz3-dev:amd64.
+Preparing to unpack .../143-libz3-dev_4.8.12-1_amd64.deb ...
+Unpacking libz3-dev:amd64 (4.8.12-1) ...
+Selecting previously unselected package llvm-14-dev.
+Preparing to unpack .../144-llvm-14-dev_1%3a14.0.0-1ubuntu1.1_amd64.deb ...
+Unpacking llvm-14-dev (1:14.0.0-1ubuntu1.1) ...
 Selecting previously unselected package pkg-config.
-Preparing to unpack .../105-pkg-config_0.29.2-1ubuntu3_amd64.deb ...
+Preparing to unpack .../145-pkg-config_0.29.2-1ubuntu3_amd64.deb ...
 Unpacking pkg-config (0.29.2-1ubuntu3) ...
 Selecting previously unselected package unzip.
-Preparing to unpack .../106-unzip_6.0-26ubuntu3.2_amd64.deb ...
+Preparing to unpack .../146-unzip_6.0-26ubuntu3.2_amd64.deb ...
 Unpacking unzip (6.0-26ubuntu3.2) ...
 Selecting previously unselected package libeigen3-dev.
-Preparing to unpack .../107-libeigen3-dev_3.4.0-2ubuntu2_all.deb ...
+Preparing to unpack .../147-libeigen3-dev_3.4.0-2ubuntu2_all.deb ...
 Unpacking libeigen3-dev (3.4.0-2ubuntu2) ...
 Selecting previously unselected package libgl1-mesa-dev:amd64.
-Preparing to unpack .../108-libgl1-mesa-dev_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
+Preparing to unpack .../148-libgl1-mesa-dev_23.2.1-1ubuntu3.1~22.04.4_amd64.deb ...
 Unpacking libgl1-mesa-dev:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
-Setting up libexpat1:amd64 (2.4.7-1ubuntu0.10) ...
+Setting up media-types (7.0.0) ...
+Setting up libpipeline1:amd64 (1.5.5-1) ...
+Setting up gcc-11-base:amd64 (11.4.0-1ubuntu1~22.04.3) ...
 Setting up libwayland-server0:amd64 (1.20.0-1ubuntu0.1) ...
 Setting up libpciaccess0:amd64 (0.16-3) ...
 Setting up libxau6:amd64 (1:1.0.9-1build5) ...
@@ -636,6 +872,7 @@ Setting up libpsl5:amd64 (0.21.0-1.2build2) ...
 Setting up libglvnd-core-dev:amd64 (1.4.0-1) ...
 Setting up wget (1.21.2-2ubuntu1.5) ...
 Setting up xdg-user-dirs (0.17-2ubuntu4) ...
+Setting up libyaml-0-2:amd64 (0.2.2-1build2) ...
 Setting up libglib2.0-0:amd64 (2.72.4-0ubuntu2.11) ...
 No schema files found: doing nothing.
 Setting up libglvnd0:amd64 (1.4.0-1) ...
@@ -653,35 +890,48 @@ Setting up libnghttp2-14:amd64 (1.43.0-1ubuntu0.4) ...
 Setting up less (590-1ubuntu0.22.04.3) ...
 Setting up xkb-data (2.33-1) ...
 Setting up libgomp1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+Setting up libffi-dev:amd64 (3.4.2-4) ...
 Setting up libpthread-stubs0-dev:amd64 (0.4-1build2) ...
 Setting up libopengl0:amd64 (1.4.0-1) ...
+Setting up libasan6:amd64 (11.4.0-1ubuntu1~22.04.3) ...
 Setting up liberror-perl (0.17029-1) ...
 Setting up xtrans-dev (1.4.0-1) ...
+Setting up libz3-4:amd64 (4.8.12-1) ...
 Setting up libglib2.0-data (2.72.4-0ubuntu2.11) ...
 Setting up libuv1:amd64 (1.43.0-1ubuntu0.1) ...
+Setting up libpfm4:amd64 (4.11.1+git32-gd0b85fb-1ubuntu0.1) ...
 Setting up libgles2:amd64 (1.4.0-1) ...
 Setting up emacsen-common (3.0.4) ...
 Setting up libx11-data (2:1.7.5-1ubuntu0.4) ...
 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build4) ...
 Setting up dh-elpa-helper (2.0.9ubuntu1) ...
+Setting up libncurses6:amd64 (6.3-2ubuntu0.3) ...
 Setting up libgles1:amd64 (1.4.0-1) ...
 Setting up libquadmath0:amd64 (12.3.0-1ubuntu1~22.04.3) ...
 Setting up libatomic1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+Setting up binfmt-support (2.2.1-2) ...
+invoke-rc.d: could not determine current runlevel
+invoke-rc.d: policy-rc.d denied execution of restart.
 Setting up libjsoncpp25:amd64 (1.9.5-3) ...
 Setting up pkg-config (0.29.2-1ubuntu3) ...
 Setting up libsensors5:amd64 (1:3.6.0-7ubuntu1) ...
+Setting up libncursesw6:amd64 (6.3-2ubuntu0.3) ...
+Setting up libgc1:amd64 (1:8.0.6-1.1build1) ...
 Setting up libglapi-mesa:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
 Setting up libssh-4:amd64 (0.9.6-2ubuntu0.22.04.9) ...
 Setting up libubsan1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
 Setting up libmd0:amd64 (1.0.4-1build1) ...
 Setting up libxshmfence1:amd64 (1.3-1build4) ...
 Setting up librhash0:amd64 (1.4.2-1ubuntu1) ...
+Setting up libmpdec3:amd64 (2.5.1-2build2) ...
+Setting up libc6-i386 (2.35-0ubuntu3.18) ...
 Setting up libcurl4:amd64 (7.81.0-1ubuntu1.30) ...
 Setting up git-man (1:2.34.1-1ubuntu1.18) ...
 Setting up xorg-sgml-doctools (1:1.11-1.1) ...
 Setting up cmake-data (3.22.1-1ubuntu1.22.04.2) ...
 Setting up libopengl-dev:amd64 (1.4.0-1) ...
 Setting up libfido2-1:amd64 (1.10.0-1) ...
+Setting up libc-dev-bin (2.35-0ubuntu3.18) ...
 Setting up libbsd0:amd64 (0.11.5-1) ...
 Setting up libdrm-common (2.4.113-2~ubuntu0.22.04.1) ...
 Setting up libelf1:amd64 (0.186-1ubuntu0.2) ...
@@ -690,9 +940,12 @@ Setting up libcc1-0:amd64 (12.3.0-1ubuntu1~22.04.3) ...
 Setting up liblsan0:amd64 (12.3.0-1ubuntu1~22.04.3) ...
 Setting up libitm1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
 Setting up libicu70:amd64 (70.1-2) ...
+Setting up libtsan0:amd64 (11.4.0-1ubuntu1~22.04.3) ...
 Setting up libxkbcommon0:amd64 (1.4.0-1) ...
 Setting up libwayland-client0:amd64 (1.20.0-1ubuntu0.1) ...
 Setting up x11proto-dev (2021.5-1) ...
+Setting up cpp-11 (11.4.0-1ubuntu1~22.04.3) ...
+Setting up libz3-dev:amd64 (4.8.12-1) ...
 Setting up libice6:amd64 (2:1.0.10-1build2) ...
 Setting up libxdmcp6:amd64 (1:1.1.3-0ubuntu5) ...
 Setting up libxcb1:amd64 (1.14-3ubuntu3) ...
@@ -700,27 +953,39 @@ Setting up libxcb-xfixes0:amd64 (1.14-3ubuntu3) ...
 Setting up libxau-dev:amd64 (1:1.0.9-1build5) ...
 Setting up libxcb-glx0:amd64 (1.14-3ubuntu3) ...
 Setting up libedit2:amd64 (3.1-20210910-1build1) ...
+Setting up libobjc4:amd64 (12.3.0-1ubuntu1~22.04.3) ...
 Setting up libcurl3-gnutls:amd64 (7.81.0-1ubuntu1.30) ...
 Setting up libxcb-shm0:amd64 (1.14-3ubuntu3) ...
 Setting up libxcb-xkb1:amd64 (1.14-3ubuntu3) ...
 Setting up libxcb-present0:amd64 (1.14-3ubuntu3) ...
+Setting up libpython3.10-stdlib:amd64 (3.10.12-1~22.04.18) ...
 Setting up libxdmcp-dev:amd64 (1:1.1.3-0ubuntu5) ...
+Setting up lib32gcc-s1 (12.3.0-1ubuntu1~22.04.3) ...
+Setting up lib32stdc++6 (12.3.0-1ubuntu1~22.04.3) ...
 Setting up libxcb-sync1:amd64 (1.14-3ubuntu3) ...
 Setting up libxkbcommon-x11-0:amd64 (1.4.0-1) ...
 Setting up libeigen3-dev (3.4.0-2ubuntu2) ...
+Setting up icu-devtools (70.1-2) ...
 Setting up git (1:2.34.1-1ubuntu1.18) ...
 Setting up libxcb-dri2-0:amd64 (1.14-3ubuntu3) ...
+Setting up libgcc-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) ...
 Setting up libdrm2:amd64 (2.4.113-2~ubuntu0.22.04.1) ...
+Setting up gcc-11 (11.4.0-1ubuntu1~22.04.3) ...
 Setting up libxcb-randr0:amd64 (1.14-3ubuntu3) ...
+Setting up libc6-dev:amd64 (2.35-0ubuntu3.18) ...
 Setting up libx11-6:amd64 (2:1.7.5-1ubuntu0.4) ...
 Setting up libsm6:amd64 (2:1.2.3-1build2) ...
+Setting up libicu-dev:amd64 (70.1-2) ...
 Setting up libxml2:amd64 (2.9.13+dfsg-1ubuntu0.14) ...
 Setting up libxmuu1:amd64 (2:1.1.3-3) ...
+Setting up libpython3-stdlib:amd64 (3.10.6-1~22.04.1) ...
 Setting up libdrm-amdgpu1:amd64 (2.4.113-2~ubuntu0.22.04.1) ...
 Setting up libxcb-dri3-0:amd64 (1.14-3ubuntu3) ...
 Setting up libx11-xcb1:amd64 (2:1.7.5-1ubuntu0.4) ...
+Setting up libncurses-dev:amd64 (6.3-2ubuntu0.3) ...
 Setting up libdrm-nouveau2:amd64 (2.4.113-2~ubuntu0.22.04.1) ...
 Setting up libxcb1-dev:amd64 (1.14-3ubuntu3) ...
+Setting up python3.10 (3.10.12-1~22.04.18) ...
 Setting up libxrender1:amd64 (1:0.9.10-1ubuntu0.22.04.1) ...
 Setting up libgbm1:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
 Setting up libarchive13:amd64 (3.6.0-1ubuntu1.9) ...
@@ -735,22 +1000,44 @@ update-alternatives: warning: skip creation of /usr/share/man/man1/rcp.1.gz beca
 Setting up libdrm-intel1:amd64 (2.4.113-2~ubuntu0.22.04.1) ...
 Setting up libx11-dev:amd64 (2:1.7.5-1ubuntu0.4) ...
 Setting up libxext6:amd64 (2:1.3.4-1build1) ...
+Setting up libobjc-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+Setting up python3 (3.10.6-1~22.04.1) ...
+running python rtupdate hooks for python3.10...
+running python post-rtupdate hooks for python3.10...
 Setting up libxxf86vm1:amd64 (1:1.1.4-1build3) ...
+Setting up libxml2-dev:amd64 (2.9.13+dfsg-1ubuntu0.14) ...
 Setting up libegl-mesa0:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
 Setting up libxfixes3:amd64 (1:6.0.0-1) ...
 Setting up shared-mime-info (2.1-2) ...
+Setting up libstdc++-11-dev:amd64 (11.4.0-1ubuntu1~22.04.3) ...
+Setting up libllvm14:amd64 (1:14.0.0-1ubuntu1.1) ...
 Setting up xauth (1:1.1-1build2) ...
 Setting up libllvm15:amd64 (1:15.0.7-0ubuntu0.22.04.3) ...
 Setting up libegl1:amd64 (1.4.0-1) ...
 Setting up cmake (3.22.1-1ubuntu1.22.04.2) ...
+Setting up llvm-14-linker-tools (1:14.0.0-1ubuntu1.1) ...
+Setting up python3-pkg-resources (59.6.0-1.2ubuntu0.22.04.3) ...
 Setting up libgl1-amber-dri:amd64 (21.3.9-0ubuntu1~22.04.2) ...
+Setting up libtinfo-dev:amd64 (6.3-2ubuntu0.3) ...
 Setting up libxi6:amd64 (2:1.8-1ubuntu0.1) ...
+Setting up g++-11 (11.4.0-1ubuntu1~22.04.3) ...
 Setting up libgl1-mesa-dri:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+Setting up libclang1-14 (1:14.0.0-1ubuntu1.1) ...
+Setting up python3-yaml (5.4.1-1ubuntu1) ...
+Setting up python3-pygments (2.11.2+dfsg-2ubuntu0.1) ...
+Setting up llvm-14-runtime (1:14.0.0-1ubuntu1.1) ...
+Setting up libclang-common-14-dev (1:14.0.0-1ubuntu1.1) ...
+Setting up libclang-cpp14 (1:14.0.0-1ubuntu1.1) ...
+Setting up llvm-14 (1:14.0.0-1ubuntu1.1) ...
+Setting up llvm-14-tools (1:14.0.0-1ubuntu1.1) ...
 Setting up libglx-mesa0:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
+Setting up clang-14 (1:14.0.0-1ubuntu1.1) ...
 Setting up libglx0:amd64 (1.4.0-1) ...
 Setting up libgl1:amd64 (1.4.0-1) ...
+Setting up clang (1:14.0-55~exp2) ...
 Setting up libglx-dev:amd64 (1.4.0-1) ...
 Setting up libgl-dev:amd64 (1.4.0-1) ...
+Setting up llvm-14-dev (1:14.0.0-1ubuntu1.1) ...
 Setting up libegl-dev:amd64 (1.4.0-1) ...
 Setting up libgles-dev:amd64 (1.4.0-1) ...
 Setting up libglvnd-dev:amd64 (1.4.0-1) ...
@@ -758,12 +1045,12 @@ Setting up libgl1-mesa-dev:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
 Setting up libegl1-mesa-dev:amd64 (23.2.1-1ubuntu3.1~22.04.4) ...
 Processing triggers for libc-bin (2.35-0ubuntu3.6) ...
 Saving image...
-Image saved, took 1.16s
+Image saved, took 1.72s
 
-Built image im-El2ZCS9nP8SYtHUhTLGyXe in 18.24s
+Built image im-vBzks8Pg9GYvJKltyf1qsq in 34.77s
 
 
-Building image im-7xtg0KstjT3CC5CnuJNCMm
+Building image im-jAxk1XrqH3Hlsg0B7CQCmD
 
 => Step 0: FROM base
 
@@ -775,12 +1062,12 @@ Building image im-7xtg0KstjT3CC5CnuJNCMm
 
 => Step 4: ENV PYTHONUNBUFFERED=1
 Saving image...
-Image saved, took 1.46s
+Image saved, took 1.13s
 
-Built image im-7xtg0KstjT3CC5CnuJNCMm in 3.53s
+Built image im-jAxk1XrqH3Hlsg0B7CQCmD in 2.58s
 
 
-Building image im-CgOuIhdsle3cCMuryoM1fu
+Building image im-YdB7my5KuuNfJruvguLV7S
 
 => Step 0: FROM base
 
@@ -788,13 +1075,13 @@ Building image im-CgOuIhdsle3cCMuryoM1fu
 Looking in indexes: https://download.pytorch.org/whl/cu124
 Collecting torch==2.5.1
   Downloading torch-2.5.1%2Bcu124-cp311-cp311-linux_x86_64.whl (908.3 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 908.3/908.3 MB 193.1 MB/s  0:00:04
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 908.3/908.3 MB 59.1 MB/s  0:00:16
 Collecting torchaudio==2.5.1
   Downloading torchaudio-2.5.1%2Bcu124-cp311-cp311-linux_x86_64.whl (3.4 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 187.9 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 307.2 MB/s  0:00:00
 Collecting torchvision==0.20.1
   Downloading torchvision-0.20.1%2Bcu124-cp311-cp311-linux_x86_64.whl (7.3 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.3/7.3 MB 176.3 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.3/7.3 MB 25.8 MB/s  0:00:00
 Collecting filelock (from torch==2.5.1)
   Downloading filelock-4.2.4-py3-none-any.whl.metadata (2.0 kB)
 Collecting typing-extensions>=4.8.0 (from torch==2.5.1)
@@ -807,42 +1094,42 @@ Collecting fsspec (from torch==2.5.1)
   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
 Collecting nvidia-cuda-nvrtc-cu12==12.4.127 (from torch==2.5.1)
   Downloading nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (24.6 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 24.6/24.6 MB 143.2 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 24.6/24.6 MB 34.8 MB/s  0:00:00
 Collecting nvidia-cuda-runtime-cu12==12.4.127 (from torch==2.5.1)
   Downloading nvidia_cuda_runtime_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (883 kB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 883.7/883.7 kB 202.1 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 883.7/883.7 kB 310.4 MB/s  0:00:00
 Collecting nvidia-cuda-cupti-cu12==12.4.127 (from torch==2.5.1)
   Downloading nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (13.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.8/13.8 MB 167.1 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.8/13.8 MB 30.4 MB/s  0:00:00
 Collecting nvidia-cudnn-cu12==9.1.0.70 (from torch==2.5.1)
   Downloading nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl (664.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 664.8/664.8 MB 196.4 MB/s  0:00:03
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 664.8/664.8 MB 58.4 MB/s  0:00:12
 Collecting nvidia-cublas-cu12==12.4.5.8 (from torch==2.5.1)
   Downloading nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl (363.4 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 363.4/363.4 MB 158.2 MB/s  0:00:02
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 363.4/363.4 MB 46.2 MB/s  0:00:07
 Collecting nvidia-cufft-cu12==11.2.1.3 (from torch==2.5.1)
   Downloading nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl (211.5 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 211.5/211.5 MB 156.2 MB/s  0:00:01
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 211.5/211.5 MB 91.4 MB/s  0:00:02
 Collecting nvidia-curand-cu12==10.3.5.147 (from torch==2.5.1)
   Downloading nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl (56.3 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 56.3/56.3 MB 161.7 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 56.3/56.3 MB 115.9 MB/s  0:00:00
 Collecting nvidia-cusolver-cu12==11.6.1.9 (from torch==2.5.1)
   Downloading nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl (127.9 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 MB 164.4 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 MB 111.2 MB/s  0:00:01
 Collecting nvidia-cusparse-cu12==12.3.1.170 (from torch==2.5.1)
   Downloading nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl (207.5 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 207.5/207.5 MB 168.5 MB/s  0:00:01
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 207.5/207.5 MB 93.2 MB/s  0:00:02
 Collecting nvidia-nccl-cu12==2.21.5 (from torch==2.5.1)
   Downloading nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl (188.7 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 188.7/188.7 MB 169.8 MB/s  0:00:01
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 188.7/188.7 MB 68.7 MB/s  0:00:02
 Collecting nvidia-nvtx-cu12==12.4.127 (from torch==2.5.1)
   Downloading nvidia_nvtx_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (99 kB)
 Collecting nvidia-nvjitlink-cu12==12.4.127 (from torch==2.5.1)
   Downloading nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (21.1 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 21.1/21.1 MB 185.2 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 21.1/21.1 MB 40.3 MB/s  0:00:00
 Collecting triton==3.1.0 (from torch==2.5.1)
   Downloading triton-3.1.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (209.5 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 209.5/209.5 MB 137.1 MB/s  0:00:01
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 209.5/209.5 MB 97.5 MB/s  0:00:02
 Collecting sympy==1.13.1 (from torch==2.5.1)
   Downloading sympy-1.13.1-py3-none-any.whl.metadata (12 kB)
 Collecting numpy (from torchvision==0.20.1)
@@ -854,37 +1141,36 @@ Collecting mpmath<1.4,>=1.1.0 (from sympy==1.13.1->torch==2.5.1)
 Collecting MarkupSafe>=2.0 (from jinja2->torch==2.5.1)
   Downloading markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
 Downloading sympy-1.13.1-py3-none-any.whl (6.2 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 208.4 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 75.0 MB/s  0:00:00
 Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 415.6 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 200.7 MB/s  0:00:00
 Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 195.7 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 199.6 MB/s  0:00:00
 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
 Downloading filelock-4.2.4-py3-none-any.whl (162 kB)
 Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
 Downloading markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
 Downloading networkx-3.6.1-py3-none-any.whl (2.1 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 214.1 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 221.6 MB/s  0:00:00
 Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 153.7 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 176.1 MB/s  0:00:00
 Installing collected packages: mpmath, typing-extensions, sympy, pillow, nvidia-nvtx-cu12, nvidia-nvjitlink-cu12, nvidia-nccl-cu12, nvidia-curand-cu12, nvidia-cufft-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-cupti-cu12, nvidia-cublas-cu12, numpy, networkx, MarkupSafe, fsspec, filelock, triton, nvidia-cusparse-cu12, nvidia-cudnn-cu12, jinja2, nvidia-cusolver-cu12, torch, torchvision, torchaudio
 
 Successfully installed MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.6.1 numpy-2.4.6 nvidia-cublas-cu12-12.4.5.8 nvidia-cuda-cupti-cu12-12.4.127 nvidia-cuda-nvrtc-cu12-12.4.127 nvidia-cuda-runtime-cu12-12.4.127 nvidia-cudnn-cu12-9.1.0.70 nvidia-cufft-cu12-11.2.1.3 nvidia-curand-cu12-10.3.5.147 nvidia-cusolver-cu12-11.6.1.9 nvidia-cusparse-cu12-12.3.1.170 nvidia-nccl-cu12-2.21.5 nvidia-nvjitlink-cu12-12.4.127 nvidia-nvtx-cu12-12.4.127 pillow-13.0.0 sympy-1.13.1 torch-2.5.1+cu124 torchaudio-2.5.1+cu124 torchvision-0.20.1+cu124 triton-3.1.0 typing-extensions-4.16.0
 Saving image...
-Image saved, took 3.84s
+Image saved, took 4.79s
 
-Built image im-CgOuIhdsle3cCMuryoM1fu in 66.75s
+Built image im-YdB7my5KuuNfJruvguLV7S in 118.95s
 
 
-Building image im-qx6piJb60GHxCVqaBhT2jO
+Building image im-UDvAwl4NBwfqCv9hkBL4m6
 
 => Step 0: FROM base
 
 => Step 1: RUN git clone --depth 1 https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1 /opt/h3d
 Cloning into '/opt/h3d'...
-Updating files:  93% (562/598)
-[1AUpdating files:  94% (563/598)
+Updating files:  94% (567/598)
 [1AUpdating files:  95% (569/598)
 [1AUpdating files:  96% (575/598)
 [1AUpdating files:  97% (581/598)
@@ -987,7 +1273,7 @@ Collecting torchdiffeq (from -r requirements.txt (line 61))
   Downloading torchdiffeq-0.2.5-py3-none-any.whl.metadata (440 bytes)
 Collecting deepspeed (from -r requirements.txt (line 62))
   Downloading deepspeed-0.20.2.tar.gz (2.3 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 384.3 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 477.2 MB/s  0:00:00
   Installing build dependencies: started
   Installing build dependencies: finished with status 'done'
   Getting requirements to build wheel: started
@@ -1289,68 +1575,68 @@ Reason for being yanked: incorrect metadata related to supported python versions
 Downloading ninja-1.11.1.1-py2.py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl (307 kB)
 Downloading pybind11-2.13.4-py3-none-any.whl (240 kB)
 Downloading transformers-4.46.0-py3-none-any.whl (10.0 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.0/10.0 MB 656.6 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.0/10.0 MB 334.9 MB/s  0:00:00
 Downloading huggingface_hub-0.30.2-py3-none-any.whl (481 kB)
 Downloading diffusers-0.30.0-py3-none-any.whl (2.6 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.6/2.6 MB 69.5 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.6/2.6 MB 644.6 MB/s  0:00:00
 Downloading accelerate-1.1.1-py3-none-any.whl (333 kB)
 Downloading numpy-1.24.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.3 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.3/17.3 MB 771.0 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.3/17.3 MB 290.7 MB/s  0:00:00
 Downloading pytorch_lightning-1.9.5-py3-none-any.whl (829 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 829.5/829.5 kB 614.6 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 829.5/829.5 kB 683.5 MB/s  0:00:00
 Downloading safetensors-0.4.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (435 kB)
 Downloading scipy-1.14.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (41.2 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 41.2/41.2 MB 844.4 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 41.2/41.2 MB 979.7 MB/s  0:00:00
 Downloading einops-0.8.0-py3-none-any.whl (43 kB)
 Downloading pandas-2.2.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.0 MB)
    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.0/13.0 MB 1.2 GB/s  0:00:00
 Downloading opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (62.5 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.5/62.5 MB 856.4 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.5/62.5 MB 1.4 GB/s  0:00:00
 Downloading imageio-2.36.0-py3-none-any.whl (315 kB)
 Downloading scikit_image-0.24.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (14.9 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.9/14.9 MB 687.1 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.9/14.9 MB 967.2 MB/s  0:00:00
 Downloading rembg-2.0.65-py3-none-any.whl (41 kB)
 Downloading realesrgan-0.3.0-py3-none-any.whl (26 kB)
 Downloading tb_nightly-2.18.0a20240726-py3-none-any.whl (5.5 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 191.5 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 308.9 MB/s  0:00:00
 Downloading trimesh-4.4.7-py3-none-any.whl (696 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 696.2/696.2 kB 980.5 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 696.2/696.2 kB 1.2 GB/s  0:00:00
 Downloading pymeshlab-2022.2.post3-cp311-cp311-manylinux1_x86_64.whl (59.8 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.8/59.8 MB 103.2 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.8/59.8 MB 45.9 MB/s  0:00:01
 Downloading xatlas-0.0.9-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (229 kB)
 Downloading open3d-0.18.0-cp311-cp311-manylinux_2_27_x86_64.whl (399.7 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 399.7/399.7 MB 1.1 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 399.7/399.7 MB 1.4 GB/s  0:00:00
 Downloading omegaconf-2.3.0-py3-none-any.whl (79 kB)
 Downloading PyYAML-6.0.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (762 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 763.0/763.0 kB 224.3 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 763.0/763.0 kB 836.5 MB/s  0:00:00
 Downloading ConfigArgParse-1.7-py3-none-any.whl (25 kB)
 Downloading tqdm-4.66.5-py3-none-any.whl (78 kB)
 Downloading psutil-6.0.0-cp36-abi3-manylinux_2_12_x86_64.manylinux2010_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (290 kB)
 Downloading cupy_cuda12x-13.4.1-cp311-cp311-manylinux2014_x86_64.whl (105.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 105.4/105.4 MB 120.3 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 105.4/105.4 MB 95.1 MB/s  0:00:01
 Downloading bpy-4.2.0-cp311-cp311-manylinux_2_28_x86_64.whl (519.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 519.4/519.4 MB 833.1 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 519.4/519.4 MB 181.0 MB/s  0:00:03
 Downloading onnxruntime-1.16.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (6.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.4/6.4 MB 208.2 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.4/6.4 MB 298.3 MB/s  0:00:00
 Downloading torchmetrics-1.6.0-py3-none-any.whl (926 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 926.4/926.4 kB 876.0 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 926.4/926.4 kB 261.5 MB/s  0:00:00
 Downloading pydantic-2.10.6-py3-none-any.whl (431 kB)
 Downloading pydantic_core-2.27.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.0 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 397.6 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 586.7 MB/s  0:00:00
 Downloading protobuf-4.25.9-cp37-abi3-manylinux2014_x86_64.whl (295 kB)
 Downloading tensorboard_data_server-0.7.2-py3-none-manylinux_2_31_x86_64.whl (6.6 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 859.4 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 618.1 MB/s  0:00:00
 Downloading tokenizers-0.20.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 566.0 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 434.4 MB/s  0:00:00
 Downloading timm-1.0.31-py3-none-any.whl (2.8 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.8/2.8 MB 342.5 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.8/2.8 MB 473.1 MB/s  0:00:00
 Downloading pythreejs-2.4.2-py3-none-any.whl (3.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 615.2 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 238.0 MB/s  0:00:00
 Downloading torchdiffeq-0.2.5-py3-none-any.whl (32 kB)
 Downloading absl_py-2.5.1-py3-none-any.whl (137 kB)
 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
 Downloading dash-4.5.2-py3-none-any.whl (9.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.4/9.4 MB 583.5 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.4/9.4 MB 616.7 MB/s  0:00:00
 Downloading flask-3.1.3-py3-none-any.whl (103 kB)
 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
@@ -1361,7 +1647,7 @@ Downloading typing_inspect-0.9.0-py3-none-any.whl (8.8 kB)
 Downloading facexlib-0.3.0-py3-none-any.whl (59 kB)
 Downloading fastrlock-0.8.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (64 kB)
 Downloading aiohttp-3.14.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.9 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 576.1 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 398.2 MB/s  0:00:00
 Downloading multidict-7.2.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (510 kB)
 Downloading yarl-1.25.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (117 kB)
 Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
@@ -1370,35 +1656,35 @@ Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
 Downloading frozenlist-1.8.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (231 kB)
 Downloading gfpgan-1.3.8-py3-none-any.whl (52 kB)
 Downloading grpcio-1.86.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (7.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.4/7.4 MB 469.8 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.4/7.4 MB 265.4 MB/s  0:00:00
 Downloading idna-3.20-py3-none-any.whl (69 kB)
 Downloading ipydatawidgets-4.3.5-py2.py3-none-any.whl (271 kB)
 Downloading ipywidgets-8.1.9-py3-none-any.whl (140 kB)
 Downloading jupyterlab_widgets-3.0.17-py3-none-any.whl (217 kB)
 Downloading widgetsnbextension-4.0.16-py3-none-any.whl (2.2 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 353.2 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 262.3 MB/s  0:00:00
 Downloading comm-0.2.3-py3-none-any.whl (7.3 kB)
 Downloading ipython-9.10.1-py3-none-any.whl (622 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 622.8/622.8 kB 505.4 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 622.8/622.8 kB 328.3 MB/s  0:00:00
 Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
 Downloading decorator-5.3.2-py3-none-any.whl (11 kB)
 Downloading ipython_pygments_lexers-1.1.1-py3-none-any.whl (8.1 kB)
 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
 Downloading janus-2.1.1-py3-none-any.whl (12 kB)
 Downloading jedi-0.20.1-py2.py3-none-any.whl (4.9 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 729.7 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 576.8 MB/s  0:00:00
 Downloading parso-0.8.7-py2.py3-none-any.whl (107 kB)
 Downloading lazy_loader-0.6-py3-none-any.whl (8.8 kB)
 Downloading lightning_utilities-0.15.3-py3-none-any.whl (31 kB)
 Downloading markdown-3.11.4-py3-none-any.whl (119 kB)
 Downloading matplotlib-3.10.9-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (8.8 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.8/8.8 MB 620.0 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.8/8.8 MB 595.0 MB/s  0:00:00
 Downloading contourpy-1.3.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (326 kB)
 Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
 Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 783.6 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 507.3 MB/s  0:00:00
 Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 260.7 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 210.2 MB/s  0:00:00
 Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
 Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
 Downloading nbformat-5.11.1-py3-none-any.whl (79 kB)
@@ -1410,21 +1696,21 @@ Downloading packaging-26.4-py3-none-any.whl (140 kB)
 Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
 Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
 Downloading plotly-7.2.0-py3-none-any.whl (9.7 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 662.2 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 565.6 MB/s  0:00:00
 Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
 Downloading propcache-0.5.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (235 kB)
 Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
 Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 1.5 GB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 217.1 MB/s  0:00:00
 Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
 Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
 Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
 Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
 Downloading regex-2026.11.30-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (813 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 813.5/813.5 kB 771.4 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 813.5/813.5 kB 238.9 MB/s  0:00:00
 Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (375 kB)
 Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.3 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 697.5 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 535.7 MB/s  0:00:00
 Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
 Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
@@ -1437,12 +1723,12 @@ Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
 Downloading traittypes-0.2.3-py2.py3-none-any.whl (8.1 kB)
 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
 Downloading wcwidth-0.9.5-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (822 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 822.7/822.7 kB 800.4 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 822.7/822.7 kB 261.9 MB/s  0:00:00
 Downloading addict-2.4.0-py3-none-any.whl (3.8 kB)
 Downloading coloredlogs-15.0.1-py2.py3-none-any.whl (46 kB)
 Downloading humanfriendly-10.0-py2.py3-none-any.whl (86 kB)
 Downloading cython-3.3.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.5 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 676.0 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 396.2 MB/s  0:00:00
 Downloading deprecated-1.3.1-py2.py3-none-any.whl (11 kB)
 Downloading wrapt-2.5.2-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (240 kB)
 Downloading filterpy-2.0.0-py3-none-any.whl (111 kB)
@@ -1453,15 +1739,15 @@ Downloading importlib_metadata-10.2.0-py3-none-any.whl (34 kB)
 Downloading lazy_importer-0.1.0-py3-none-any.whl (12 kB)
 Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
 Downloading lmdb-3.0.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (564 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 564.3/564.3 kB 275.1 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 564.3/564.3 kB 398.6 MB/s  0:00:00
 Downloading msgpack-1.2.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (480 kB)
 Downloading nest_asyncio-1.6.0-py3-none-any.whl (5.2 kB)
 Downloading numba-0.68.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (3.8 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.8/3.8 MB 486.4 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.8/3.8 MB 359.1 MB/s  0:00:00
 Downloading llvmlite-0.50.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (59.7 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.7/59.7 MB 840.8 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.7/59.7 MB 838.3 MB/s  0:00:00
 Downloading opencv_python_headless-4.11.0.86-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (50.0 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 50.0/50.0 MB 804.6 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 50.0/50.0 MB 864.2 MB/s  0:00:00
 Downloading pooch-1.9.0-py3-none-any.whl (67 kB)
 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
 Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
@@ -1474,24 +1760,24 @@ Downloading pyquaternion-0.9.9-py3-none-any.whl (14 kB)
 Downloading retrying-1.4.2-py3-none-any.whl (10 kB)
 Downloading yapf-0.43.0-py3-none-any.whl (256 kB)
 Downloading zstandard-0.25.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.6 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.6/5.6 MB 853.1 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.6/5.6 MB 624.3 MB/s  0:00:00
 Building wheels for collected packages: basicsr, pygltflib, antlr4-python3-runtime, deepspeed
   Building wheel for basicsr (pyproject.toml): started
   Building wheel for basicsr (pyproject.toml): finished with status 'done'
-  Created wheel for basicsr: filename=basicsr-1.4.2-py3-none-any.whl size=214908 sha256=032e977c027119e47f9e3570e20cb5f1221402661dfcb7dac7ee927417ae7ac4
-  Stored in directory: /tmp/pip-ephem-wheel-cache-f8m1krdq/wheels/22/3e/0b/e6e787296ab8178267565929ddb1fe4741de15f511cf794284
+  Created wheel for basicsr: filename=basicsr-1.4.2-py3-none-any.whl size=214907 sha256=b9d1803db56e5d755da83e47980d629efb8deaf0987ad51618b28aefa821c64f
+  Stored in directory: /tmp/pip-ephem-wheel-cache-x41y07ri/wheels/22/3e/0b/e6e787296ab8178267565929ddb1fe4741de15f511cf794284
   Building wheel for pygltflib (pyproject.toml): started
   Building wheel for pygltflib (pyproject.toml): finished with status 'done'
   Created wheel for pygltflib: filename=pygltflib-1.16.3-py3-none-any.whl size=27491 sha256=117496470a346acd6cc6ef396b872937f84cc51b26f14ecf8e1bf72d49b09b42
-  Stored in directory: /tmp/pip-ephem-wheel-cache-f8m1krdq/wheels/fb/ec/9b/3d12d482bbf577c3f8faf12c02bfe655de1324c8ee8feb90ea
+  Stored in directory: /tmp/pip-ephem-wheel-cache-x41y07ri/wheels/fb/ec/9b/3d12d482bbf577c3f8faf12c02bfe655de1324c8ee8feb90ea
   Building wheel for antlr4-python3-runtime (pyproject.toml): started
   Building wheel for antlr4-python3-runtime (pyproject.toml): finished with status 'done'
   Created wheel for antlr4-python3-runtime: filename=antlr4_python3_runtime-4.9.3-py3-none-any.whl size=144590 sha256=6861b0349563ec5e561ea13e1cc0fa808e61fd19560e6a5445c8966cc17b7fb0
-  Stored in directory: /tmp/pip-ephem-wheel-cache-f8m1krdq/wheels/29/da/7b/136088a164518218ec530901d5f4e2c557f6135c3da6bf56ef
+  Stored in directory: /tmp/pip-ephem-wheel-cache-x41y07ri/wheels/29/da/7b/136088a164518218ec530901d5f4e2c557f6135c3da6bf56ef
   Building wheel for deepspeed (pyproject.toml): started
   Building wheel for deepspeed (pyproject.toml): finished with status 'done'
   Created wheel for deepspeed: filename=deepspeed-0.20.2-py3-none-any.whl size=2465266 sha256=d9828467b0bcf3a9fee390cda3424d974bcca3f7afa2b3180d7e1b6965e95f4a
-  Stored in directory: /tmp/pip-ephem-wheel-cache-f8m1krdq/wheels/3d/c2/ab/7033d425ea6e28aa268966cbbfcbcf9b6fcac6d6c2964ea73f
+  Stored in directory: /tmp/pip-ephem-wheel-cache-x41y07ri/wheels/3d/c2/ab/7033d425ea6e28aa268966cbbfcbcf9b6fcac6d6c2964ea73f
 Successfully built basicsr pygltflib antlr4-python3-runtime deepspeed
 Installing collected packages: pytz, py-cpuinfo, pure-eval, ptyprocess, ninja, hjson, flatbuffers, fastrlock, antlr4-python3-runtime, addict, zstandard, zipp, wrapt, widgetsnbextension, werkzeug, wcwidth, urllib3, tzdata, traitlets, tqdm, threadpoolctl, tensorboard-data-server, six, safetensors, rpds-py, retrying, regex, pyyaml, pyparsing, pygments, pydantic-core, pybind11, psutil, protobuf, propcache, platformdirs, pexpect, parso, packaging, numpy, nest-asyncio, narwhals, mypy-extensions, multidict, msgpack, markdown, lmdb, llvmlite, lazy-importer, kiwisolver, jupyterlab_widgets, janus, itsdangerous, idna, humanfriendly, grpcio, future, frozenlist, fonttools, fastjsonschema, executing, einops, decorator, cython, cycler, configargparse, comm, cloudpickle, click, charset_normalizer, certifi, blinker, attrs, asttokens, annotated-types, aiohappyeyeballs, absl-py, yarl, yapf, xatlas, typing-inspect, trimesh, traittypes, tifffile, tb_nightly, stack_data, scipy, requests, referencing, python-dateutil, pyquaternion, pymeshlab, pydantic, prompt_toolkit, plotly, opencv-python-headless, opencv-python, omegaconf, numba, matplotlib-inline, marshmallow, lightning-utilities, lazy-loader, jupyter-core, joblib, jedi, ipython-pygments-lexers, importlib-metadata, imageio, Flask, deprecated, cupy-cuda12x, contourpy, coloredlogs, aiosignal, scikit-learn, scikit-image, pymatting, pooch, pandas, onnxruntime, matplotlib, jsonschema-specifications, ipython, huggingface-hub, dataclasses-json, dash, bpy, aiohttp, torchmetrics, torchdiffeq, tokenizers, pygltflib, jsonschema, ipywidgets, filterpy, diffusers, deepspeed, accelerate, transformers, timm, rembg, pytorch-lightning, nbformat, ipydatawidgets, facexlib, basicsr, pythreejs, open3d, gfpgan, realesrgan
   Attempting uninstall: numpy
@@ -1514,237 +1800,310 @@ Obtaining file:///opt/h3d/hy3dpaint/custom_rasterizer
 Building wheels for collected packages: custom_rasterizer
   Building editable for custom_rasterizer (pyproject.toml): started
   Building editable for custom_rasterizer (pyproject.toml): still running...
-  Building editable for custom_rasterizer (pyproject.toml): finished with status 'error'
-  error: subprocess-exited-with-error
-  
-  × Building editable for custom_rasterizer (pyproject.toml) did not run successfully.
-  │ exit code: 1
-  ╰─> [211 lines of output]
-      No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
-      running editable_wheel
-      creating /tmp/pip-ephem-wheel-cache-mauaxlyk/wheels/8e/51/7d/c039684026b085eda5fd0f03a792330f8610d63e3df42cad05/tmptloei2ve/.tmp-x3q70072/custom_rasterizer.egg-info
-      writing /tmp/pip-ephem-wheel-cache-mauaxlyk/wheels/8e/51/7d/c039684026b085eda5fd0f03a792330f8610d63e3df42cad05/tmptloei2ve/.tmp-x3q70072/custom_rasterizer.egg-info/PKG-INFO
-      writing dependency_links to /tmp/pip-ephem-wheel-cache-mauaxlyk/wheels/8e/51/7d/c039684026b085eda5fd0f03a792330f8610d63e3df42cad05/tmptloei2ve/.tmp-x3q70072/custom_rasterizer.egg-info/dependency_links.txt
-      writing top-level names to /tmp/pip-ephem-wheel-cache-mauaxlyk/wheels/8e/51/7d/c039684026b085eda5fd0f03a792330f8610d63e3df42cad05/tmptloei2ve/.tmp-x3q70072/custom_rasterizer.egg-info/top_level.txt
-      writing manifest file '/tmp/pip-ephem-wheel-cache-mauaxlyk/wheels/8e/51/7d/c039684026b085eda5fd0f03a792330f8610d63e3df42cad05/tmptloei2ve/.tmp-x3q70072/custom_rasterizer.egg-info/SOURCES.txt'
-      reading manifest file '/tmp/pip-ephem-wheel-cache-mauaxlyk/wheels/8e/51/7d/c039684026b085eda5fd0f03a792330f8610d63e3df42cad05/tmptloei2ve/.tmp-x3q70072/custom_rasterizer.egg-info/SOURCES.txt'
-      writing manifest file '/tmp/pip-ephem-wheel-cache-mauaxlyk/wheels/8e/51/7d/c039684026b085eda5fd0f03a792330f8610d63e3df42cad05/tmptloei2ve/.tmp-x3q70072/custom_rasterizer.egg-info/SOURCES.txt'
-      creating '/tmp/pip-ephem-wheel-cache-mauaxlyk/wheels/8e/51/7d/c039684026b085eda5fd0f03a792330f8610d63e3df42cad05/tmptloei2ve/.tmp-x3q70072/custom_rasterizer-0.1.dist-info'
-      creating /tmp/pip-ephem-wheel-cache-mauaxlyk/wheels/8e/51/7d/c039684026b085eda5fd0f03a792330f8610d63e3df42cad05/tmptloei2ve/.tmp-x3q70072/custom_rasterizer-0.1.dist-info/WHEEL
-      running build_py
-      running build_ext
-      /usr/local/lib/python3.11/site-packages/torch/utils/cpp_extension.py:361: UserWarning:
-      
-                                     !! WARNING !!
-      
-      !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-      Your compiler (clang++) is not compatible with the compiler Pytorch was
-      built with for this platform, which is g++ on linux. Please
-      use g++ to to compile your extension. Alternatively, you may
-      compile PyTorch from source using clang++, and then you can also use
-      clang++ to compile your extension.
-      
-      See https://github.com/pytorch/pytorch/blob/master/CONTRIBUTING.md for help
-      with compiling PyTorch from source.
-      !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-      
-                                    !! WARNING !!
-      
-        warnings.warn(WRONG_COMPILER_WARNING.format(
-      /usr/local/lib/python3.11/site-packages/torch/utils/cpp_extension.py:426: UserWarning: There are no clang++ version bounds defined for CUDA version 12.4
-        warnings.warn(f'There are no {compiler_name} version bounds defined for CUDA version {cuda_str_version}')
-      building 'custom_rasterizer_kernel' extension
-      Emitting ninja build file /tmp/tmph_ewpzj_.build-temp/build.ninja...
-      Compiling objects...
-      Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
-      [1/3] c++ -MMD -MF /tmp/tmph_ewpzj_.build-temp/lib/custom_rasterizer_kernel/rasterizer.o.d -pthread -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -march=x86-64-v3 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC -g0 -fPIC -I/usr/local/lib/python3.11/site-packages/torch/include -I/usr/local/lib/python3.11/site-packages/torch/include/torch/csrc/api/include -I/usr/local/lib/python3.11/site-packages/torch/include/TH -I/usr/local/lib/python3.11/site-packages/torch/include/THC -I/usr/local/cuda/include -I/usr/local/include/python3.11 -c -c /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer.cpp -o /tmp/tmph_ewpzj_.build-temp/lib/custom_rasterizer_kernel/rasterizer.o -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=custom_rasterizer_kernel -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++17
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer.cpp: In function ‘void rasterizeTriangleCPU(int, float*, float*, float*, int, int, long long unsigned int*, float*, float)’:
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer.cpp:15:31: warning: narrowing conversion of ‘((double)px + 5.0e-1)’ from ‘double’ to ‘float’ [-Wnarrowing]
-         15 |             float vt[2] = {px + 0.5, py + 0.5};
-            |                            ~~~^~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer.cpp:15:41: warning: narrowing conversion of ‘((double)py + 5.0e-1)’ from ‘double’ to ‘float’ [-Wnarrowing]
-         15 |             float vt[2] = {px + 0.5, py + 0.5};
-            |                                      ~~~^~~~~
-      [2/3] c++ -MMD -MF /tmp/tmph_ewpzj_.build-temp/lib/custom_rasterizer_kernel/grid_neighbor.o.d -pthread -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -march=x86-64-v3 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC -g0 -fPIC -I/usr/local/lib/python3.11/site-packages/torch/include -I/usr/local/lib/python3.11/site-packages/torch/include/torch/csrc/api/include -I/usr/local/lib/python3.11/site-packages/torch/include/TH -I/usr/local/lib/python3.11/site-packages/torch/include/THC -I/usr/local/cuda/include -I/usr/local/include/python3.11 -c -c /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp -o /tmp/tmph_ewpzj_.build-temp/lib/custom_rasterizer_kernel/grid_neighbor.o -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=custom_rasterizer_kernel -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++17
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp: In function ‘void DownsampleGrid(Grid&, Grid&)’:
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:164:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        164 |     for (int i = 0; i < src.seq2grid.size(); ++i) {
-            |                     ~~^~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:182:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        182 |     for (int i = 0; i < seq2normal_count.size(); i += 3) {
-            |                     ~~^~~~~~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp: In function ‘void NeighborGrid(Grid&, std::vector<at::Tensor>, int)’:
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:203:13: warning: unused variable ‘num_view_layers’ [-Wunused-variable]
-        203 |         int num_view_layers = t0.size(0);
-            |             ^~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp: In function ‘void PadGrid(Grid&, Grid&, std::vector<at::Tensor>&)’:
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:271:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        271 |     for (int i = 0; i < downsample_seq.size(); ++i) {
-            |                     ~~^~~~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:281:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        281 |     for (int i = 0; i < tar_seq2grid.size(); ++i) {
-            |                     ~~^~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp: In function ‘std::vector<std::vector<at::Tensor> > build_hierarchy(std::vector<at::Tensor>, std::vector<at::Tensor>, int, int)’:
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:315:68: warning: format ‘%d’ expects argument of type ‘int’, but argument 2 has type ‘std::vector<at::Tensor>::size_type’ {aka ‘long unsigned int’} [-Wformat=]
-        315 |         printf("Alert! We require 3 layers and at least 1 level! (%d %d)\n", view_layer_positions.size(), num_level);
-            |                                                                   ~^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-            |                                                                    |                                  |
-            |                                                                    int                                std::vector<at::Tensor>::size_type {aka long unsigned int}
-            |                                                                   %ld
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:382:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        382 |     for (int i = grids[0].num_origin_seq; i < grids[0].seq2grid.size(); ++i) {
-            |                                           ~~^~~~~~~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:397:57: warning: narrowing conversion of ‘(seq2pos.std::vector<float, std::allocator<float> >::size() / 3)’ from ‘std::vector<float, std::allocator<float> >::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-        397 |     texture_positions[0] = torch::zeros({seq2pos.size() / 3, 3}, float_options);
-            |                                          ~~~~~~~~~~~~~~~^~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:397:57: warning: narrowing conversion of ‘(seq2pos.std::vector<float, std::allocator<float> >::size() / 3)’ from ‘std::vector<float, std::allocator<float> >::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:398:57: warning: narrowing conversion of ‘(seq2pos.std::vector<float, std::allocator<float> >::size() / 3)’ from ‘std::vector<float, std::allocator<float> >::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-        398 |     texture_positions[1] = torch::zeros({seq2pos.size() / 3}, float_options);
-            |                                          ~~~~~~~~~~~~~~~^~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:398:57: warning: narrowing conversion of ‘(seq2pos.std::vector<float, std::allocator<float> >::size() / 3)’ from ‘std::vector<float, std::allocator<float> >::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:402:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        402 |     for (int i = 0; i < grids[0].seq2grid.size(); ++i) {
-            |                     ~~^~~~~~~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:406:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Grid>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        406 |     for (int i = 0; i < grids.size(); ++i) {
-            |                     ~~^~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:407:65: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::seq2grid.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-        407 |         grid_neighbors[i] = torch::zeros({grids[i].seq2grid.size(), 9}, int64_options);
-            |                                           ~~~~~~~~~~~~~~~~~~~~~~^~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:407:65: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::seq2grid.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:409:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        409 |         for (int j = 0; j < grids[i].seq2neighbor.size(); ++j) {
-            |                         ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:413:73: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::seq2evencorner.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-        413 |         grid_evencorners[i] = torch::zeros({grids[i].seq2evencorner.size()}, int64_options);
-            |                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:413:73: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::seq2evencorner.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:414:71: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::seq2oddcorner.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-        414 |         grid_oddcorners[i] = torch::zeros({grids[i].seq2oddcorner.size()}, int64_options);
-            |                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:414:71: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::seq2oddcorner.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:416:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        416 |         for (int j = 0; j < grids[i].seq2evencorner.size(); ++j) {
-            |                         ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:420:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        420 |         for (int j = 0; j < grids[i].seq2oddcorner.size(); ++j) {
-            |                         ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:423:19: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Grid>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        423 |         if (i + 1 < grids.size()) {
-            |             ~~~~~~^~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:424:77: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::downsample_seq.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-        424 |             grid_downsamples[i] = torch::zeros({grids[i].downsample_seq.size()}, int64_options);
-            |                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:424:77: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::downsample_seq.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:426:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        426 |             for (int j = 0; j < grids[i].downsample_seq.size(); ++j) {
-            |                             ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp: In function ‘std::vector<std::vector<at::Tensor> > build_hierarchy_with_feat(std::vector<at::Tensor>, std::vector<at::Tensor>, std::vector<at::Tensor>, int, int)’:
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:442:68: warning: format ‘%d’ expects argument of type ‘int’, but argument 2 has type ‘std::vector<at::Tensor>::size_type’ {aka ‘long unsigned int’} [-Wformat=]
-        442 |         printf("Alert! We require 3 layers and at least 1 level! (%d %d)\n", view_layer_positions.size(), num_level);
-            |                                                                   ~^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-            |                                                                    |                                  |
-            |                                                                    int                                std::vector<at::Tensor>::size_type {aka long unsigned int}
-            |                                                                   %ld
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:518:45: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        518 |     for (int i = grids[0].num_origin_seq; i < grids[0].seq2grid.size(); ++i) {
-            |                                           ~~^~~~~~~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:537:57: warning: narrowing conversion of ‘(seq2pos.std::vector<float, std::allocator<float> >::size() / 3)’ from ‘std::vector<float, std::allocator<float> >::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-        537 |     texture_positions[0] = torch::zeros({seq2pos.size() / 3, 3}, float_options);
-            |                                          ~~~~~~~~~~~~~~~^~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:537:57: warning: narrowing conversion of ‘(seq2pos.std::vector<float, std::allocator<float> >::size() / 3)’ from ‘std::vector<float, std::allocator<float> >::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:538:57: warning: narrowing conversion of ‘(seq2pos.std::vector<float, std::allocator<float> >::size() / 3)’ from ‘std::vector<float, std::allocator<float> >::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-        538 |     texture_positions[1] = torch::zeros({seq2pos.size() / 3}, float_options);
-            |                                          ~~~~~~~~~~~~~~~^~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:538:57: warning: narrowing conversion of ‘(seq2pos.std::vector<float, std::allocator<float> >::size() / 3)’ from ‘std::vector<float, std::allocator<float> >::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:539:54: warning: narrowing conversion of ‘(seq2feat.std::vector<float, std::allocator<float> >::size() / ((std::vector<float, std::allocator<float> >::size_type)feat_channel))’ from ‘std::vector<float, std::allocator<float> >::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-        539 |     texture_feats[0] = torch::zeros({seq2feat.size() / feat_channel, feat_channel}, float_options);
-            |                                      ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:539:54: warning: narrowing conversion of ‘(seq2feat.std::vector<float, std::allocator<float> >::size() / ((std::vector<float, std::allocator<float> >::size_type)feat_channel))’ from ‘std::vector<float, std::allocator<float> >::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:543:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        543 |     for (int i = 0; i < grids[0].seq2grid.size(); ++i) {
-            |                     ~~^~~~~~~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:549:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Grid>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        549 |     for (int i = 0; i < grids.size(); ++i) {
-            |                     ~~^~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:550:65: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::seq2grid.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-        550 |         grid_neighbors[i] = torch::zeros({grids[i].seq2grid.size(), 9}, int64_options);
-            |                                           ~~~~~~~~~~~~~~~~~~~~~~^~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:550:65: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::seq2grid.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:552:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        552 |         for (int j = 0; j < grids[i].seq2neighbor.size(); ++j) {
-            |                         ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:555:73: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::seq2evencorner.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-        555 |         grid_evencorners[i] = torch::zeros({grids[i].seq2evencorner.size()}, int64_options);
-            |                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:555:73: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::seq2evencorner.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:556:71: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::seq2oddcorner.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-        556 |         grid_oddcorners[i] = torch::zeros({grids[i].seq2oddcorner.size()}, int64_options);
-            |                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:556:71: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::seq2oddcorner.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:558:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        558 |         for (int j = 0; j < grids[i].seq2evencorner.size(); ++j) {
-            |                         ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:562:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        562 |         for (int j = 0; j < grids[i].seq2oddcorner.size(); ++j) {
-            |                         ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:565:19: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Grid>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        565 |         if (i + 1 < grids.size()) {
-            |             ~~~~~~^~~~~~~~~~~~~~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:566:77: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::downsample_seq.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-        566 |             grid_downsamples[i] = torch::zeros({grids[i].downsample_seq.size()}, int64_options);
-            |                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:566:77: warning: narrowing conversion of ‘grids.std::vector<Grid>::operator[](((std::vector<Grid>::size_type)i)).Grid::downsample_seq.std::vector<int>::size()’ from ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} to ‘long int’ [-Wnarrowing]
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/grid_neighbor.cpp:568:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
-        568 |             for (int j = 0; j < grids[i].downsample_seq.size(); ++j) {
-            |                             ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-      [3/3] /usr/local/cuda/bin/nvcc --generate-dependencies-with-compile --dependency-output /tmp/tmph_ewpzj_.build-temp/lib/custom_rasterizer_kernel/rasterizer_gpu.o.d -I/usr/local/lib/python3.11/site-packages/torch/include -I/usr/local/lib/python3.11/site-packages/torch/include/torch/csrc/api/include -I/usr/local/lib/python3.11/site-packages/torch/include/TH -I/usr/local/lib/python3.11/site-packages/torch/include/THC -I/usr/local/cuda/include -I/usr/local/include/python3.11 -c -c /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer_gpu.cu -o /tmp/tmph_ewpzj_.build-temp/lib/custom_rasterizer_kernel/rasterizer_gpu.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=custom_rasterizer_kernel -D_GLIBCXX_USE_CXX11_ABI=0 -gencode=arch=compute_80,code=sm_80 -gencode=arch=compute_86,code=sm_86 -gencode=arch=compute_89,code=sm_89 -gencode=arch=compute_90,code=sm_90 -std=c++17
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer_gpu.cu(57): warning #186-D: pointless comparison of unsigned integer with zero
-            if (f >= 0) {
-                  ^
-      
-      Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
-      
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer_gpu.cu(57): warning #186-D: pointless comparison of unsigned integer with zero
-            if (f >= 0) {
-                  ^
-      
-      Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
-      
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer_gpu.cu(57): warning #186-D: pointless comparison of unsigned integer with zero
-            if (f >= 0) {
-                  ^
-      
-      Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
-      
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer_gpu.cu(57): warning #186-D: pointless comparison of unsigned integer with zero
-            if (f >= 0) {
-                  ^
-      
-      Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
-      
-      /opt/h3d/hy3dpaint/custom_rasterizer/lib/custom_rasterizer_kernel/rasterizer_gpu.cu(57): warning #186-D: pointless comparison of unsigned integer with zero
-            if (f >= 0) {
-                  ^
-      
-      Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
-      
-      clang++ -pthread -Wsign-compare -Wunreachable-code -DNDEBUG -g -fwrapv -O3 -Wall -O3 -fstack-protector -fstack-clash-protection -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2 -march=x86-64-v3 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -fPIC -g0 -shared -g0 /tmp/tmph_ewpzj_.build-temp/lib/custom_rasterizer_kernel/grid_neighbor.o /tmp/tmph_ewpzj_.build-temp/lib/custom_rasterizer_kernel/rasterizer.o /tmp/tmph_ewpzj_.build-temp/lib/custom_rasterizer_kernel/rasterizer_gpu.o -L/usr/local/lib/python3.11/site-packages/torch/lib -L/usr/local/cuda/lib64 -L/install/lib -lc10 -ltorch -ltorch_cpu -ltorch_python -lcudart -lc10_cuda -ltorch_cuda -o /tmp/tmpn_djqnfg.build-lib/custom_rasterizer_kernel.cpython-311-x86_64-linux-gnu.so
-      error: [Errno 2] No such file or directory: 'clang++'
-      [end of output]
-  
-  note: This error originates from a subprocess, and is likely not a problem with pip.
-  ERROR: Failed building editable for custom_rasterizer
-Failed to build custom_rasterizer
+  Building editable for custom_rasterizer (pyproject.toml): finished with status 'done'
+  Created wheel for custom_rasterizer: filename=custom_rasterizer-0.1-0.editable-cp311-cp311-linux_x86_64.whl size=1286 sha256=3f4a9bb9361c006a9ea8126a575743002bb5c8f95a9276c237daf9d883e1dc41
+  Stored in directory: /tmp/pip-ephem-wheel-cache-8nk_fcua/wheels/8e/51/7d/c039684026b085eda5fd0f03a792330f8610d63e3df42cad05
+Successfully built custom_rasterizer
+Installing collected packages: custom_rasterizer
+Successfully installed custom_rasterizer-0.1
 
 [notice] A new release of pip is available: 26.2.2 -> 26.3
 [notice] To update, run: pip install --upgrade pip
-error: failed-wheel-build-for-install
 
-× Failed to build installable wheels for some pyproject.toml based projects
-╰─> custom_rasterizer
-Terminating task due to error: failed to run builder command "cd /opt/h3d/hy3dpaint/custom_rasterizer && CUDA_NVCC_FLAGS=-allow-unsupported-compiler pip install --no-build-isolation -e .": container exit status: 1
-Stopping app - uncaught exception raised locally: ImageBuildError('Image build for im-qx6piJb60GHxCVqaBhT2jO failed.\nView the build logs:\n  modal image logs im-qx6piJb60GHxCVqaBhT2jO').
-Error: Image build for im-qx6piJb60GHxCVqaBhT2jO failed.
-View the build logs:
-  modal image logs im-qx6piJb60GHxCVqaBhT2jO
+=> Step 5: RUN cd /opt/h3d/hy3dpaint/DifferentiableRenderer && c++ -O3 -Wall -shared -std=c++11 -fPIC $(python -m pybind11 --includes) mesh_inpaint_processor.cpp -o mesh_inpaint_processor$(python -c 'import sysconfig;print(sysconfig.get_config_var("EXT_SUFFIX"))')
+
+=> Step 6: RUN mkdir -p /opt/h3d/hy3dpaint/ckpt && wget -q https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth -P /opt/h3d/hy3dpaint/ckpt
+
+=> Step 7: RUN cd /opt/h3d/hy3dpaint && sed -i 's/self\.multiview_cfg_path = "cfgs\/hunyuan-paint-pbr\.yaml"/self.multiview_cfg_path = "hy3dpaint\/cfgs\/hunyuan-paint-pbr.yaml"/' textureGenPipeline.py
+
+=> Step 8: RUN cd /opt/h3d/hy3dpaint/utils && sed -i 's/custom_pipeline = config\.custom_pipeline/custom_pipeline = os.path.join(os.path.dirname(__file__),"..","hunyuanpaintpbr")/' multiview_utils.py
+Saving image...
+Image saved, took 8.87s
+
+Built image im-UDvAwl4NBwfqCv9hkBL4m6 in 199.30s
+
+
+Building image im-RegqmXURlOCdtomyMVJyOQ
+
+=> Step 0: FROM base
+
+=> Step 1: ENV HF_HOME=/models/hf
+
+=> Step 2: ENV HY3DGEN_MODELS=/models/hy3dgen
+
+=> Step 3: ENV HF_HUB_DISABLE_PROGRESS_BARS=1
+Saving image...
+Image saved, took 4.92s
+
+Built image im-RegqmXURlOCdtomyMVJyOQ in 8.26s
+
+
+✓ Created objects.
+├── ✓ Uploaded /home/runner/work/Zarkhaiz/Zarkhaiz/modal/wan_clips.py
+├── ✓ Created Function download_models.
+└── ✓ Created Function make.
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.4.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+models: downloaded in 163s
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.4.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+Torchvision version: 0.20.1+cu124
+torchvision.transforms.functional_tensor not found, applying compatibility fix...
+Applied compatibility fix: created functional_tensor mock module
+The cache for model files in Transformers v4.22.0 has been updated. Migrating your old cache. This is a one-time only operation. You can interrupt this and resume the migration later on by calling `transformers.utils.move_cache()`.
+Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2net.onnx' to file '/root/.u2net/u2net.onnx'.
+
+[1A  0%|                                               | 0.00/176M [00:00<?, ?B/s]
+[1A  4%|█▌                                    | 7.49M/176M [00:00<00:02, 74.9MB/s]
+[1A  9%|███▎                                  | 15.6M/176M [00:00<00:02, 78.3MB/s]
+[1A 13%|█████                                 | 23.5M/176M [00:00<00:01, 78.9MB/s]
+[1A 18%|██████▊                               | 31.7M/176M [00:00<00:01, 80.2MB/s]
+[1A 23%|████████▌                             | 39.7M/176M [00:00<00:01, 78.8MB/s]
+[1A 27%|██████████▎                           | 47.6M/176M [00:00<00:01, 78.4MB/s]
+[1A 32%|███████████▉                          | 55.6M/176M [00:00<00:01, 78.7MB/s]
+[1A 36%|█████████████▋                        | 63.5M/176M [00:00<00:01, 78.8MB/s]
+[1A 41%|███████████████▍                      | 71.4M/176M [00:00<00:01, 78.0MB/s]
+[1A 45%|█████████████████                     | 79.2M/176M [00:01<00:01, 77.0MB/s]
+[1A 49%|██████████████████▊                   | 86.9M/176M [00:01<00:01, 76.3MB/s]
+[1A 54%|████████████████████▍                 | 94.5M/176M [00:01<00:01, 75.7MB/s]
+[1A 58%|██████████████████████▌                | 102M/176M [00:01<00:00, 75.6MB/s]
+[1A 63%|████████████████████████▍              | 110M/176M [00:01<00:00, 77.7MB/s]
+[1A 67%|██████████████████████████▎            | 119M/176M [00:01<00:00, 79.4MB/s]
+[1A 72%|████████████████████████████▏          | 127M/176M [00:01<00:00, 80.3MB/s]
+[1A 77%|█████████████████████████████▉         | 135M/176M [00:01<00:00, 81.6MB/s]
+[1A 82%|███████████████████████████████▊       | 144M/176M [00:01<00:00, 82.0MB/s]
+[1A 86%|█████████████████████████████████▋     | 152M/176M [00:01<00:00, 82.5MB/s]
+[1A 91%|███████████████████████████████████▌   | 160M/176M [00:02<00:00, 82.9MB/s]
+[1A 96%|█████████████████████████████████████▍ | 169M/176M [00:02<00:00, 83.0MB/s]
+[1A  0%|                                               | 0.00/176M [00:00<?, ?B/s]
+[1A100%|███████████████████████████████████████| 176M/176M [00:00<00:00, 1.15TB/s]
+2026-12-01 00:16:44,566 - hy3dgen.shapgen - INFO - Try to load model from local path: /models/hy3dgen/tencent/Hunyuan3D-2.1/hunyuan3d-dit-v2-1
+2026-12-01 00:16:44,568 - hy3dgen.shapgen - INFO - Model path not exists, try to download from huggingface
+2026-12-01 00:16:56,478 - hy3dgen.shapgen - INFO - Loading model from /__modal/volumes/vo-ShbFsW1kGruZgLvxKC2xE8/hy3dgen/tencent/Hunyuan3D-2.1/hunyuan3d-dit-v2-1/model.fp16.ckpt
+using moe
+using moe
+using moe
+using moe
+using moe
+using moe
+PointCrossAttentionEncoder INFO: pc_sharpedge_size is zero
+
+[1ADiffusion Sampling::   0%|          | 0/50 [00:00<?, ?it/s]/usr/local/lib/python3.11/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+
+[1ADiffusion Sampling::   2%|▏         | 1/50 [00:00<00:15,  3.06it/s]
+[1ADiffusion Sampling::   4%|▍         | 2/50 [00:00<00:12,  3.78it/s]
+[1ADiffusion Sampling::   6%|▌         | 3/50 [00:00<00:11,  4.05it/s]
+[1ADiffusion Sampling::   8%|▊         | 4/50 [00:01<00:10,  4.18it/s]
+[1ADiffusion Sampling::  10%|█         | 5/50 [00:01<00:10,  4.26it/s]
+[1ADiffusion Sampling::  12%|█▏        | 6/50 [00:01<00:10,  4.32it/s]
+[1ADiffusion Sampling::  14%|█▍        | 7/50 [00:01<00:09,  4.35it/s]
+[1ADiffusion Sampling::  16%|█▌        | 8/50 [00:01<00:09,  4.37it/s]
+[1ADiffusion Sampling::  18%|█▊        | 9/50 [00:02<00:09,  4.38it/s]
+[1ADiffusion Sampling::  20%|██        | 10/50 [00:02<00:09,  4.39it/s]
+[1ADiffusion Sampling::  22%|██▏       | 11/50 [00:02<00:08,  4.40it/s]
+[1ADiffusion Sampling::  24%|██▍       | 12/50 [00:02<00:08,  4.40it/s]
+[1ADiffusion Sampling::  26%|██▌       | 13/50 [00:03<00:08,  4.40it/s]
+[1ADiffusion Sampling::  28%|██▊       | 14/50 [00:03<00:08,  4.39it/s]
+[1ADiffusion Sampling::  30%|███       | 15/50 [00:03<00:07,  4.38it/s]
+[1ADiffusion Sampling::  32%|███▏      | 16/50 [00:03<00:07,  4.38it/s]
+[1ADiffusion Sampling::  34%|███▍      | 17/50 [00:03<00:07,  4.37it/s]
+[1ADiffusion Sampling::  36%|███▌      | 18/50 [00:04<00:07,  4.38it/s]
+[1ADiffusion Sampling::  38%|███▊      | 19/50 [00:04<00:07,  4.38it/s]
+[1ADiffusion Sampling::  40%|████      | 20/50 [00:04<00:06,  4.38it/s]
+[1ADiffusion Sampling::  42%|████▏     | 21/50 [00:04<00:06,  4.38it/s]
+[1ADiffusion Sampling::  44%|████▍     | 22/50 [00:05<00:06,  4.36it/s]
+[1ADiffusion Sampling::  46%|████▌     | 23/50 [00:05<00:06,  4.36it/s]
+[1ADiffusion Sampling::  48%|████▊     | 24/50 [00:05<00:05,  4.36it/s]
+[1ADiffusion Sampling::  50%|█████     | 25/50 [00:05<00:05,  4.37it/s]
+[1ADiffusion Sampling::  52%|█████▏    | 26/50 [00:06<00:05,  4.38it/s]
+[1ADiffusion Sampling::  54%|█████▍    | 27/50 [00:06<00:05,  4.38it/s]
+[1ADiffusion Sampling::  56%|█████▌    | 28/50 [00:06<00:05,  4.37it/s]
+[1ADiffusion Sampling::  58%|█████▊    | 29/50 [00:06<00:04,  4.36it/s]
+[1ADiffusion Sampling::  60%|██████    | 30/50 [00:06<00:04,  4.36it/s]
+[1ADiffusion Sampling::  62%|██████▏   | 31/50 [00:07<00:04,  4.36it/s]
+[1ADiffusion Sampling::  64%|██████▍   | 32/50 [00:07<00:04,  4.36it/s]
+[1ADiffusion Sampling::  66%|██████▌   | 33/50 [00:07<00:03,  4.36it/s]
+[1ADiffusion Sampling::  68%|██████▊   | 34/50 [00:07<00:03,  4.36it/s]
+[1ADiffusion Sampling::  70%|███████   | 35/50 [00:08<00:03,  4.37it/s]
+[1ADiffusion Sampling::  72%|███████▏  | 36/50 [00:08<00:03,  4.37it/s]
+[1ADiffusion Sampling::  74%|███████▍  | 37/50 [00:08<00:02,  4.37it/s]
+[1ADiffusion Sampling::  76%|███████▌  | 38/50 [00:08<00:02,  4.37it/s]
+[1ADiffusion Sampling::  78%|███████▊  | 39/50 [00:08<00:02,  4.36it/s]
+[1ADiffusion Sampling::  80%|████████  | 40/50 [00:09<00:02,  4.36it/s]
+[1ADiffusion Sampling::  82%|████████▏ | 41/50 [00:09<00:02,  4.35it/s]
+[1ADiffusion Sampling::  84%|████████▍ | 42/50 [00:09<00:01,  4.34it/s]
+[1ADiffusion Sampling::  86%|████████▌ | 43/50 [00:09<00:01,  4.34it/s]
+[1ADiffusion Sampling::  88%|████████▊ | 44/50 [00:10<00:01,  4.33it/s]
+[1ADiffusion Sampling::  90%|█████████ | 45/50 [00:10<00:01,  4.33it/s]
+[1ADiffusion Sampling::  92%|█████████▏| 46/50 [00:10<00:00,  4.33it/s]
+[1ADiffusion Sampling::  94%|█████████▍| 47/50 [00:10<00:00,  4.32it/s]
+[1ADiffusion Sampling::  96%|█████████▌| 48/50 [00:11<00:00,  4.32it/s]
+[1ADiffusion Sampling::  98%|█████████▊| 49/50 [00:11<00:00,  4.32it/s]
+[1ADiffusion Sampling:: 100%|██████████| 50/50 [00:11<00:00,  4.32it/s]
+[1ADiffusion Sampling:: 100%|██████████| 50/50 [00:11<00:00,  4.33it/s]
+
+[1AVolume Decoding:   0%|          | 0/286 [00:00<?, ?it/s]
+[1AVolume Decoding:  16%|█▋        | 47/286 [00:00<00:00, 352.74it/s]
+[1AVolume Decoding:  29%|██▉       | 83/286 [00:02<00:06, 32.42it/s] 
+[1AVolume Decoding:  35%|███▍      | 99/286 [00:03<00:06, 26.89it/s]
+[1AVolume Decoding:  38%|███▊      | 109/286 [00:03<00:07, 24.58it/s]
+[1AVolume Decoding:  41%|████      | 116/286 [00:04<00:07, 23.17it/s]
+[1AVolume Decoding:  42%|████▏     | 121/286 [00:04<00:07, 22.23it/s]
+[1AVolume Decoding:  44%|████▎     | 125/286 [00:04<00:07, 21.49it/s]
+[1AVolume Decoding:  45%|████▌     | 129/286 [00:04<00:07, 20.74it/s]
+[1AVolume Decoding:  46%|████▌     | 132/286 [00:04<00:07, 20.23it/s]
+[1AVolume Decoding:  47%|████▋     | 135/286 [00:05<00:07, 19.69it/s]
+[1AVolume Decoding:  48%|████▊     | 138/286 [00:05<00:07, 19.36it/s]
+[1AVolume Decoding:  49%|████▉     | 141/286 [00:05<00:07, 18.88it/s]
+[1AVolume Decoding:  50%|█████     | 143/286 [00:05<00:07, 18.69it/s]
+[1AVolume Decoding:  51%|█████     | 145/286 [00:05<00:07, 18.46it/s]
+[1AVolume Decoding:  51%|█████▏    | 147/286 [00:05<00:07, 18.23it/s]
+[1AVolume Decoding:  52%|█████▏    | 149/286 [00:05<00:07, 18.14it/s]
+[1AVolume Decoding:  53%|█████▎    | 151/286 [00:06<00:07, 17.99it/s]
+[1AVolume Decoding:  53%|█████▎    | 153/286 [00:06<00:07, 17.78it/s]
+[1AVolume Decoding:  54%|█████▍    | 155/286 [00:06<00:07, 17.74it/s]
+[1AVolume Decoding:  55%|█████▍    | 157/286 [00:06<00:07, 17.68it/s]
+[1AVolume Decoding:  56%|█████▌    | 159/286 [00:06<00:07, 17.65it/s]
+[1AVolume Decoding:  56%|█████▋    | 161/286 [00:06<00:07, 17.52it/s]
+[1AVolume Decoding:  57%|█████▋    | 163/286 [00:06<00:06, 17.59it/s]
+[1AVolume Decoding:  58%|█████▊    | 165/286 [00:06<00:06, 17.58it/s]
+[1AVolume Decoding:  58%|█████▊    | 167/286 [00:06<00:06, 17.48it/s]
+[1AVolume Decoding:  59%|█████▉    | 169/286 [00:07<00:06, 17.50it/s]
+[1AVolume Decoding:  60%|█████▉    | 171/286 [00:07<00:06, 17.54it/s]
+[1AVolume Decoding:  60%|██████    | 173/286 [00:07<00:06, 17.54it/s]
+[1AVolume Decoding:  61%|██████    | 175/286 [00:07<00:06, 17.45it/s]
+[1AVolume Decoding:  62%|██████▏   | 177/286 [00:07<00:06, 17.58it/s]
+[1AVolume Decoding:  63%|██████▎   | 179/286 [00:07<00:06, 17.55it/s]
+[1AVolume Decoding:  63%|██████▎   | 181/286 [00:07<00:06, 17.50it/s]
+[1AVolume Decoding:  64%|██████▍   | 183/286 [00:07<00:05, 17.60it/s]
+[1AVolume Decoding:  65%|██████▍   | 185/286 [00:07<00:05, 17.58it/s]
+[1AVolume Decoding:  65%|██████▌   | 187/286 [00:08<00:05, 17.55it/s]
+[1AVolume Decoding:  66%|██████▌   | 189/286 [00:08<00:05, 17.58it/s]
+[1AVolume Decoding:  67%|██████▋   | 191/286 [00:08<00:05, 17.58it/s]
+[1AVolume Decoding:  67%|██████▋   | 193/286 [00:08<00:05, 17.57it/s]
+[1AVolume Decoding:  68%|██████▊   | 195/286 [00:08<00:05, 17.52it/s]
+[1AVolume Decoding:  69%|██████▉   | 197/286 [00:08<00:05, 17.61it/s]
+[1AVolume Decoding:  70%|██████▉   | 199/286 [00:08<00:04, 17.62it/s]
+[1AVolume Decoding:  70%|███████   | 201/286 [00:08<00:04, 17.48it/s]
+[1AVolume Decoding:  71%|███████   | 203/286 [00:08<00:04, 17.57it/s]
+[1AVolume Decoding:  72%|███████▏  | 205/286 [00:09<00:04, 17.52it/s]
+[1AVolume Decoding:  72%|███████▏  | 207/286 [00:09<00:04, 17.50it/s]
+[1AVolume Decoding:  73%|███████▎  | 209/286 [00:09<00:04, 17.49it/s]
+[1AVolume Decoding:  74%|███████▍  | 211/286 [00:09<00:04, 17.54it/s]
+[1AVolume Decoding:  74%|███████▍  | 213/286 [00:09<00:04, 17.52it/s]
+[1AVolume Decoding:  75%|███████▌  | 215/286 [00:09<00:04, 17.40it/s]
+[1AVolume Decoding:  76%|███████▌  | 217/286 [00:09<00:03, 17.52it/s]
+[1AVolume Decoding:  77%|███████▋  | 219/286 [00:09<00:03, 17.46it/s]
+[1AVolume Decoding:  77%|███████▋  | 221/286 [00:10<00:03, 17.49it/s]
+[1AVolume Decoding:  78%|███████▊  | 223/286 [00:10<00:03, 17.44it/s]
+[1AVolume Decoding:  79%|███████▊  | 225/286 [00:10<00:03, 17.55it/s]
+[1AVolume Decoding:  79%|███████▉  | 227/286 [00:10<00:03, 17.54it/s]
+[1AVolume Decoding:  80%|████████  | 229/286 [00:10<00:03, 17.48it/s]
+[1AVolume Decoding:  81%|████████  | 231/286 [00:10<00:03, 17.58it/s]
+[1AVolume Decoding:  81%|████████▏ | 233/286 [00:10<00:03, 17.57it/s]
+[1AVolume Decoding:  82%|████████▏ | 235/286 [00:10<00:02, 17.49it/s]
+[1AVolume Decoding:  83%|████████▎ | 237/286 [00:10<00:02, 17.45it/s]
+[1AVolume Decoding:  84%|████████▎ | 239/286 [00:11<00:02, 17.54it/s]
+[1AVolume Decoding:  84%|████████▍ | 241/286 [00:11<00:02, 17.54it/s]
+[1AVolume Decoding:  85%|████████▍ | 243/286 [00:11<00:02, 17.45it/s]
+[1AVolume Decoding:  86%|████████▌ | 245/286 [00:11<00:02, 17.56it/s]
+[1AVolume Decoding:  86%|████████▋ | 247/286 [00:11<00:02, 17.51it/s]
+[1AVolume Decoding:  87%|████████▋ | 249/286 [00:11<00:02, 17.49it/s]
+[1AVolume Decoding:  88%|████████▊ | 251/286 [00:11<00:02, 17.49it/s]
+[1AVolume Decoding:  88%|████████▊ | 253/286 [00:11<00:01, 17.55it/s]
+[1AVolume Decoding:  89%|████████▉ | 255/286 [00:11<00:01, 17.56it/s]
+[1AVolume Decoding:  90%|████████▉ | 257/286 [00:12<00:01, 17.44it/s]
+[1AVolume Decoding:  91%|█████████ | 259/286 [00:12<00:01, 17.55it/s]
+[1AVolume Decoding:  91%|█████████▏| 261/286 [00:12<00:01, 17.53it/s]
+[1AVolume Decoding:  92%|█████████▏| 263/286 [00:12<00:01, 17.46it/s]
+[1AVolume Decoding:  93%|█████████▎| 265/286 [00:12<00:01, 17.45it/s]
+[1AVolume Decoding:  93%|█████████▎| 267/286 [00:12<00:01, 17.53it/s]
+[1AVolume Decoding:  94%|█████████▍| 269/286 [00:12<00:00, 17.51it/s]
+[1AVolume Decoding:  95%|█████████▍| 271/286 [00:12<00:00, 17.38it/s]
+[1AVolume Decoding:  95%|█████████▌| 273/286 [00:12<00:00, 17.43it/s]
+[1AVolume Decoding:  96%|█████████▌| 275/286 [00:13<00:00, 17.46it/s]
+[1AVolume Decoding:  97%|█████████▋| 277/286 [00:13<00:00, 17.49it/s]
+[1AVolume Decoding:  98%|█████████▊| 279/286 [00:13<00:00, 17.39it/s]
+[1AVolume Decoding:  98%|█████████▊| 281/286 [00:13<00:00, 17.51it/s]
+[1AVolume Decoding:  99%|█████████▉| 283/286 [00:13<00:00, 17.48it/s]
+[1AVolume Decoding: 100%|█████████▉| 285/286 [00:13<00:00, 17.48it/s]Volume Decoding: 100%|██████████| 286/286 [00:13<00:00, 20.83it/s]
+could not get a list of mounted file-systems
+
+[1ALoading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+[1ALoading pipeline components...:  33%|███▎      | 2/6 [00:01<00:02,  1.43it/s]
+[1ALoading pipeline components...:  83%|████████▎ | 5/6 [00:01<00:00,  3.27it/s]
+[1ALoading pipeline components...: 100%|██████████| 6/6 [00:13<00:00,  3.06s/it]
+[1ALoading pipeline components...: 100%|██████████| 6/6 [00:13<00:00,  2.22s/it]
+job failed: front_b_v001 ModuleNotFoundError("No module named 'pkg_resources'")
+Traceback (most recent call last):
+Stopping app - local entrypoint completed.
+  File "/pkg/modal/_runtime/container_io_manager.py", line 987, in handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 189, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 266, in call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/wan_clips.py", line 133, in make
+    paint = Hunyuan3DPaintPipeline(conf)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/h3d/hy3dpaint/textureGenPipeline.py", line 84, in __init__
+    self.load_models()
+  File "/opt/h3d/hy3dpaint/textureGenPipeline.py", line 89, in load_models
+    self.models["multiview_model"] = multiviewDiffusionNet(self.config)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/h3d/hy3dpaint/utils/multiview_utils.py", line 56, in __init__
+    from hunyuanpaintpbr.unet.modules import Dino_v2
+  File "/opt/h3d/hy3dpaint/hunyuanpaintpbr/__init__.py", line 16, in <module>
+    from .unet.model import HunyuanPaint
+  File "/opt/h3d/hy3dpaint/hunyuanpaintpbr/unet/model.py", line 22, in <module>
+    import pytorch_lightning as pl
+  File "/usr/local/lib/python3.11/site-packages/pytorch_lightning/__init__.py", line 34, in <module>
+    from lightning_fabric.utilities.seed import seed_everything  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/lightning_fabric/__init__.py", line 29, in <module>
+    __import__("pkg_resources").declare_namespace(__name__)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'pkg_resources'
+✓ App completed. View run at 
+https://modal.com/apps/marjanash/main/ap-9Jkp0xMS5Zioyxt4F6aARA
