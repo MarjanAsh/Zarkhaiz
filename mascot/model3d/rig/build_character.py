@@ -49,6 +49,10 @@ for typ, frag in P["parts"].items():
 for frag in P["clothes"]:
     step("clothes " + frag, lambda: HumanService.add_mhclo_asset(str(DATA / "clothes" / frag), base, asset_type="Clothes", subdiv_levels=0))
 
+for o in [o for o in bpy.context.scene.objects if o.type == "MESH"]:
+    if not any(m.type == "SUBSURF" for m in o.modifiers):
+        m = o.modifiers.new("subdiv", "SUBSURF"); m.levels = 1; m.render_levels = 1
+    for poly in o.data.polygons: poly.use_smooth = True
 arm = base.parent if base.parent and base.parent.type == "ARMATURE" else None
 print("ARMATURE", arm.name if arm else None, "bones", len(arm.data.bones) if arm else 0)
 print("OBJECTS", [(o.name, o.type, len(o.data.vertices) if o.type == "MESH" else "") for o in bpy.context.scene.objects])
@@ -90,8 +94,26 @@ def shoot(name, yaw_deg, target_z, frame_h, aspect=1.5):
     cam.rotation_euler = (math.radians(90), 0, a)
     sc.render.filepath = str(OUT / f"{name}.png"); bpy.ops.render.render(write_still=True)
 mid = zmin + H / 2
+BODY_SHOTS = True
+chin = head_z - 0.022 * H; hc = (zmax + chin) / 2 + 0.01 * H; hh = (zmax - chin) * 1.7
+LINEUP = argv[argv.index("--lineup") + 1] if "--lineup" in argv else None
+if LINEUP:
+    kind, view, names = LINEUP.split(":"); typ = "Hair" if kind == "hair" else "Clothes"
+    for n in names.split(","):
+        d = DATA / kind if kind == "hair" else DATA / "clothes"
+        f = sorted((d / n).glob("*.mhclo"))
+        if not f: print("LINEUP missing", n); continue
+        try:
+            HumanService.add_mhclo_asset(str(f[0]), base, asset_type=typ, subdiv_levels=1)
+            if view == "body": shoot(f"lu_{n}", 0, mid, H * 1.08)
+            else: shoot(f"lu_{n}", 30, hc, hh, 1.0)
+            obj = [o for o in bpy.context.scene.objects if o.type == "MESH" and o.name.endswith("." + n)]
+            for o in obj: bpy.data.objects.remove(o, do_unlink=True)
+            print("LINEUP ok", n, flush=True)
+        except Exception:
+            print("LINEUP FAIL", n, traceback.format_exc()[-500:], flush=True)
+    print("DONE", OUT); sys.exit(0)
 shoot("body_front", 0, mid, H * 1.08); shoot("body_34", 40, mid, H * 1.08); shoot("body_side", 90, mid, H * 1.08)
-hc = head_z + (zmax - head_z) * 0.42; hh = (zmax - head_z) * 1.75
 shoot("head_front", 0, hc, hh, 1.0); shoot("head_34", 40, hc, hh, 1.0); shoot("head_side", 90, hc, hh, 1.0)
 if SAVE:
     bpy.ops.wm.save_as_mainfile(filepath=str(Path(SAVE).resolve()))

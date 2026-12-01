@@ -1,0 +1,18 @@
+{
+  "name": "wig_v001",
+  "gpu": "NVIDIA L40S",
+  "shape_s": 145.4,
+  "shape_faces": 2681484,
+  "paint_s": 151.1,
+  "files": {
+    "input_rgba.png": 1524500,
+    "shape.glb": 48262116,
+    "textured_mesh.glb": 6658540,
+    "textured_mesh.jpg": 935829,
+    "textured_mesh.mtl": 161,
+    "textured_mesh.obj": 3314492,
+    "textured_mesh_metallic.jpg": 641613,
+    "textured_mesh_roughness.jpg": 830154,
+    "white_mesh_remesh.obj": 1437918
+  }
+}
