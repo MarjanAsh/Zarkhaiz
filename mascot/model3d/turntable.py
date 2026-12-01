@@ -3,7 +3,7 @@
 Usage: blender -b -P mascot/model3d/turntable.py -- <model.glb> <out_dir> [--yaw DEG] [--size 1024]
   --yaw turns the model so that its face looks at the camera (find it from the first front still).
 Writes <out_dir>/{front,34,side,back,face}.png and sheet.jpg (all five in one row).
-Camera: long lens (85 mm equivalent framing via a narrow field), at chest height; soft studio light, white world.
+Camera: 85 mm at chest height; soft three-point light, AgX view transform, transparent film (sheet on white).
 """
 import math, sys
 from pathlib import Path
@@ -41,11 +41,15 @@ for eng in ("BLENDER_EEVEE", "BLENDER_EEVEE_NEXT"):
     except TypeError:
         continue
 sc.render.resolution_x, sc.render.resolution_y = size, int(size * 1.5)
-sc.render.film_transparent = False
-sc.view_settings.view_transform = "Standard"
+sc.render.film_transparent = True  # the sheet step puts the stills on white
+sc.render.image_settings.color_mode = "RGBA"
+try:
+    sc.view_settings.view_transform = "AgX"
+except TypeError:
+    sc.view_settings.view_transform = "Filmic"
 world = bpy.data.worlds.new("w"); sc.world = world
 world.use_nodes = True
-bg = world.node_tree.nodes["Background"]; bg.inputs[0].default_value = (1, 1, 1, 1); bg.inputs[1].default_value = 0.9
+bg = world.node_tree.nodes["Background"]; bg.inputs[0].default_value = (1, 1, 1, 1); bg.inputs[1].default_value = 0.45
 
 
 def light(name, kind, loc, energy, size_=3.0):
@@ -57,9 +61,9 @@ def light(name, kind, loc, energy, size_=3.0):
     o.rotation_euler = (Vector((0, 0, height * 0.55)) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
 
 
-light("key", "AREA", (-2.5 * height, -3 * height, 1.4 * height), 900 * height * height)
-light("fill", "AREA", (3 * height, -2.5 * height, 0.9 * height), 450 * height * height)
-light("rim", "AREA", (0, 3 * height, 1.6 * height), 500 * height * height)
+light("key", "AREA", (-2.5 * height, -3 * height, 1.4 * height), 260 * height * height)
+light("fill", "AREA", (3 * height, -2.5 * height, 0.9 * height), 110 * height * height)
+light("rim", "AREA", (0, 3 * height, 1.6 * height), 220 * height * height)
 
 cam_d = bpy.data.cameras.new("cam"); cam = bpy.data.objects.new("cam", cam_d)
 sc.collection.objects.link(cam); sc.camera = cam

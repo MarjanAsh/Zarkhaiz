@@ -29,9 +29,15 @@ and `mascot/README.md` (the character images).
   the bridge, read `mascot/anim/README.md`, "v2 character"). Wired in with ANIM_SET=v2; current: Ad 03 v004 (`video/outputdm-ad03/out/outputdm_ad03_v004.mp4`, hands and head fixed; for v2 run `fix_hands.py --all`).
 - Next character (2026-11-29, the user: v2 "bht shit hai", wants a 3D cartoon that really moves, FREE tools only;
   OpenRouter stays free tier, Wan 3.0 is paid/closed): Wan 2.2 on Kaggle's free GPU, notebook `video/kaggle-wan22/` (README there).
-- Real 3D model of the v2 character (Dec 1, the user's choice): `mascot/model3d/` (read its README). A-pose views
-  done; the image-to-3D step waits on the free Hugging Face GPU quota (user to choose: wait, HF PRO, or local Mac).
+- Real 3D model of the v2 character (Dec 1, the user's choice): `mascot/model3d/` (read its README). Best model:
+  `mascot/model3d/mesh/h3d21_front_b_v002/textured_mesh.glb` (Hunyuan3D-2.1 on Modal), stills in `stills/`; waits
+  for the user's approval. Mitten hands and a soft face are the known limits.
   On the Mac: Blender 5.3 (Homebrew), uv venv `~/.video-pipeline/venvs/char3d` (gradio_client, trimesh).
+- GPU work: Modal through GitHub Actions (repo secrets MODAL_TOKEN_ID / MODAL_TOKEN_SECRET, payment card on the
+  account; the user, Dec 1: "modal to connect kia tha ... github repo pe bhi attach hai"). Not on the Mac or the VPS
+  (VPS: 4 CPU, 7 GB RAM, no GPU). The gh token has no `workflow` scope, so new GPU jobs reuse `wan22-modal.yml` on
+  their own branch (`gh workflow run wan22-modal.yml --ref <branch>`, `modal/wan_clips.py` = the job script).
+  Before saying a service is missing, check `gh secret list` and the remote branches, not only this machine.
 - Ad 01 (2026-11-26, viral ad with the user's nine-beat script, also for paid ads): `video/outputdm-ad01/` (make.sh,
   AD_COPY.md, `video/README.md` "Ad 01"). Same character pipeline with REEL_DIR / ANIM_TAG=ad01.
 - Ad 02 (followers) `video/outputdm-ad02/`, Ad 03 (website, Nov 27) `video/outputdm-ad03/`. For the next

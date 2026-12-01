@@ -50,8 +50,44 @@ install, images through the ChatGPT bridge, upload of the views to a public Hugg
   TRELLIS.2 on an L40S, about $1.95/GPU-hour, inside the $30/month Starter credits) or Hunyuan3D-2mv on the Mac's GPU
   (multi-view from our 4 views, turbo weights 4.9 GB + VAE 0.4 GB; disk 16 GB free; texture projected in Blender).
 
-### Step 3: turntable stills, not done (no model yet)
-`turntable.py` is written and was run on a dummy model in Blender 5.3 (EEVEE renders, five stills).
+- Correction (user, Dec 1): Modal IS connected, through the GitHub repo: secrets `MODAL_TOKEN_ID` /
+  `MODAL_TOKEN_SECRET` (set Nov 29, payment card on the Modal account) and the workflow `wan22-modal.yml` on branch
+  `modal-wan22` (it ran Wan 2.2 clips on an H100 on Nov 30). Not on the Mac or the VPS.
+- Route chosen: Hunyuan3D-2.1 (shape + PBR paint) on a Modal L40S, script `modal/hunyuan3d.py` on branch
+  `modal-hunyuan3d`. TRELLIS.2 was dropped for Modal: its image encoder `facebook/dinov3-vitl16-pretrain-lvd1689m`
+  is gated with manual approval, and the Space's CUDA wheels are built for sm_120 only. Hunyuan3D-2.1 license:
+  community license, commercial use allowed under 1M monthly users (not EU/UK/South Korea), no rights in outputs.
+- The gh token on the Mac has no `workflow` scope, so a new workflow file could not be pushed ("refusing to allow
+  an OAuth App to create or update workflow"). Instead branch `modal-hunyuan3d` is based on `modal-wan22` with
+  `modal/wan_clips.py` = a copy of `modal/hunyuan3d.py`, and the existing workflow is started by hand:
+  `gh workflow run wan22-modal.yml --ref modal-hunyuan3d`. Outputs land in `modal/out/h3d21_<name>/` on that branch.
+  A workflow of its own needs `gh auth refresh -h github.com -s workflow` by the user.
+
+### Step 2 done on Modal (Dec 1): Hunyuan3D-2.1, two versions
+Five workflow runs (`wan22-modal` on branch `modal-hunyuan3d`): 1 Python 3.10 not supported by Modal's 2026.10 image
+builder -> 3.11 + bpy 4.2.0; 2 custom_rasterizer link needs `clang++` (Modal's standalone Python) -> apt clang;
+3 `pkg_resources` missing for lightning_fabric -> `setuptools<70` + wheel, installed LAST (before the rasterizer it
+broke bdist_wheel); 4 ok. Weights cached in the Modal volume `hunyuan3d-models` (first download 163 s).
+| Version | Settings | GPU time | Result |
+|---|---|---|---|
+| `mesh/h3d21_front_b_v001/` | octree 384, 6 views, 512 texture | shape 115 s + paint 70 s (L40S) | body and suit good; face texture blotchy, beard mostly missing, white patches on the chin |
+| `mesh/h3d21_front_b_v002/` (best) | octree 512, 9 views, 768 texture | shape 137 s + paint 108 s (L40S) | beard, moustache, glasses and profile read as him; face still soft at close range |
+Files per version: `textured_mesh.glb` (PBR: base colour, metallic, roughness), `.obj/.mtl/.jpg`, `input_rgba.png`
+(the background-removed input), `report.json`. Mesh height about 2 units, feet at -1.
+Modal cost: about 10 L40S GPU-minutes in all plus CPU for builds and the download; at about $1.95/GPU-hour that is
+well under $1 (estimate, not read from the Modal bill).
+
+### Step 3: turntable stills (Dec 1)
+`stills/h3d21_v001/`, `stills/h3d21_v002/`: front, 34, side, back, face (768x1152, EEVEE, AgX, three area lights,
+transparent film) and `sheet.jpg` (made by `sheet.py` on a light grey ground). The first lighting (strong lights,
+Standard view) washed the suit out to grey; fixed in `turntable.py`.
+Known limits of v002 (checked by eye on the stills):
+- Hands are mittens: the thumb is separate, the four fingers are one block with painted lines. Finger gestures
+  (counting, thumbs up, OK) need new hands.
+- Face: soft painted texture; the glasses are painted on the face, not separate geometry; a faint seam on the chin.
+- Hair is a lumpy solid; clothes and body are one closed mesh (fine for auto-weights).
+Waiting for the user's approval of the likeness before: face projection from `views/front_b.png`, new hands,
+rigging (Mixamo or Blender), lip-sync shape keys.
 
 ### Rerun
 ```
