@@ -1,2 +1,60 @@
-{"jobs": [{"name": "l02_v001", "video": "in/talk_base_l02_v001.mp4", "audio": "in/l02_5s.wav", "steps": 30, "guidance": 1.5},
-          {"name": "s3_v001", "video": "in/s3_v001.mp4", "audio": "in/l03_s3.wav", "steps": 30, "guidance": 1.5}]}
+{
+ "jobs": [
+  {
+   "name": "l02_v001",
+   "video": "in/talk_base_l02_v001.mp4",
+   "audio": "in/l02_5s.wav",
+   "steps": 30,
+   "guidance": 1.5
+  },
+  {
+   "name": "s3_v001",
+   "video": "in/s3_v001.mp4",
+   "audio": "in/l03_s3.wav",
+   "steps": 30,
+   "guidance": 1.5
+  },
+  {
+   "name": "s1_a",
+   "video": "in/s1.mp4",
+   "audio": "in/s1.wav",
+   "steps": 30,
+   "guidance": 1.5
+  },
+  {
+   "name": "s2_a",
+   "video": "in/s2.mp4",
+   "audio": "in/s2.wav",
+   "steps": 30,
+   "guidance": 1.5
+  },
+  {
+   "name": "s5_a",
+   "video": "in/s5.mp4",
+   "audio": "in/s5.wav",
+   "steps": 30,
+   "guidance": 1.5
+  },
+  {
+   "name": "s7_a",
+   "video": "in/s7.mp4",
+   "audio": "in/s7.wav",
+   "steps": 30,
+   "guidance": 1.5
+  },
+  {
+   "name": "s8_a",
+   "video": "in/s8.mp4",
+   "audio": "in/s8.wav",
+   "steps": 30,
+   "guidance": 1.5
+  },
+  {
+   "name": "s9_a",
+   "video": "in/s9.mp4",
+   "audio": "in/s9.wav",
+   "steps": 30,
+   "guidance": 1.5
+  }
+ ]
+}
