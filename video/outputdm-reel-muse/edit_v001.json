@@ -1,0 +1,66 @@
+{
+ "audio": "out/audio_v021.wav",
+ "segments": [
+  {
+   "t0": 0.0,
+   "t1": 4.05,
+   "clip": "sync/s1_sync.mp4"
+  },
+  {
+   "t0": 4.05,
+   "t1": 7.6,
+   "clip": "sync/s2_sync.mp4"
+  },
+  {
+   "t0": 7.6,
+   "t1": 12.6,
+   "clip": "sync/s3_sync.mp4"
+  },
+  {
+   "t0": 12.6,
+   "t1": 13.85,
+   "card": "since"
+  },
+  {
+   "t0": 13.85,
+   "t1": 17.1,
+   "clip": "sync/s4_sync.mp4"
+  },
+  {
+   "t0": 17.1,
+   "t1": 21.75,
+   "clip": "sync/s5_sync.mp4"
+  },
+  {
+   "t0": 21.75,
+   "t1": 23.75,
+   "card": "system"
+  },
+  {
+   "t0": 23.75,
+   "t1": 27.55,
+   "clip": "sync/s6_sync.mp4",
+   "ss": 1.2
+  },
+  {
+   "t0": 27.55,
+   "t1": 31.25,
+   "clip": "sync/s7_sync.mp4"
+  },
+  {
+   "t0": 31.25,
+   "t1": 34.25,
+   "clip": "sync/s8_sync.mp4"
+  },
+  {
+   "t0": 34.25,
+   "t1": 36.55,
+   "clip": "sync/s9_sync.mp4"
+  },
+  {
+   "t0": 36.55,
+   "t1": 38.75,
+   "card": "end"
+  }
+ ]
+}

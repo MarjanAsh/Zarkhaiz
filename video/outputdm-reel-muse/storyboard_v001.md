@@ -69,3 +69,20 @@ head width / height against 0.160, five fingers, glasses on, no flicker, mouth f
 - Muse image tasks end as `needs_review` (the bridge wants an MP4 for a video-mode task); the image asset still downloads.
 - Still open: the arms are in the original's spread pose in both frames (Muse relaxed them in the body test); the
   Codex bridge is still failing.
+
+## Preview v003 (Dec 1): `out/outputdm_founder_reel_muse_preview_v003.mp4` — rough cut, waiting for the user's review
+1080x1920, 25 fps, 38.7 s. Built by `assemble.py` from `edit_v001.json`. QA: `qa/outputdm_founder_reel_muse_preview_v003/qa.md`
+(automated PASS; manual warnings and two checks not performed are listed there).
+- Clips (Muse, 704x1248, 24 fps, upscaled): accepted s1_v003, s2_v001, s3_v001, s4_v002, s5_v001, s6_v002, s7_v001,
+  s8_v001, s9_v001. Rejected: s1_v001 (face became another man; soft start frame), s1_v002 (crying face),
+  s4_v001 (two fingers instead of three; v002 uses an open hand, no counting), s6_v001 (looked down for 2 s).
+- Medium start frame: `frames/medium_v003.png` = medium_v001 with the sharp head of `design/head_front.png` fitted on
+  the landmarks (`sharpen_head.py`); this fixed the identity loss in medium shots.
+- Lip-sync: LatentSync on Modal, all nine shots (about 3 min GPU each, three workflow runs on `modal-lipsync`);
+  synced clips in `sync/`. s6 is used from 1.2 s on (the room jumps in its first second); the system card covers
+  21.75-23.75 s instead.
+- In the cut: since card (12.60-13.85), system card (21.75-23.75), end card (36.55-38.75), Roman Urdu captions with
+  the spoken word highlighted (y 1250). NOT in the cut yet: headline, name tag, big 3, three leak cards, WhatsApp card:
+  in these framings they would cover his face or hands, so they need a layout decision. Audio = the v021 mix
+  (voice, music bed and the old reel's effects), not a new mix; music is not re-timed to the new moves.
+- Known flaws: the room differs between medium shots; captions cover the hands in some shots; small upscale softness.

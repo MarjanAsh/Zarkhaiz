@@ -42,6 +42,10 @@ and `mascot/README.md` (the character images).
 - Current direction (Dec 1, the user): the ORIGINAL mascot look, moving, made with Muse image-to-video through the
   muse-vps connector; the rigged MakeHuman model `mascot/model3d/rig/` was REJECTED ("ye to wo hai hi nahi"), do not
   animate or polish it. Read `video/muse-i2v/README.md` (what Muse can and cannot do, the two test clips).
+  Founder reel in this look: `video/outputdm-reel-muse/` (storyboard_v001.md is the log; preview
+  `out/outputdm_founder_reel_muse_preview_v003.mp4`, waiting for the user's review). Pipeline: start frame =
+  the ORIGINAL mascot composed on an empty office plate -> Muse image-to-video -> LatentSync on Modal
+  (branch `modal-lipsync`) -> `assemble.py`.
 - GPU work: Modal through GitHub Actions (repo secrets MODAL_TOKEN_ID / MODAL_TOKEN_SECRET, payment card on the
   account; the user, Dec 1: "modal to connect kia tha ... github repo pe bhi attach hai"). Not on the Mac or the VPS
   (VPS: 4 CPU, 7 GB RAM, no GPU). The gh token has no `workflow` scope, so new GPU jobs reuse `wan22-modal.yml` on
