@@ -45,6 +45,8 @@ image = (
         # the Chinese pip mirrors are slow from the US; the demo-only web server packages are not needed
         f"cd {REPO} && sed -i '/mirrors\\./d;/^gradio/d;/^fastapi/d;/^uvicorn/d;s/^bpy==4.0$/bpy==4.2.0/' requirements.txt",
         f"cd {REPO} && pip install -r requirements.txt",
+        # lightning_fabric still imports pkg_resources, which new setuptools no longer ships
+        "pip install 'setuptools<70'",
         f"cd {REPO}/hy3dpaint/custom_rasterizer && CUDA_NVCC_FLAGS=-allow-unsupported-compiler "
         "pip install --no-build-isolation -e .",
         f"cd {REPO}/hy3dpaint/DifferentiableRenderer && c++ -O3 -Wall -shared -std=c++11 -fPIC "
@@ -123,19 +125,20 @@ def make(job: dict, img_bytes: bytes) -> dict:
     del shape
     torch.cuda.empty_cache()
 
-    from textureGenPipeline import Hunyuan3DPaintConfig, Hunyuan3DPaintPipeline
-
     t = time.time()
-    conf = Hunyuan3DPaintConfig(job.get("views", 6), job.get("tex_res", 512))
-    conf.realesrgan_ckpt_path = f"{REPO}/hy3dpaint/ckpt/RealESRGAN_x4plus.pth"
-    conf.multiview_cfg_path = f"{REPO}/hy3dpaint/cfgs/hunyuan-paint-pbr.yaml"
-    conf.custom_pipeline = f"{REPO}/hy3dpaint/hunyuanpaintpbr"
-    paint = Hunyuan3DPaintPipeline(conf)
-    try:
+    try:  # a paint failure must not lose the shape: everything in /tmp/out is returned either way
+        from textureGenPipeline import Hunyuan3DPaintConfig, Hunyuan3DPaintPipeline
+
+        conf = Hunyuan3DPaintConfig(job.get("views", 6), job.get("tex_res", 512))
+        conf.realesrgan_ckpt_path = f"{REPO}/hy3dpaint/ckpt/RealESRGAN_x4plus.pth"
+        conf.multiview_cfg_path = f"{REPO}/hy3dpaint/cfgs/hunyuan-paint-pbr.yaml"
+        conf.custom_pipeline = f"{REPO}/hy3dpaint/hunyuanpaintpbr"
+        paint = Hunyuan3DPaintPipeline(conf)
         paint(mesh_path=str(out / "shape.glb"), image_path=str(out / "input_rgba.png"),
               output_mesh_path=str(out / "textured_mesh.obj"), save_glb=True)
-    except Exception as e:  # noqa: BLE001 - keep the OBJ if only the GLB conversion (bpy) fails
-        rep["paint_error"] = repr(e)[:1500]
+    except Exception:  # noqa: BLE001
+        import traceback
+        rep["paint_error"] = traceback.format_exc()[-3000:]
         print("paint:", rep["paint_error"], flush=True)
     rep["paint_s"] = round(time.time() - t, 1)
     if (out / "textured_mesh.obj").exists() and not (out / "textured_mesh.glb").exists():
