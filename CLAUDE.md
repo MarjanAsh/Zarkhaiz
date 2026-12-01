@@ -33,6 +33,9 @@ and `mascot/README.md` (the character images).
   `mascot/model3d/mesh/h3d21_front_b_v002/textured_mesh.glb` (Hunyuan3D-2.1 on Modal), stills in `stills/`; waits
   for the user's approval. Mitten hands and a soft face are the known limits.
   On the Mac: Blender 5.3 (Homebrew), uv venv `~/.video-pipeline/venvs/char3d` (gradio_client, trimesh).
+- Rebuild brief (Dec 1, the user): likeness first, ONE rigged model, originals (`mascot/rig/source.webp`,
+  `mascot/character/refs/`, `mascot/office-v2/`) are the source of truth for face and proportions, not the v2
+  master. Comparison and the plan: `mascot/model3d/README.md`, "Rebuild brief". Waiting for the go-ahead for step 2.
 - GPU work: Modal through GitHub Actions (repo secrets MODAL_TOKEN_ID / MODAL_TOKEN_SECRET, payment card on the
   account; the user, Dec 1: "modal to connect kia tha ... github repo pe bhi attach hai"). Not on the Mac or the VPS
   (VPS: 4 CPU, 7 GB RAM, no GPU). The gh token has no `workflow` scope, so new GPU jobs reuse `wan22-modal.yml` on

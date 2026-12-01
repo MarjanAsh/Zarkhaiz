@@ -96,3 +96,57 @@ python3 mascot/model3d/check_views.py views/front_b.png views/left.png views/bac
 ~/.video-pipeline/venvs/char3d/bin/python mascot/model3d/gen_mesh.py mascot/model3d/views/front_b.png mascot/model3d/mesh/trellis2_front_b_v001.glb
 blender -b -P mascot/model3d/turntable.py -- mascot/model3d/mesh/trellis2_front_b_v001.glb mascot/model3d/stills/v001
 ```
+
+## Rebuild brief (Dec 1, later): likeness first, one rigged model, then animation
+The user's brief (pasted, Dec 1): the current version distorts the face and changes the proportions; rebuild a polished
+3D cartoon character that is the same person from every angle and in every frame; originals are the source of truth;
+order: 1 likeness comparison, 2 neutral front / 3-4 / profile of the corrected model, 3 short face test (slow head turn,
+blink, expression change), 4 full performance and finishing (lighting, camera, music sync). Tools named: Muse, ChatGPT,
+free GPU on Modal ("Model.com" in the brief); free tier only; report any limit honestly. Deliver: HD video + character
+sheet (front, 3/4, profile).
+
+### Step 1 done: likeness comparison (`likeness/faces_compare.jpg`, `likeness/bodies_compare.jpg`)
+Originals used as the source of truth: `mascot/rig/source.webp`, `mascot/character/refs/sheet1-3.jpg`,
+`mascot/office-v2/03_front_smile.png` (the client's own images).
+Measured (silhouette; "heads tall" = height / top of hair to the narrowest neck row; widths as a share of height):
+| Image | Heads tall | Head width | Belly width |
+|---|---|---|---|
+| ORIGINAL rig/source | 5.59 | 0.160 | 0.233 |
+| old master (v015-v021) | 5.87 | 0.148 | 0.235 |
+| v2 master (Nov 28) | 6.33 | 0.140 | 0.232 |
+| A-pose front_b | 6.29 | 0.140 | 0.221 |
+| 3D model v002 | 6.20 | 0.147 | 0.227 |
+(office-v2 has the hands in the pockets, so its widths are not comparable; it shows the heaviest build of all.)
+- Proportions: the v2 master already made the head about 12 % smaller against the body than the original mascot and the
+  body slimmer by eye; the 3D model inherited that.
+- 3D model v002 face: not him. Narrow long face (the round full cheeks are gone), small smeared eyes, beard reduced to
+  a moustache and patches, glasses painted on, hair a lumpy cap without the swept-up volume and side part, grey-pink
+  skin, reads older. Hands are mittens.
+- Wan 2.2 clips (branch `modal-wan22`, made by another session): frame 1 is the old master; by 4.5 s the eyes smear
+  behind the glasses, the teeth turn to mush and the face shape changes with the expression. Body proportions hold.
+- What makes him recognisable in the originals (keep all of these): round wide face with full cheeks; hair bigger
+  than the face (about 1.25x face width, swept up and back, side part, about 40 % of head height); thick straight dark
+  brows; dark eyes behind large thin clear rectangular frames; medium-broad nose with a round tip; moustache joined to a
+  full short beard along a soft round jaw; closed friendly smile; broad stocky build; black suit, black shirt, gold
+  pocket square.
+
+### Plan given to the user (waiting for the go-ahead; nothing built)
+Cause of the failure: a single generated mesh has no real face (painted eyes and glasses, fused fingers), and a video
+model redraws the face on every frame. Neither can hold an identity.
+- Step 2, the model: one rigged character in Blender on the Mac. Base = MPFB 2.0.18 (MakeHuman plugin, free; offered
+  for Blender 5.3; output CC0) with real eyes, lids, teeth, tongue, five fingers, a body skeleton and the asset packs
+  Faceunits 01 (ARKit-style face shapes), Visemes, Suits 01, Glasses, Beards (checked on the asset pack page, Dec 1;
+  not installed yet). Proportions set to the measured originals (about 5.6 heads tall, head width 0.16, stocky), face
+  sliders fitted to a clean cartoon turnaround of the ORIGINAL character made with ChatGPT (bridge), face colour from
+  that front view, hair as its own mesh (Hunyuan3D on Modal from an isolated hair image, a few GPU minutes), real
+  glasses geometry. Output: neutral front, 3/4, profile under simple light + side by side with the originals + the
+  same measurement table. Stop for approval.
+- Step 3, face test: 5-6 s, slow head turn, blink, neutral -> smile, 1080p, checked frame by frame (hair, beard and
+  glasses poke-through, eyelids, mouth corners). Stop for approval.
+- Step 4, performance and finish: needs from the user the script/voice (which reel), the visual references and the
+  music. Body by keyed poses on the rig, lip-sync from the real word times (`phonemes.json`) on the viseme shapes,
+  render in Blender on the Mac (free), graphics and sound in HyperFrames, `video-export-qa` after the render.
+Limits to report: Muse routes answer but the worker reports `worker_supports_references: false`, so Muse cannot look at
+images now (ChatGPT does the image work); the Modal balance cannot be read from here (Starter plan: $30 credits a
+month; a card is on the account, so a budget cap in the Modal dashboard is the user's safeguard); an automatic
+pipeline gives a consistent rigged character but not a hand-sculpted studio face, so step 2 is the gate.
