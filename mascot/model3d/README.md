@@ -199,3 +199,13 @@ Sheet `rig/sheet/character_sheet_v002.jpg`, comparison `rig/sheet/compare_v002.j
 - Still open (by eye): the glasses top bar is built but does not show in the renders; under the chin a pale band of
   skin shows in the 3/4 view (his beard covers it); the beard comes to a slight point at the chin; jacket lapels and
   shoulders are softer than the original tailored suit, no belt or watch; hair reads brown-grey under this light.
+
+### User's verdict on v3_002 (Dec 1): REJECTED
+The user on the v002 sheet: this is not the character at all, not what he expects ("ye to wo hai hi nahi"). Do not
+continue to step 3 on this model and do not polish it further without a new direction from the user.
+Why it fails (my reading, to confirm with him): the MPFB/MakeHuman base renders as a plain game figure with a photo
+projected on the face, a clay hair mass and a generic suit; the originals are polished stylised renders (soft skin,
+real hair strands, tailored suit, studio light). Slider fitting matched the measurements, not the look.
+Asked the user which look he expects and offered: (a) keep the ORIGINAL image look and animate that image with a
+video model on Modal's free credits, using this rig only to drive the motion, (b) a real hand-made quality 3D model,
+which free automatic tools here cannot reach (needs a paid generator or a 3D artist).
