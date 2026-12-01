@@ -1,1 +1,2 @@
-{"jobs": [{"name": "l02_v001", "video": "in/talk_base_l02_v001.mp4", "audio": "in/l02_5s.wav", "steps": 30, "guidance": 1.5}]}
+{"jobs": [{"name": "l02_v001", "video": "in/talk_base_l02_v001.mp4", "audio": "in/l02_5s.wav", "steps": 30, "guidance": 1.5},
+          {"name": "s3_v001", "video": "in/s3_v001.mp4", "audio": "in/l03_s3.wav", "steps": 30, "guidance": 1.5}]}
