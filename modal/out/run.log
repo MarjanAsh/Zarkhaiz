@@ -1,5 +1,5 @@
 ✓ Initialized. View run at 
-https://modal.com/apps/marjanash/main/ap-mJhOpiFFXagcofzxA50dnu
+https://modal.com/apps/marjanash/main/ap-IvvdIvhA7V2Z9uP7gyeSF1
 ✓ Created objects.
 ├── ✓ Uploaded /home/runner/work/Zarkhaiz/Zarkhaiz/modal/wan_clips.py
 ├── ✓ Created Function download_models.
@@ -7,12 +7,14 @@ https://modal.com/apps/marjanash/main/ap-mJhOpiFFXagcofzxA50dnu
 models: cached
 skip l02_v001
 skip s3_v001
-s1_a returncode 0 seconds 182.1 bytes 1221879
-s2_a returncode 0 seconds 180.8 bytes 1252273
-s5_a returncode 0 seconds 179.7 bytes 924830
-s7_a returncode 0 seconds 179.2 bytes 1311726
-s8_a returncode 0 seconds 177.9 bytes 1346563
-s9_a returncode 0 seconds 179.5 bytes 1017567
+skip s1_a
+skip s2_a
+skip s5_a
+skip s7_a
+skip s8_a
+skip s9_a
+s4_a returncode 0 seconds 181.6 bytes 1326333
+s6_a returncode 0 seconds 182.8 bytes 1142464
 Stopping app - local entrypoint completed.
 ✓ App completed. View run at 
-https://modal.com/apps/marjanash/main/ap-mJhOpiFFXagcofzxA50dnu
+https://modal.com/apps/marjanash/main/ap-IvvdIvhA7V2Z9uP7gyeSF1
