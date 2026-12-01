@@ -45,8 +45,6 @@ image = (
         # the Chinese pip mirrors are slow from the US; the demo-only web server packages are not needed
         f"cd {REPO} && sed -i '/mirrors\\./d;/^gradio/d;/^fastapi/d;/^uvicorn/d;s/^bpy==4.0$/bpy==4.2.0/' requirements.txt",
         f"cd {REPO} && pip install -r requirements.txt",
-        # lightning_fabric still imports pkg_resources, which new setuptools no longer ships
-        "pip install 'setuptools<70'",
         f"cd {REPO}/hy3dpaint/custom_rasterizer && CUDA_NVCC_FLAGS=-allow-unsupported-compiler "
         "pip install --no-build-isolation -e .",
         f"cd {REPO}/hy3dpaint/DifferentiableRenderer && c++ -O3 -Wall -shared -std=c++11 -fPIC "
@@ -60,6 +58,9 @@ image = (
         "self.multiview_cfg_path = \"hy3dpaint\\/cfgs\\/hunyuan-paint-pbr.yaml\"/' textureGenPipeline.py",
         f"cd {REPO}/hy3dpaint/utils && sed -i 's/custom_pipeline = config\\.custom_pipeline/custom_pipeline = "
         "os.path.join(os.path.dirname(__file__),\"..\",\"hunyuanpaintpbr\")/' multiview_utils.py",
+        # last, so the compiled layers above stay cached: lightning_fabric imports pkg_resources, which new
+        # setuptools no longer ships (an earlier pin before the rasterizer build broke bdist_wheel)
+        "pip install 'setuptools<70' wheel",
     )
     .env({"HF_HOME": "/models/hf", "HY3DGEN_MODELS": "/models/hy3dgen", "HF_HUB_DISABLE_PROGRESS_BARS": "1"})
 )
