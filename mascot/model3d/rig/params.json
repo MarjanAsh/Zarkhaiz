@@ -1,0 +1,16 @@
+{
+  "macros": {"gender": 1.0, "age": 0.5, "muscle": 0.45, "weight": 0.85, "height": 0.45, "proportions": 0.5,
+             "race": {"asian": 0.25, "caucasian": 0.70, "african": 0.05}},
+  "targets": {
+    "head-round": 0.6, "head-fat-incr": 0.7,
+    "l-cheek-volume-incr": 0.5, "r-cheek-volume-incr": 0.5,
+    "neck-double-incr": 0.3, "measure-neck-circ-incr": 0.5
+  },
+  "head_scale": 1.0,
+  "rig": "default",
+  "skin": "young_caucasian_male/young_caucasian_male.mhmat",
+  "parts": {"Eyes": "eyes/high-poly/high-poly.mhclo", "Eyebrows": "eyebrows/eyebrow001/eyebrow001.mhclo",
+            "Eyelashes": "eyelashes/eyelashes01/eyelashes01.mhclo", "Teeth": "teeth/teeth_base/teeth_base.mhclo",
+            "Tongue": "tongue/tongue01/tongue01.mhclo"},
+  "clothes": ["male_elegantsuit01/male_elegantsuit01.mhclo", "shoes01/shoes01.mhclo"]
+}
