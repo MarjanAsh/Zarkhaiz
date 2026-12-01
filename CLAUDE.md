@@ -39,6 +39,9 @@ and `mascot/README.md` (the character images).
   `rig/sheet/character_sheet_v002.jpg`; rebuild `zsh mascot/model3d/rig/make.sh`). REJECTED by the user on Dec 1 (see README, "User.s verdict"); wait for his new direction
   before step 3 (face test). If git or python3 fail with an Xcode licence message, prefix commands with
   `export DEVELOPER_DIR=/Library/Developer/CommandLineTools`.
+- Current direction (Dec 1, the user): the ORIGINAL mascot look, moving, made with Muse image-to-video through the
+  muse-vps connector; the rigged MakeHuman model `mascot/model3d/rig/` was REJECTED ("ye to wo hai hi nahi"), do not
+  animate or polish it. Read `video/muse-i2v/README.md` (what Muse can and cannot do, the two test clips).
 - GPU work: Modal through GitHub Actions (repo secrets MODAL_TOKEN_ID / MODAL_TOKEN_SECRET, payment card on the
   account; the user, Dec 1: "modal to connect kia tha ... github repo pe bhi attach hai"). Not on the Mac or the VPS
   (VPS: 4 CPU, 7 GB RAM, no GPU). The gh token has no `workflow` scope, so new GPU jobs reuse `wan22-modal.yml` on
