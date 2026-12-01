@@ -43,3 +43,14 @@ head width / height against 0.160, five fingers, glasses on, no flicker, mouth f
 ## Order of work after approval
 1 the two start frames (M and W) -> show the user; 2 one wide-shot lip-sync test; 3 the nine clips, each checked;
 4 assembly with captions, graphics and music -> preview; 5 final + QA.
+
+## Progress (Dec 1): storyboard approved by the user ("Haan, approve hai"); start frames
+- The ChatGPT (Codex) bridge failed on every job, even a one-word ping ("Codex failed; inspect the private VPS job
+  log"); cause not visible from here (usage limit or sign-in on the VPS). `gen_frames.py` is ready for when it is back.
+- Wide frame made with Muse instead (`media.generate_image`, task ca51a32f..., three reference URLs):
+  `frames/wide_muse_a.png` (1152x2048, true 9:16). The task ends as `needs_review` because the bridge only accepts a
+  video-mode task as completed with an MP4; the image asset is there and downloads normally.
+- Result against the original (`frames/wide_muse_a_vs_original.jpg`): polished, the right room and clothes, BUT Muse
+  redrew him as a much more cartoon version: the head is far bigger against the body (about 3.5 heads tall by eye,
+  original 5.6), large round cartoon eyes, a simpler face. That is a change of the character, so it is shown to the
+  user for a decision before any clip is made from it.
