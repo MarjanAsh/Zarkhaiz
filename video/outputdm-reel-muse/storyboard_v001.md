@@ -54,3 +54,18 @@ head width / height against 0.160, five fingers, glasses on, no flicker, mouth f
   redrew him as a much more cartoon version: the head is far bigger against the body (about 3.5 heads tall by eye,
   original 5.6), large round cartoon eyes, a simpler face. That is a change of the character, so it is shown to the
   user for a decision before any clip is made from it.
+
+## Start frames v001 (Dec 1): the user chose the ORIGINAL proportions ("Asal wala rakho")
+- Two more Muse edits with strict "background only, do not redraw" prompts (`frames/wide_muse_b.png`, `wide_muse_c.png`):
+  the face matched the reference (15 face ratios within about 1-5 %), but the body came out slimmer and taller both
+  times. Muse's image tool does not keep his stocky silhouette.
+- Solution: the room is generated EMPTY (`frames/office_plate_v001.png`, Muse, 1280x1920; a first try on
+  muse_secondary came back flagged without an image) and the man is the client's own image
+  (`mascot/rig/cutout_full.png`, shape untouched) placed on it by `compose_start.py`: warm grade, thin gold rim,
+  contact shadow, faint floor reflection. Pasting him over Muse's man was tried first and left that man's hands and
+  shoes showing. The cutout file also holds faint hand drawings; only its biggest piece is used.
+- `frames/wide_v001.png` and `frames/medium_v001.png` (1080x1920), beside the original:
+  `frames/start_frames_v001_vs_original.jpg`. The medium frame enlarges a 412 px head, so it is a little soft.
+- Muse image tasks end as `needs_review` (the bridge wants an MP4 for a video-mode task); the image asset still downloads.
+- Still open: the arms are in the original's spread pose in both frames (Muse relaxed them in the body test); the
+  Codex bridge is still failing.
