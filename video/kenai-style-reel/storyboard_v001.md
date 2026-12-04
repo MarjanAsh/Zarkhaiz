@@ -1,0 +1,65 @@
+# "Pehla Order" (The First Order): storyboard v001 (Dec 4, 2026)
+
+Written BEFORE any animation was generated. Reference for storytelling, pacing and animation: the ten most-viewed
+reels of @kenai.film (`analysis.md`). Nothing of theirs is reused: the story, the character, the room, the music
+and the text are our own.
+
+## The story in one line
+Launch night. Zarkhaiz is alone in the office, afraid to look at his phone. He looks. It is the first order. He
+celebrates like nobody is watching, remembers he is a founder in a suit, acts cool again, and the phone buzzes
+once more.
+
+No dialogue. Music and three sounds carry it (phone buzz, notification, nothing on his movements).
+
+## Character (kept exactly as the reference)
+Source of truth: `mascot/rig/source.webp` (the original mascot) and the approved Muse-look start frames made from it
+(`video/outputdm-reel-muse/frames/wide_v001.png`, `medium_v003.png`). Stocky build, about 5.6 heads tall, round full
+face, big dark swept-back hair, thick eyebrows, short full dark beard, large clear thin-frame glasses, black suit,
+black shirt, black belt with a silver buckle, black shoes. Room: the dark office with warm gold light strips.
+Every clip starts from one of three stills of this exact character, so his face and proportions are set by the
+reference at frame 1 of every shot:
+
+| Still | File | Shot size |
+|---|---|---|
+| W | `frames/wide_v001.png` | wide, full body |
+| M | `frames/medium_v001.png` (= medium_v003 of the founder reel) | medium, waist up |
+| C | `frames/close_v001.png` (a 1.5x crop of M) | close-up, head and shoulders |
+
+## Format
+1080x1920 (9:16), 24 fps (Muse's native rate, no conversion), about 22 s, 7 shots, average shot about 3.2 s.
+Camera moves are slow push-ins added in the edit, so the generated clips stay locked off and the face stays stable.
+
+## Shots
+
+| # | Time (s) | Still | Framing | Character action and expression | Camera | Sound | Technique from the analysis |
+|---|---|---|---|---|---|---|---|
+| 1 | 0.0-2.6 | C | Close-up, face fills the frame | Already mid-moment on frame 1: head tipped down, eyes on the phone he holds just below the frame, cool screen light on his face, brows drawn together, he swallows; one quick glance up at us at about 1.8 s, then back down | Slow push-in 100 -> 107 % | Phone buzz on frame 1 and again at 0.9 s; one low held note, no beat | T1: open on a face in trouble, no text explaining it |
+| 2 | 2.6-5.8 | W | Wide, full body, the empty office around him | Phone in his right hand; he paces two steps toward the desk and back, free hand rubbing the back of his neck, looks at the phone, looks away, breathes out | Locked | Slow heartbeat pulse under the held note | T2: go wide to show he is alone, then tighten |
+| 3 | 5.8-8.6 | M | Medium, waist up | Lifts the phone to chest height, shuts his eyes, deep breath (shoulders rise), opens one eye, thumb taps the screen | Push-in 100 -> 104 % | Pulse speeds up, then everything cuts to silence at 8.3 s | T2 (tightening), T4 (silence before the turn) |
+| 4 | 8.6-11.8 | C | Close-up | Tense eyes on the phone, then eyes go wide, brows shoot up, a beat of disbelief, and a huge smile spreads; he looks up at us, delighted | Push-in 100 -> 110 % | Notification "ting" at 8.7 s; the beat drops at 9.6 s as the smile lands. Graphic: a notification pill rises from the bottom, "Pehla order aa gaya!" (9.0-11.6 s) | T3: the payoff is a reversal read on the face in close-up; T4: the cut and the drop land together |
+| 5 | 11.8-15.4 | W | Wide, full body | Both fists up, a small jump, a happy little dance, a turn on the spot: big, whole-body, a little clumsy in the suit | Locked | Full upbeat music | T5: the whole body tells the feeling, the camera stays out of the way |
+| 6 | 15.4-19.8 | M | Medium, waist up | Freezes mid-dance with his arms still out, eyes flick left and right (did anyone see?), lowers his arms, clears his throat, straightens both lapels, pushes his glasses up, gives us a composed deadpan look, and the smirk leaks out | Locked | Music drops to a muffled, far-away version for the freeze (15.4-17.6 s), then comes back | T5: calm in the middle of chaos, played as a gag; second small payoff |
+| 7 | 19.8-22.4 | C | Close-up | The phone buzzes again: the smirk goes, his eyes drop to the phone, brows draw together: the exact pose of frame 1 | Slow push-in 100 -> 105 % | Buzz at 20.0 s; music stops dead on the last frame. Small end tag near the bottom from 20.4 s: OutputDM logo, outputdm.com | T6: the last frame is the first frame, so the reel loops |
+
+Shots 7 and 1 are cut from the SAME generated clip (first half = shot 7, second half = shot 1), so the loop point is
+continuous motion, not a look-alike.
+
+## On-screen text (ours; the reference reels use none)
+- 0.3-2.4 s, lower third, small: "Launch night · 11:47 PM" (sets the stakes without a voice).
+- 9.0-11.6 s: notification pill "Pehla order aa gaya!" with a gold tick, rising from the bottom edge where the phone is.
+- 20.4-22.4 s: end tag, logo + outputdm.com.
+All three sit on his black suit in the lower third (y about 1180-1330 of 1920), never on his face or hands, inside
+Instagram's safe band. Fonts: Jost and Playfair Display (the brand fonts already in the repo, SIL OFL).
+
+## Sound plan
+- Music: our own bed, generated for this cut (no samples, no third-party track): a low note and heartbeat pulse for
+  0-8.3 s, silence 8.3-8.7 s, an upbeat groove from 9.6 s, muffled for the freeze in shot 6, a hard stop on the last
+  frame so the loop restarts on the buzz.
+- Effects: phone buzz (0.0, 0.9, 20.0 s), notification ting (8.7 s). No sound on his movements (standing rule).
+- Mix to about -14 LUFS, true peak under -1 dB.
+
+## Generation plan (after this storyboard)
+Seven shots from six Muse image-to-video clips (5 s, 704x1248, 24 fps each), each started from W, M or C; the acting
+prompts are in `shots.json`. Each clip is checked on a frame strip against the reference (face, glasses, beard, hair,
+build, five fingers, room) before it is accepted; a failed clip is regenerated once with a corrected prompt.
+Then `assemble.py` cuts, pushes in, adds the three graphics and the sound, and `video-export-qa` checks the export.

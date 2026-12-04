@@ -73,3 +73,87 @@ resolution:
 reference: "mascot/anim/README.md (v020 Limits); video/outputdm-reel/acting.json"
 commands_verified: none
 ---
+# 0005-muse-handoff-large-refs-by-pinned-url.md
+id: 5
+title: "muse-reference-handoff: the MCP path cannot carry real-size reference images; the working path is HTTP jobs with commit-pinned URLs"
+status: open
+type: open-source
+skill: [muse-reference-handoff]
+proposes_skill: []
+target_file: []
+siblings_checked: "no skill-families.md registry in this workspace; no other installed skill drives the Muse/Codex bridge — none"
+area: "Steps 2-3 (how reference bytes reach the worker) and the route list"
+date: 2026-12-01
+session_context: "A-pose turnaround images of the v2 mascot for image-to-3D (mascot/model3d/gen_views.py, README.md 'Tools on the Mac')"
+parked_until:
+resolved:
+resolution:
+reference: "mascot/model3d/gen_views.py (docstring and RAW comment); mascot/anim/raw_v2/NOTES.md ('Route used')"
+commands_verified: "run — MCP codex job with URL refs replied 'NO_REFS No shell tool is available'; run — HTTP jobs with branch raw URLs got curl 404 right after a push (3 jobs); run — the same jobs with commit-id raw URLs downloaded fine"
+next_actor:
+use_evidence:
+escalated:
+---
+# 0006-inventory-missed-ci-secrets-and-branches.md
+id: 6
+title: "Tool inventory checked only the local machine and the VPS, not the repo's CI secrets and other branches; the user had to point to Modal"
+status: open
+type: open-source
+skill: []
+proposes_skill: []
+target_file: ["CLAUDE.md"]
+siblings_checked: "no skill-families.md registry in this workspace; target is the project instruction file (Rule 1), no skill family — none"
+area: "Rule 1 (look at everything installed): what counts as 'installed'"
+date: 2026-12-01
+session_context: "Image-to-3D for the v2 mascot: free HF quota ran out; I reported Modal as not set up after checking the Mac, the VPS and the connector registry"
+parked_until:
+resolved:
+resolution:
+reference: "CLAUDE.md 'GPU work' bullet (added Dec 1); mascot/model3d/README.md 'Correction (user, Dec 1)'"
+commands_verified: "run — `gh secret list -R MarjanAsh/Zarkhaiz` showed MODAL_TOKEN_ID / MODAL_TOKEN_SECRET; run — `git branch -r` showed origin/modal-wan22 with a working Modal workflow (fetched only after the user's correction)"
+next_actor: review
+use_evidence:
+escalated:
+---
+# 0007-identity-gate-against-original-references.md
+id: 7
+title: "A new character master and a 3D model were approved and built without measuring them against the original references"
+status: open
+type: open-source
+skill: []
+proposes_skill: [character-animation-from-stills]
+target_file: []
+siblings_checked: "no skill-families.md registry in this workspace; target is a proposed skill with no siblings — none"
+area: "Identity check before any character rebuild or new master"
+date: 2026-12-01
+session_context: "3D rebuild of the mascot; the user's review said the face is distorted and the proportions changed (mascot/model3d/README.md, 'Rebuild brief', Step 1)"
+parked_until:
+resolved:
+resolution:
+reference: "mascot/model3d/README.md ('Step 1 done: likeness comparison'); mascot/model3d/likeness/faces_compare.jpg"
+commands_verified: "run — silhouette measurement script (heads tall, head width, belly width) on 6 images, table in the README"
+next_actor: review
+use_evidence:
+escalated:
+---
+# 0008-look-test-before-building-a-route.md
+id: 8
+title: "Hours spent building a rigged character on a parametric base before showing the user one cheap look test; the look was rejected outright"
+status: open
+type: open-source
+skill: []
+proposes_skill: [character-animation-from-stills]
+target_file: ["CLAUDE.md"]
+siblings_checked: "no skill-families.md registry in this workspace; proposed skill and the project instruction file, no siblings — none"
+area: "Plan-first rule: what the first checkpoint must show"
+date: 2026-12-01
+session_context: "Rigged 3D rebuild of the mascot (mascot/model3d/README.md, 'User's verdict on v3_002')"
+parked_until:
+resolved:
+resolution:
+reference: "mascot/model3d/README.md ('Step 2 done', 'v3_002', 'User's verdict on v3_002'); mascot/model3d/rig/sheet/compare_v002.jpg"
+commands_verified: none
+next_actor: review
+use_evidence:
+escalated:
+---
