@@ -7,7 +7,7 @@ and a Google AI Studio (Gemini TTS) voiceover in Urdu.
 360 + lip-sync test clip (2026-11-19): `turn360/out/zarkhaiz_turn360_v002.mp4`, see `turn360/README.md`.
 
 Final files: `outputdm-reel/out/outputdm_founder_reel_v021.mp4` (1080x1920, 60 fps, 48 kHz: the v020 acting system with natural arms: relaxed stance, quarter-way keys, calm-arms director, spring timing, rigid hands; QA: `outputdm-reel/qa/v021/qa.md`). v020 to v012 kept.
-Story reel in the Kenai Film style (Dec 4): `kenai-style-reel/out/pehla_order_reel_v001.mp4` (1080x1920, 24 fps, 22.25 s, Muse image-to-video; QA: `kenai-style-reel/qa/v001/qa.md`; waits for the user's review).
+Story reel in the Kenai Film style (Dec 4): `kenai-style-reel/out/pehla_order_reel_v002.mp4` (1080x1920, 24 fps, 22.25 s, Muse image-to-video; QA: `kenai-style-reel/qa/v002/qa.md`; waits for the user's review; v001 kept).
 
 ## Script (Roman Urdu captions; spoken from Urdu script for natural pronunciation)
 
@@ -587,15 +587,17 @@ them, storyboard, generate with Muse through the Muse VPS connector, edit 9:16, 
 
 - What was made: `kenai-style-reel/analysis.md` (top ten by views, all ten played through the Muse accounts, five
   techniques), `storyboard_v001.md` (seven shots, written before generation, with the changes after generation),
-  six Muse image-to-video clips, `out/pehla_order_reel_v001.mp4` (22.25 s, loops, no dialogue, our own generated
+  six Muse image-to-video clips, `out/pehla_order_reel_v002.mp4` (22.25 s, loops, no dialogue, our own generated
   music and effects, three small texts).
 - Why this way: the reference reels are silent story shorts (a question in frame 1, jumps between shot sizes, a calm
   lead, a payoff that reverses the opening, music from second 0). So this reel has no voice and no lip-sync; the
   character acts. The look is the current direction (the original mascot, moving, by Muse image-to-video).
 - Decisions by the user in this request: use Muse and ChatGPT through the Muse VPS connector; all four steps in one
-  run (so no stop for approval between storyboard and generation; v001 waits for his review).
+  run (so no stop for approval between storyboard and generation; v002 waits for his review).
 - Instagram was read only through the Muse accounts (logged out). A direct fetch from the session was refused and is
   not to be tried again; view counts are verified for the whole Reels tab, timestamps are clock estimates.
 - Open: the user's review. Known limits: the close-ups are Muse's redraw of the character (rounder face, thinner
   glasses frame), the medium shots show a slimmer face, nobody has listened to the music. Details and next steps:
   `kenai-style-reel/README.md`.
+- v002 (same day): the first and last shots use a new loop clip started from a frame of the joy close-up, so all
+  three close-ups share one room and face, and the opening has his glance up at the camera. v001 kept.

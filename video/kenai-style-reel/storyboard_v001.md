@@ -87,3 +87,9 @@ The story, the seven shots and their order are as above. What changed, and why:
 - Close-up look: Muse showed the close-up start still for two frames and then drew its own version of the scene
   (a rounder, more cartoon face, thinner glasses frame, a different blurred room). Those two frames are cut off.
   The two close-up clips also have slightly different blurred rooms behind him. See the README, "Known limits".
+
+### v002 (Dec 4, later the same day)
+Shots 1 and 7 now come from `c_loop_v002` (10 s), a clip started from a frame of `c_joy_v001`, so all three
+close-ups share one room and one face. Shot 1 = clip 5.0 s on: staring down, and the planned glance up at the camera
+is back, at about 1.5-2.2 s. Shot 7 = clip 0.75 s on: smirk, the phone lights up at about 19.8 s, eyes drop.
+Nothing else changed. v001 is kept.
