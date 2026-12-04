@@ -2,11 +2,12 @@
 
 Usage: python3 video/kenai-style-reel/assemble.py <edit.json> <out.mp4> [--still t1,t2,...]
 edit.json: {"audio": "out/audio_v001.wav", "segments": [{"t0", "t1", "clip": "clips/x.mp4", "ss": 1.6,
-            "zoom": [1.0, 1.07], "focus": [0.5, 0.42]}], "graphics": [{"kind": "stakes"|"order"|"endtag", "t0", "t1"}]}
+            "zoom": [1.0, 1.07], "focus": [0.5, 0.42], "speed": 1, "lin": false}], "graphics": [{"kind": "stakes"|"order"|"endtag", "t0", "t1"}]}
 Every frame is decoded with ffmpeg at the clip's own size, cropped for the push-in, scaled once to 1080x1920, drawn on
-with PIL and piped back to ffmpeg. --still writes PNG frames at the given times instead of a video (cheap check).
+with PIL and piped back to ffmpeg. "speed" plays the clip faster from "ss" (2.6 = 2.6x); "lin" makes the push-in
+linear, for one shot split into several segments. --still writes PNG frames at the given times instead of a video (cheap check).
 Graphics follow the `animate` skill: enter with opacity 0 -> 1, scale 0.95 -> 1 and a short rise on
-cubic-bezier(0.23, 1, 0.32, 1) in 0.28 s, leave the same way in 0.2 s; they sit on his suit, never on face or hands.
+cubic-bezier(0.23, 1, 0.32, 1) in 0.28 s, leave the same way in 0.2 s; they sit on his chest (between the beard and the phone), never on face or hands.
 """
 import json, subprocess, sys
 from pathlib import Path
@@ -49,10 +50,10 @@ def tracked_w(text, f, track):
 
 
 def el_stakes():
-    f = font(J6, 44); txt = "LAUNCH NIGHT  ·  11:47 PM"; tw = int(tracked_w(txt, f, 5))
-    im = Image.new("RGBA", (tw + 80, 110), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.rectangle((40, 14, 40 + 72, 18), fill=GOLD + (255,))
-    tracked(d, (40, 64), txt, f, CREAM + (255,), 5)
+    f = font(J6, 52); txt = "LAUNCH NIGHT  ·  11:47 PM"; tw = int(tracked_w(txt, f, 5))
+    im = Image.new("RGBA", (tw + 80, 120), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rectangle((40, 12, 40 + 84, 17), fill=GOLD + (255,))
+    tracked(d, (40, 70), txt, f, CREAM + (255,), 5)
     return im
 
 def el_order():
@@ -71,16 +72,16 @@ def el_order():
     return im
 
 def el_endtag():
-    f = font(PF, 62); txt = "outputdm.com"; d0 = ImageDraw.Draw(Image.new("RGBA", (4, 4))); tw = int(d0.textlength(txt, font=f))
-    lg = LOGO.resize((84, int(84 * LOGO.height / LOGO.width)), Image.LANCZOS)
-    w, h = 84 + 26 + tw + 90, 130
+    f = font(PF, 80); txt = "outputdm.com"; d0 = ImageDraw.Draw(Image.new("RGBA", (4, 4))); tw = int(d0.textlength(txt, font=f))
+    lg = LOGO.resize((104, int(104 * LOGO.height / LOGO.width)), Image.LANCZOS)
+    w, h = 104 + 28 + tw + 100, 164
     im = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle((20, 20, 20 + w, 20 + h), h // 2, fill=INK + (225,), outline=GOLD + (200,), width=2)
     im.alpha_composite(lg, (20 + 42, 20 + (h - lg.height) // 2))
-    d.text((20 + 42 + 84 + 26, 20 + h // 2 - 4), txt, font=f, fill=GOLD + (255,), anchor="lm")
+    d.text((20 + 42 + 104 + 28, 20 + h // 2 - 5), txt, font=f, fill=GOLD + (255,), anchor="lm")
     return im
 
-ELS = {"stakes": (el_stakes(), 1275), "order": (el_order(), 1265), "endtag": (el_endtag(), 1275)}
+ELS = {"stakes": (el_stakes(), 1470), "order": (el_order(), 1425), "endtag": (el_endtag(), 1460)}
 
 
 def draw_graphics(frame, t):
@@ -97,7 +98,7 @@ def draw_graphics(frame, t):
 
 def source_frames(seg):
     n = round(seg["t1"] * FPS) - round(seg["t0"] * FPS)
-    p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{seg.get('ss', 0):.3f}", "-i", str(HERE / seg["clip"]), "-vf", f"fps={FPS}",
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{seg.get('ss', 0):.3f}", "-i", str(HERE / seg["clip"]), "-vf", f"setpts=PTS/{seg.get('speed', 1)},fps={FPS}",
                           "-frames:v", str(n), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     info = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0",
                            str(HERE / seg["clip"])], capture_output=True, text=True).stdout.strip().split(",")
@@ -106,7 +107,7 @@ def source_frames(seg):
     for i in range(n):
         b = p.stdout.read(sw * sh * 3)
         if len(b) == sw * sh * 3: last = Image.frombuffer("RGB", (sw, sh), b, "raw", "RGB", 0, 1)
-        u = i / max(1, n - 1); z = z0 + (z1 - z0) * (u * u * (3 - 2 * u))          # smooth push-in, eased at both ends
+        u = i / max(1, n - 1); z = z0 + (z1 - z0) * (u if seg.get("lin") else u * u * (3 - 2 * u))   # push-in, eased at both ends unless "lin"
         cw, ch = sw / z, sh / z; x0 = min(max(fx * sw - cw / 2, 0), sw - cw); y0 = min(max(fy * sh - ch / 2, 0), sh - ch)
         yield last.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch)).filter(ImageFilter.UnsharpMask(1.6, 45, 2))
     p.stdout.close(); p.wait()

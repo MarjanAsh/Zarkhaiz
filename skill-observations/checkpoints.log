@@ -26,3 +26,4 @@
 2026-12-03 23:52 loaded video-storyboard — 0 open observations
 2026-12-03 23:52 loaded video-export-qa — 1 open observations
 2026-12-03 23:52 loaded media-use — 0 open observations
+2026-12-04 01:05 session checkpoint — wrote observations 9 (muse image-to-video returned-clip checks) and 10 (reference pass through a browsing connector); 0002 (video-export-qa portable fallback) seen again, not restated

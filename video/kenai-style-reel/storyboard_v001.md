@@ -63,3 +63,27 @@ Seven shots from six Muse image-to-video clips (5 s, 704x1248, 24 fps each), eac
 prompts are in `shots.json`. Each clip is checked on a frame strip against the reference (face, glasses, beard, hair,
 build, five fingers, room) before it is accepted; a failed clip is regenerated once with a corrected prompt.
 Then `assemble.py` cuts, pushes in, adds the three graphics and the sound, and `video-export-qa` checks the export.
+
+## Changes after generation (Dec 4, what the finished v001 actually is)
+The story, the seven shots and their order are as above. What changed, and why:
+
+| # | Final time (s) | Clip used | Change from the plan |
+|---|---|---|---|
+| 1 | 0.0-2.625 | `c_loop_v001` 2.42 s on | He is already staring down at the phone; the planned glance up at the camera is not in the clip (Muse cut a 10 s render to 5 s). |
+| 2 | 2.625-5.75 | `w_pace_v001` 1.5 s on | He shifts his weight, looks at the phone and rubs his neck; he does not walk two steps. |
+| 3 | 5.75-8.3 | `m_tap_v001p` 2.3 s on | Phone up, worried, eyes shut, deep breath. The one-eye peek and the thumb tap are not in the clip. The shot ends at 8.3 s (the start of the silence) instead of 8.6 s. |
+| 4 | 8.3-11.25 | `c_joy_v001` 2.05 s on | 0.4 s of tense staring in silence, ting at 8.70 s, the smile starts at 8.92 s, he looks up laughing at 9.42 s, the beat drops at 9.6 s. Ends on a beat at 11.25 s so the dance gets more time. |
+| 5 | 11.25-15.083 | `w_dance_v001p` 1.0 s on | Crouch, jump with both fists up, fist-pump dance. No full turn on the spot. |
+| 6 | 15.083-19.5 | `m_cool_v002p` | The clip is 10 s, the shot 4.4 s: the frozen smile and the eye flick play at normal speed (clip 0.6-2.4 s), lowering the arms and straightening the lapels play at 2.6x (clip 2.4-7.3 s), the deadpan look at normal speed (clip 7.3-8.0 s). No throat-clearing and no pushing the glasses up: in the first try (`m_cool_v001`) the glasses vanished when his fist and bowed head covered his face. The smirk at the end of the clip is not used; shot 7 opens on a smirk. |
+| 7 | 19.5-22.25 | `c_loop_v001` 0.75 s on | Smirk at the camera, the phone lights up at about 19.85 s (buzz at 19.75 s), eyes drop, worry: the pose of frame 1. |
+
+- Cut times moved onto the music: one bar is 2.2 s (109 BPM), the beat drops at 9.6 s, and the cuts at 11.25, 15.08
+  and 19.5 s sit on beats. Length 22.25 s.
+- Text moved lower, onto his chest between the beard and the phone (y about 1425-1470 of 1920), because in the
+  close-ups the beard reaches the old position. Sizes went up (stakes line 52 px, end tag 80 px). Times: stakes
+  0.3-2.4 s, order pill 9.2-11.2 s, end tag 20.6-22.2 s.
+- Loop: shots 7 and 1 are two parts of the same clip, both in the still, staring-down pose (clip 3.5 s at the end of
+  the reel, clip 2.42 s at the start), so the loop is a match of pose, not continuous motion as planned.
+- Close-up look: Muse showed the close-up start still for two frames and then drew its own version of the scene
+  (a rounder, more cartoon face, thinner glasses frame, a different blurred room). Those two frames are cut off.
+  The two close-up clips also have slightly different blurred rooms behind him. See the README, "Known limits".
