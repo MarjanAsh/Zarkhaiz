@@ -46,6 +46,15 @@ and `mascot/README.md` (the character images).
   `out/outputdm_founder_reel_muse_preview_v003.mp4`, waiting for the user's review). Pipeline: start frame =
   the ORIGINAL mascot composed on an empty office plate -> Muse image-to-video -> LatentSync on Modal
   (branch `modal-lipsync`) -> `assemble.py`.
+- Story reel in the Kenai Film style (Dec 4, the user's one-message request): `video/kenai-style-reel/` (read its
+  README: analysis of the ten most-viewed @kenai.film reels, storyboard, six Muse clips, `assemble.py`, `sound.py`,
+  `qa.py`). Output `out/pehla_order_reel_v002.mp4` (22.25 s, silent acting, loops), waiting for the user's review.
+  Work of that session is on branch `claude/upbeat-knuth-l1q2br` (draft PR 1) until it is merged. Instagram is read
+  only through the Muse VPS connector; never fetch it directly from the session.
+- Muse image-to-video rules learned there: start stills must be sharp at native size (an enlarged crop is replaced
+  by Muse's own redraw after two frames), keep hands and a bowed head away from the glasses, check frames 0, 4 and
+  the last frame of every clip against the still, clips come back 5 or 10 s. For matching close-ups, start the
+  next clip from a frame of a clip Muse already made.
 - GPU work: Modal through GitHub Actions (repo secrets MODAL_TOKEN_ID / MODAL_TOKEN_SECRET, payment card on the
   account; the user, Dec 1: "modal to connect kia tha ... github repo pe bhi attach hai"). Not on the Mac or the VPS
   (VPS: 4 CPU, 7 GB RAM, no GPU). The gh token has no `workflow` scope, so new GPU jobs reuse `wan22-modal.yml` on

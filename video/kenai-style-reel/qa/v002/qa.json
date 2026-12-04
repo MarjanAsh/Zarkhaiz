@@ -1,0 +1,80 @@
+{
+ "video": "out/pehla_order_reel_v002.mp4",
+ "results": [
+  {
+   "check": "container / duration",
+   "status": "PASS",
+   "evidence": "mov,mp4,m4a,3gp,3g2,mj2, 22.250 s, 23.9 MB"
+  },
+  {
+   "check": "video codec",
+   "status": "PASS",
+   "evidence": "h264 yuv420p"
+  },
+  {
+   "check": "dimensions",
+   "status": "PASS",
+   "evidence": "1080x1920"
+  },
+  {
+   "check": "frame rate",
+   "status": "PASS",
+   "evidence": "24/1 (534 frames)"
+  },
+  {
+   "check": "streams",
+   "status": "PASS",
+   "evidence": "1 video, 1 audio"
+  },
+  {
+   "check": "audio codec",
+   "status": "PASS",
+   "evidence": "aac 48000 Hz 2 ch"
+  },
+  {
+   "check": "A/V duration match",
+   "status": "PASS",
+   "evidence": "video 22.250000 s, audio 22.250000 s, diff 0.000 s"
+  },
+  {
+   "check": "full decode",
+   "status": "PASS",
+   "evidence": "no errors"
+  },
+  {
+   "check": "black frames (>= 0.2 s)",
+   "status": "PASS",
+   "evidence": "none"
+  },
+  {
+   "check": "frozen stretches (>= 1 s)",
+   "status": "PASS",
+   "evidence": "none"
+  },
+  {
+   "check": "integrated loudness",
+   "status": "PASS",
+   "evidence": "-14.3 LUFS (target -14 +/- 2)"
+  },
+  {
+   "check": "true peak",
+   "status": "PASS",
+   "evidence": "-1.5 dBTP (limit -1)"
+  },
+  {
+   "check": "silences (>= 0.6 s under -45 dB)",
+   "status": "PASS",
+   "evidence": "none"
+  },
+  {
+   "check": "single-frame brightness dips/jumps",
+   "status": "PASS",
+   "evidence": "none in 534 frames (mean luma 53.5, min 40.4, max 77.3)"
+  },
+  {
+   "check": "brightness steps away from cuts",
+   "status": "PASS",
+   "evidence": "none"
+  }
+ ]
+}
