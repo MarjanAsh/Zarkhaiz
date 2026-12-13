@@ -67,6 +67,11 @@ and `mascot/README.md` (the character images).
 - Mascot asset library v1 (the user's direction from 2026-11-13: build reusable assets, no rendering for now):
   `mascot/library/` (117 assets, `library.json`, contact sheets in `sheets/`), read `mascot/library/README.md`.
 
+- Talking-head page content (Dec 13, the user's new direction for the OutputDM page: casual, unscripted talking
+  heads he records himself, entertainment + business, one every alternate day; Claude edits and writes the posting
+  guide, he posts): `video/talking-head-01/` (README, POSTING.md, `build.py`). Current: `out/th01_uncle_v002.mp4`
+  (post first), `out/th02_bhatija_v002.mp4` (2 days later). Keep the edits light so they stay organic.
+
 ## The user's standing rules for the reel
 - Plan first (the user's request, Nov 15): before building or rendering anything, tell the user in chat what you
   will do and wait for the go-ahead. Show cheap test stills before any long render. The character is being finalised

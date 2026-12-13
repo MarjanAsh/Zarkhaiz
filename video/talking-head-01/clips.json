@@ -1,0 +1,367 @@
+{
+ "A": {
+  "name": "th01_uncle",
+  "file": "A_uncle_raw.mp4",
+  "start": 0.0,
+  "end": 42.95,
+  "silences": [
+   [
+    3.23744,
+    3.80875
+   ],
+   [
+    7.70581,
+    8.76838
+   ],
+   [
+    12.1451,
+    12.9876
+   ],
+   [
+    14.1078,
+    17.0606
+   ],
+   [
+    19.4214,
+    20.6763
+   ],
+   [
+    21.1949,
+    21.8003
+   ],
+   [
+    28.2624,
+    28.7672
+   ],
+   [
+    30.3123,
+    30.8944
+   ],
+   [
+    32.3873,
+    33.3298
+   ],
+   [
+    33.3366,
+    33.7942
+   ],
+   [
+    38.0721,
+    39.2468
+   ]
+  ],
+  "hold": {
+   "14.1078": 0.6
+  },
+  "splits": [
+   6.14,
+   25.54,
+   35.4
+  ],
+  "punch": [
+   17.5
+  ],
+  "boom_at": 18.25,
+  "captions": [
+   [
+    0.0,
+    0.98,
+    "Kal ek UNCLE ka call aaya"
+   ],
+   [
+    0.98,
+    2.36,
+    "Keh rahe hain aap"
+   ],
+   [
+    2.36,
+    3.3,
+    "DIGITAL MARKETER ho?"
+   ],
+   [
+    3.81,
+    4.9,
+    "Main ne kaha jee…"
+   ],
+   [
+    4.9,
+    6.14,
+    "Kehte hain meri dukaan ka"
+   ],
+   [
+    6.14,
+    7.75,
+    "page VIRAL karna hai"
+   ],
+   [
+    8.77,
+    9.56,
+    "Main ne kaha"
+   ],
+   [
+    9.56,
+    10.44,
+    "link bhejein mujhe"
+   ],
+   [
+    10.44,
+    12.2,
+    "main AUDIT kar ke batata hun"
+   ],
+   [
+    12.99,
+    14.7,
+    "Kehte… page to BANAYA HI NAHI"
+   ],
+   [
+    16.96,
+    18.24,
+    "Main ne kaha phir aap ki dukaan ka"
+   ],
+   [
+    18.24,
+    19.57,
+    "SHUTTER viral karna hai?"
+   ],
+   [
+    20.58,
+    21.2,
+    "Allah…"
+   ],
+   [
+    21.7,
+    22.9,
+    "bhai sach, hansi to aati hai"
+   ],
+   [
+    22.9,
+    24.04,
+    "in baaton pe"
+   ],
+   [
+    24.04,
+    25.54,
+    "Lekin aadhe PAKISTAN ka"
+   ],
+   [
+    25.54,
+    27.04,
+    "yahi HAAL hai"
+   ],
+   [
+    27.04,
+    28.42,
+    "20 SAAL purani dukaan"
+   ],
+   [
+    28.67,
+    30.46,
+    "aur internet pe"
+   ],
+   [
+    30.79,
+    32.54,
+    "koi EXISTENCE hi nahi"
+   ],
+   [
+    33.69,
+    35.4,
+    "To agar aap ka bhi"
+   ],
+   [
+    35.4,
+    36.3,
+    "aisa koi scene hai"
+   ],
+   [
+    36.3,
+    37.18,
+    "ya koi jaanne wala hai"
+   ],
+   [
+    37.18,
+    38.22,
+    "COMMENT mein batayein"
+   ],
+   [
+    39.15,
+    40.48,
+    "Hum us ka AUDIT"
+   ],
+   [
+    40.48,
+    41.32,
+    "karte hain"
+   ],
+   [
+    41.32,
+    42.95,
+    "ya NAYI SHOP banate hain"
+   ]
+  ]
+ },
+ "B": {
+  "name": "th02_bhatija",
+  "file": "B_bhatija_raw.mp4",
+  "start": 0.0,
+  "end": 39.4,
+  "silences": [
+   [
+    14.4823,
+    15.9693
+   ],
+   [
+    20.1419,
+    21.3172
+   ],
+   [
+    22.5044,
+    23.4454
+   ],
+   [
+    26.6578,
+    27.4615
+   ],
+   [
+    28.529,
+    30.8675
+   ],
+   [
+    31.3223,
+    31.8323
+   ],
+   [
+    35.4726,
+    36.025
+   ],
+   [
+    38.1654,
+    38.6798
+   ]
+  ],
+  "splits": [
+   2.31,
+   5.14,
+   8.56,
+   12.18,
+   24.54,
+   33.06
+  ],
+  "punch": [
+   12.5
+  ],
+  "boom_at": 13.48,
+  "captions": [
+   [
+    0.0,
+    1.95,
+    "Yaar ek cheez SAMAJH NAHI aati"
+   ],
+   [
+    2.31,
+    3.94,
+    "50 LAKH laga denge"
+   ],
+   [
+    3.94,
+    5.14,
+    "apne business ke upar"
+   ],
+   [
+    5.14,
+    6.24,
+    "lights shights"
+   ],
+   [
+    6.24,
+    7.4,
+    "interior… sab kuch"
+   ],
+   [
+    7.4,
+    8.56,
+    "sab kuch BEST kar lenge"
+   ],
+   [
+    8.56,
+    10.38,
+    "Lekin jo page banayenge Facebook ka"
+   ],
+   [
+    10.38,
+    12.18,
+    "Instagram ka, jis pe log aate hain"
+   ],
+   [
+    12.18,
+    13.48,
+    "woh NINTH CLASS ke"
+   ],
+   [
+    13.48,
+    14.63,
+    "apne BHATIJE se banwa lenge"
+   ],
+   [
+    15.87,
+    17.42,
+    "Phir kehte hain na SALES aa rahi"
+   ],
+   [
+    17.42,
+    18.74,
+    "na LIKES aa rahe"
+   ],
+   [
+    18.74,
+    20.29,
+    "na FOLLOWERS aa rahe"
+   ],
+   [
+    21.22,
+    22.65,
+    "Bhai kis tarah aayenge?"
+   ],
+   [
+    23.35,
+    24.54,
+    "Dukaan wali IZZAT"
+   ],
+   [
+    24.54,
+    26.8,
+    "Instagram ko bhi do, woh bhi aap ki SHOP hai"
+   ],
+   [
+    27.36,
+    28.68,
+    "us ko bhi wohi izzat dein"
+   ],
+   [
+    30.77,
+    31.47,
+    "Samajh rahe hain?"
+   ],
+   [
+    31.73,
+    33.06,
+    "Ye cheezein aap karenge"
+   ],
+   [
+    33.06,
+    35.62,
+    "tab hi log aap ke paas aayenge"
+   ],
+   [
+    35.93,
+    38.3,
+    "Aap ki shop aisi hai? COMMENT mein batayein"
+   ],
+   [
+    38.58,
+    39.4,
+    "MENTION karein"
+   ]
+  ]
+ }
+}
