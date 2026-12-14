@@ -22,3 +22,8 @@ Instagram itself (no organic-posting tool; the Meta Ads connector is ads/boost o
 - Not verified: no one has listened to the music bed and boom (made with ffmpeg, earshot install was not allowed);
   caption timing follows Whisper times and pause edges, the user should watch once.
 - Source is 720p (chat compression). Ask the user to send future clips as files/Drive for full quality.
+
+## User's decision (Dec 14)
+The user approved both v002 edits ("theek hain post karunga") and posts them himself (Video 1 first, Video 2 two
+days later). The TikTok for Business connector, now connected, has ads tools only, no organic posting.
+Next: read the first 24-48 h numbers (views, average watch time, shares, comments) and make the next talking head.
