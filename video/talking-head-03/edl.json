@@ -1,0 +1,30 @@
+{
+ "note": "Source times in seconds (work/sdr.mov = IMG_0273.mov tone-mapped). Every pause is cut: a chunk runs from silence_end-0.04 to silence_start+0.05. Caption groups split by |, CAPS = key word (yellow). zoom: framing of the chunk.",
+ "chunks": [
+  [9.01, 11.53, "Meri ADS bhi chal rahi hain | MESSAGES bhi aa rahe hain | client pooch bhi rahe hain, lekin", 1.0],
+  [12.01, 13.29, "SALES nahi ho rahi", 1.12],
+  [13.64, 17.40, "Main ne kaha mujhe dikhayein | hum AUDIT karte hain | check karte hain | jab main ne properly check kiya", 1.0],
+  [18.12, 23.41, "to client ne messages kiye hue hain | pooch bhi raha hai | RATE pooch raha hai | maana ke", 1.1],
+  [23.77, 25.87, "lekin reply | 2 DIN BAAD ja raha hai", 1.0],
+  [26.23, 27.96, "Yaar, PHUPPO ka ghar | thori hai, ya aap ki", 1.22],
+  [28.14, 31.78, "koi EX thori hai | jis ko ATTITUDE dikha rahe ho | do din baad reply karunga", 1.08],
+  [32.30, 34.19, "Let's see | kya kehti hai… Bhai", 1.15],
+  [34.51, 35.55, "ye aap ka CUSTOMER hai", 1.0],
+  [35.90, 39.02, "is ko customer wali IZZAT deni hai | RESPECT deni hai | jo aap daily", 1.1],
+  [39.40, 41.26, "apni SHOP pe ja ke | apni shop ko dete ho", 1.0],
+  [44.43, 45.87, "Is ka SOLUTION ye hai | ke aap ko", 1.12],
+  [46.16, 47.49, "ek AUTOMATION SYSTEM chahiye", 1.0],
+  [47.81, 51.88, "jo WAQT PE reply kar sake | aap ke jitne bhi | tasks aur LEADS hain", 1.08],
+  [52.27, 53.34, "un ko CONVERT kar sake", 1.0],
+  [58.99, 62.22, "Competitors ne aap se | ZYADA PAISA lagaya hai | zyada responsive", 1.1],
+  [62.61, 64.24, "AUTOMATION SYSTEM", 1.0],
+  [64.37, 64.77, "banaya hai", 1.0],
+  [66.09, 67.84, "is liye un ke paas | zyada CUSTOMERS", 1.12],
+  [67.99, 68.71, "jaate hain", 1.12],
+  [69.04, 69.67, "CONVERT bhi hote hain", 1.0],
+  [71.13, 73.19, "To is tarah ka system | agar aap ko chahiye", 1.08],
+  [73.47, 74.73, "OUTPUTDM.COM pe jaayein", 1.0],
+  [75.01, 75.55, "aur", 1.0],
+  [76.20, 77.16, "wahan QUERY daalein", 1.0]
+ ]
+}
