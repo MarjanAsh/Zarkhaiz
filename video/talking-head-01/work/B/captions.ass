@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter ExtraBold,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.95,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Yaar ek cheez {\c&H00D7FF&}SAMAJH{\c&HFFFFFF&} {\c&H00D7FF&}NAHI{\c&HFFFFFF&} aati
+Dialogue: 0,0:00:02.31,0:00:03.94,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}50 {\c&H00D7FF&}LAKH{\c&HFFFFFF&} laga denge
+Dialogue: 0,0:00:03.94,0:00:05.14,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}apne business ke upar
+Dialogue: 0,0:00:05.14,0:00:06.24,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}lights shights
+Dialogue: 0,0:00:06.24,0:00:07.40,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}interior… sab kuch
+Dialogue: 0,0:00:07.40,0:00:08.56,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}sab kuch {\c&H00D7FF&}BEST{\c&HFFFFFF&} kar lenge
+Dialogue: 0,0:00:08.56,0:00:10.38,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Lekin jo page banayenge Facebook ka
+Dialogue: 0,0:00:10.38,0:00:12.18,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Instagram ka, jis pe log aate hain
+Dialogue: 0,0:00:12.18,0:00:13.48,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}woh {\c&H00D7FF&}NINTH{\c&HFFFFFF&} {\c&H00D7FF&}CLASS{\c&HFFFFFF&} ke
+Dialogue: 0,0:00:13.48,0:00:14.63,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}apne {\c&H00D7FF&}BHATIJE{\c&HFFFFFF&} se banwa lenge
+Dialogue: 0,0:00:14.63,0:00:16.18,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Phir kehte hain na {\c&H00D7FF&}SALES{\c&HFFFFFF&} aa rahi
+Dialogue: 0,0:00:16.18,0:00:17.50,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}na {\c&H00D7FF&}LIKES{\c&HFFFFFF&} aa rahe
+Dialogue: 0,0:00:17.50,0:00:19.05,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}na {\c&H00D7FF&}FOLLOWERS{\c&HFFFFFF&} aa rahe
+Dialogue: 0,0:00:19.06,0:00:20.49,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Bhai kis tarah aayenge?
+Dialogue: 0,0:00:20.50,0:00:21.69,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Dukaan wali {\c&H00D7FF&}IZZAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.69,0:00:23.95,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Instagram ko bhi do, woh bhi aap ki {\c&H00D7FF&}SHOP{\c&HFFFFFF&} hai
+Dialogue: 0,0:00:23.95,0:00:25.27,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}us ko bhi wohi izzat dein
+Dialogue: 0,0:00:25.27,0:00:25.97,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Samajh rahe hain?
+Dialogue: 0,0:00:25.98,0:00:27.30,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Ye cheezein aap karenge
+Dialogue: 0,0:00:27.30,0:00:29.86,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}tab hi log aap ke paas aayenge
+Dialogue: 0,0:00:29.87,0:00:32.24,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Aap ki shop aisi hai? {\c&H00D7FF&}COMMENT{\c&HFFFFFF&} mein batayein
+Dialogue: 0,0:00:32.26,0:00:33.08,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00D7FF&}MENTION{\c&HFFFFFF&} karein
