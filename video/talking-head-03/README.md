@@ -94,3 +94,12 @@ no crop (original framing), keep the original background but with a subtle dark 
   sit between the background and him; text and the chest cards go in front. `render3.js` writes both layers as transparent PNG.
 - `cues3.py` / `scene3.html`: cards on the chest (y 1060-1200). Text is white or neon with a dark shadow, in the lower
   third, or at the top while a chest card shows.
+
+## v005 (Dec 18): natural light, no cutout
+The user on v004: the cutout and the separate dark-background / bright-person light looked bad. A test of his second
+reference (instagram reel DaLoKggIzuY, orange/blue side lights) was rejected too ("nahi pasand"). He wants the
+original image, only lightly treated: a little more light, colour and sharpness, simple.
+- v005 = `work/base.mp4` + the light ffmpeg grade in `work/grade.txt` (soft curves lift, contrast 1.05, saturation 1.06,
+  slightly warm, unsharp, very light vignette) + the v004 graphics layers (`work/back`, `work/front`) + the v004 audio.
+  No matte, no cutout. Built with one ffmpeg command (see the session log; overlay back then front).
+- The `/watch` skill (github.com/mathiaschu/watch) is installed in `~/.claude/skills/watch` and downloads Instagram reels.
