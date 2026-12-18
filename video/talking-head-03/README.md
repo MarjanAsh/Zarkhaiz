@@ -103,3 +103,15 @@ original image, only lightly treated: a little more light, colour and sharpness,
   slightly warm, unsharp, very light vignette) + the v004 graphics layers (`work/back`, `work/front`) + the v004 audio.
   No matte, no cutout. Built with one ffmpeg command (see the session log; overlay back then front).
 - The `/watch` skill (github.com/mathiaschu/watch) is installed in `~/.claude/skills/watch` and downloads Instagram reels.
+
+## v006 (Dec 18): less light, filled cards
+The user on v005: the light was a bit too much (too white). Keep it closer to the original. The cards in the
+animations looked empty, so fill them with animation (he preferred animation to images).
+- Grade (`grade_v006.txt`) is lighter: almost flat curves with a small highlight roll-off, contrast 1.04, saturation 1.05.
+- `scene3.html`, all drawn in code with no images:
+  - Ad cards: a floating product (shoe or bag), a shine sweep and a bouncing "-50%" or "NEW" tag.
+  - Message cards: typing dots and a "just now · Instagram" time.
+  - Chat: typing dots before each new message and a "✓✓ seen" tick on the reply.
+  - Avatars: a person icon with a pulsing online dot.
+  - Versus card: the "Aap" row shows "checking" with dots and a shimmer bar until its value comes in.
+- Build: `node render3.js all`, then one ffmpeg command: base + grade + back + front, with the v004 audio.
