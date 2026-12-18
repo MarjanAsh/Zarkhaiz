@@ -2,16 +2,18 @@
 <html><head><meta charset="utf-8">
 <style>
   html,body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:"Inter",sans-serif;color:#15171a}
-  body.back{background:#EEF1F4} body.front{background:transparent}
+  body.back{background:transparent} body.front{background:transparent}
   #stage{position:absolute;inset:0}
   .abs{position:absolute}
   /* text beats */
-  .lead{position:absolute;left:0;right:0;text-align:center;font-weight:400;font-size:60px;letter-spacing:-.045em;color:#1a1c20;white-space:nowrap}
+  .lead{position:absolute;left:0;right:0;text-align:center;font-weight:500;font-size:58px;letter-spacing:-.035em;color:#fff;white-space:nowrap;text-shadow:0 2px 3px rgba(0,0,0,.55),0 6px 24px rgba(0,0,0,.6)}
   .lead span{display:inline-block;margin:0 .11em}
-  .key{position:absolute;left:0;right:0;text-align:center;font-weight:700;letter-spacing:-.065em;line-height:1;white-space:nowrap}
+  .key{position:absolute;left:0;right:0;text-align:center;font-weight:800;letter-spacing:-.06em;line-height:1;white-space:nowrap}
+  .kw{position:relative;display:inline-block}
+  .kw b{position:absolute;inset:0;color:rgba(0,0,0,.55);filter:blur(14px);transform:translateY(8px);font-weight:800}
   .key i{font-style:normal;display:inline-block;-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .06em .12em}
-  .green{background-image:linear-gradient(100deg,#0c8a1c 0%,#1fd62e 70%,#25e83a 100%)}
-  .red{background-image:linear-gradient(100deg,#8e0612 0%,#e0142a 100%)}
+  .green{background-image:linear-gradient(100deg,#2bd94a 0%,#5cff6e 70%,#8dff8a 100%)}
+  .red{background-image:linear-gradient(100deg,#ff3b4e 0%,#ff6b5e 100%)}
   .pink{background-image:linear-gradient(95deg,#ff2d92 0%,#d63ad6 55%,#7a3cf0 100%)}
   .purple{background-image:linear-gradient(95deg,#5b2bf0 0%,#a03cf0 100%)}
   /* white UI */
@@ -52,19 +54,19 @@ function keySize(w){ if(fitCache[w]) return fitCache[w]; cv.font='700 200px Inte
 
 function text(t){
   const b=C.beats.find(x=>t>=x.t0&&t<x.t1); if(!b) return '';
-  let sec=C.sections[0]; for(const x of C.sections) if(t>=x[0]-.05) sec=x; const card=sec[2]>700; const KY=card?250:470;                                   // vertical centre of the key word (its bottom sits behind the hair)
+  const card=C.graphics.some(g=>g.type!=='fan'&&t>=g.in-.1&&t<=g.out+.1); const KY=card?205:1500;  // v004: lower third, or the top when a card is on the chest                                   // vertical centre of the key word (its bottom sits behind the hair)
   const words=(arr,always)=>arr.map(w=>{const k=eo(p(t,w.t,.16)); return `<span style="${bl(k,10,1)}">${w.w}</span>`}).join('');
   if(!b.key){ // plain phrase: one medium line, word by word
     const out=clamp((b.t1-t)/.10);
-    return `<div class="lead" style="top:${KY-60}px;font-size:${card?62:74}px;font-weight:500;opacity:${out}">${words(b.lead)}</div>`;
+    return `<div class="lead" style="top:${KY-60}px;font-size:${card?56:66}px;font-weight:600;opacity:${out}">${words(b.lead)}</div>`;
   }
-  const fs=Math.min(card?150:250,keySize(b.key.w)), k=eo(p(t,b.key.t,.28)), glow=1-p(t,b.key.t,.42), out=clamp((b.t1-t)/.10);
+  const fs=Math.min(card?140:190,keySize(b.key.w)), k=eo(p(t,b.key.t,.28)), glow=1-p(t,b.key.t,.42), out=clamp((b.t1-t)/.10);
   const useTrail=b.trail.length && t>=b.trail[0].t-.02;         // after the key word the small line switches to the words that follow it
   const small=useTrail? words(b.trail) : words(b.lead);
   const gcol={green:'37,232,58',red:'224,20,42',pink:'214,58,214',purple:'140,60,240'}[b.key.c];
   let h=`<div class="lead" style="top:${KY-fs*.62-64}px;opacity:${out}">${small||'&nbsp;'}</div>`;
   if(t>=b.key.t) h+=`<div class="key" style="top:${KY-fs*.52}px;font-size:${fs}px;opacity:${(k*out).toFixed(3)};transform:scale(${(.9+.1*back(p(t,b.key.t,.3))).toFixed(4)});`
-    +`filter:blur(${((1-k)*22).toFixed(1)}px) drop-shadow(0 0 ${(glow*46).toFixed(0)}px rgba(${gcol},${(glow*.9).toFixed(2)}))"><i class="${b.key.c}">${b.key.w}</i></div>`;
+    +`filter:blur(${((1-k)*22).toFixed(1)}px) drop-shadow(0 0 ${(glow*46).toFixed(0)}px rgba(${gcol},${(glow*.9).toFixed(2)}))"><span class="kw"><b>${b.key.w}</b><i class="${b.key.c}" style="position:relative">${b.key.w}</i></span></div>`;
   return h;
 }
 
@@ -128,7 +130,7 @@ const DRAW={fan,pills,chat,rating,versus,search};
 window.render=function(t){
   let h='';
   for(const g of C.graphics){ const lay=g.layer||'front'; if(lay===LAYER) h+=DRAW[g.type](g,t); }
-  if(LAYER==='back') h=text(t)+h;          // text first: the fan cards sit over it, the presenter over both
+  if(LAYER==='front') h=h+text(t);         // v004: text in front (full frame, the head fills the top)
   S.innerHTML=h;
 };
 </script></body></html>

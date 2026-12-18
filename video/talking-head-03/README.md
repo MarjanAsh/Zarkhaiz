@@ -82,3 +82,15 @@ named, github.com/mathiaschu/watch = yt-dlp + ffmpeg frames; the first try with 
   Not verified: nobody has LISTENED to the mix; the text words are timed by syllable weight, not exact word times.
 - Open: the user's review. Ideas not done yet: the reference's "zoom out into a phone" shot, real B-roll photos in
   the fan cards (now drawn mock cards), better sounds once `earshot` can be installed.
+
+## v004 (Dec 18): the user's review of v003
+The user: keep the whole script from the very start, cut only silences, fillers and repeats (one seamless take),
+no crop (original framing), keep the original background but with a subtle dark studio look, crisp studio light on him.
+- `edl.json`: 34 chunks, all zoom 1.0. The intro (0.36-3.73) and the "sky is the limit / companies / competitors"
+  lines are back. Still cut: the retakes of "meri ads bhi chal rahi hain" (4.18-8.61), a drawn "tooo", "aaa", and stray "to/aur".
+- `base.py`: `PUSH = 0` (no push-in). Cut length 52.9 s.
+- `compose3.py`: no cutout scaling, no blur dips. The background is the original frame, darker (x0.55), 20 % less
+  saturated, vignetted, with a faint glow behind him. He gets unsharp, +10 % contrast and a warm key. The fan cards
+  sit between the background and him; text and the chest cards go in front. `render3.js` writes both layers as transparent PNG.
+- `cues3.py` / `scene3.html`: cards on the chest (y 1060-1200). Text is white or neon with a dark shadow, in the lower
+  third, or at the top while a chest card shows.

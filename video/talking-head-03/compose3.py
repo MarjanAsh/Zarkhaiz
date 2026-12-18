@@ -59,22 +59,38 @@ def person(rgba, t):
         pad = np.pad(left, 140, mode="edge"); med = np.array([np.median(pad[y:y + 281]) for y in range(1000)])
         for y in np.where(left < med - 14)[0]:
             x = int(med[y]) - 6; a[y, :max(0, x - 5)] = 0; a[y, max(0, x - 5):x + 5] *= np.linspace(0, 1, x + 5 - max(0, x - 5))
-    a = a * ramp[None, :]
     im = Image.fromarray(np.dstack([rgba[..., :3], (a * 255).astype(np.uint8)]), "RGBA")
-    s, pin = scale_at(t); w, h = round(FW * s), round(FH * s)
-    im = im.resize((w, h), Image.LANCZOS)
-    top = max(FH - h, round(pin - s * head_top(t)))               # hair line pinned, never a gap at the bottom
-    return im, ((FW - w) // 2, top)
+    return im, (0, 0)
 
 
-def frame(i, rgba):
+# v004 look: original background, darker + less saturated + vignette ("subtle dark studio"); the person graded
+# crisper (contrast, warm key, unsharp). No scale, crop or blur dips.
+yy, xx = np.mgrid[0:FH, 0:FW].astype(np.float32)
+VIG = np.clip(1 - 0.55 * (((xx - FW / 2) / (FW * 0.62)) ** 2 + ((yy - FH * 0.42) / (FH * 0.62)) ** 2), 0.35, 1)[..., None]
+
+
+def look(rgb, a):
+    f = rgb.astype(np.float32) / 255
+    g = f.mean(2, keepdims=True)
+    bg = (g + (f - g) * 0.8) * 0.55 * VIG                               # darker, a bit desaturated, vignetted
+    p = np.asarray(Image.fromarray(rgb).filter(ImageFilter.UnsharpMask(2.2, 70, 2)), np.float32) / 255
+    p = np.clip((p - 0.5) * 1.10 + 0.52, 0, 1)                       # crisp contrast, slight lift
+    p = p * np.array([1.03, 1.0, 0.97], np.float32)                  # warm key light
+    gl = np.asarray(Image.fromarray((a * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(40)), np.float32)[..., None] / 255
+    bg = bg + 0.06 * gl * (1 - a[..., None])                          # soft glow behind him (separation)
+    return np.clip(bg * 255, 0, 255), np.clip(p * 255, 0, 255)
+
+
+def frame(i, rgba, src, back=None, front=None):
     t = i / FPS
-    bg = Image.open(f"{W}/back/{i:05d}.jpg").convert("RGBA")
-    im, pos = person(rgba, t); bg.alpha_composite(im, pos if pos[1] >= 0 else (pos[0], 0), (0, max(0, -pos[1])))
-    bg.alpha_composite(Image.open(f"{W}/front/{i:05d}.png").convert("RGBA"))
-    r = blur_at(t)
-    out = bg.convert("RGB")
-    return out.filter(ImageFilter.GaussianBlur(r)) if r > 0.5 else out
+    im, _ = person(rgba, t); a = np.asarray(im, np.float32)[..., 3] / 255
+    bg, p = look(src, a)
+    base = Image.fromarray(bg.astype(np.uint8)).convert("RGBA")
+    base.alpha_composite(Image.open(back or f"{W}/back/{i:05d}.png").convert("RGBA"))
+    out = np.asarray(base.convert("RGB"), np.float32) * (1 - a[..., None]) + p * a[..., None]
+    out = Image.fromarray(out.astype(np.uint8)).convert("RGBA")
+    out.alpha_composite(Image.open(front or f"{W}/front/{i:05d}.png").convert("RGBA"))
+    return out.convert("RGB")
 
 
 def reader(start=0):
@@ -89,21 +105,26 @@ if sys.argv[1] == "still":                      # cheap test stills (needs work/
         raw = subprocess.run(["ffmpeg", "-v", "error", "-c:v", "libvpx-vp9", "-i", f"{W}/mat/fg.webm", "-vf", f"select=eq(n\\,{i})",
                               "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgba", "-"], capture_output=True).stdout
         rgba = np.frombuffer(raw, np.uint8).reshape(FH, FW, 4)
-        bg = Image.open(f"{W}/stills3/back_{a}.jpg").convert("RGBA"); im, pos = person(rgba, t)
-        bg.alpha_composite(im, pos); bg.alpha_composite(Image.open(f"{W}/stills3/front_{a}.png").convert("RGBA"))
-        bg.convert("RGB").resize((540, 960), Image.LANCZOS).save(f"{W}/stills3/comp_{a}.jpg", quality=90)
+        src = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f"{W}/base.mp4", "-vf", f"select=eq(n\\,{i})", "-frames:v", "1",
+                     "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout, np.uint8).reshape(FH, FW, 3)
+        frame(i, rgba, src, f"{W}/stills3/back_{a}.png", f"{W}/stills3/front_{a}.png").resize((540, 960), Image.LANCZOS).save(f"{W}/stills3/comp_{a}.jpg", quality=90)
     sys.exit()
 
 ver = sys.argv[1]; vid = f"{W}/v3_video.mp4"
-enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{FW}x{FH}", "-r", str(FPS), "-i", "-",
-                        "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-profile:v", "high", "-pix_fmt", "yuv420p", vid], stdin=subprocess.PIPE)
-rd = reader(); n = FW * FH * 4
-for i in range(N):
-    raw = rd.stdout.read(n)
-    if len(raw) < n: print("cutout ended at frame", i); break
-    enc.stdin.write(frame(i, np.frombuffer(raw, np.uint8).reshape(FH, FW, 4)).tobytes())
-    if i % 300 == 0: print("frame", i, "/", N, flush=True)
-enc.stdin.close(); enc.wait(); rd.kill()
+if len(sys.argv) > 2 and sys.argv[2] == "part":                 # compose3.py vNNN part START END (parallel parts)
+    s0, s1 = int(sys.argv[3]), min(N, int(sys.argv[4]))
+    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{FW}x{FH}", "-r", str(FPS), "-i", "-",
+                            "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-profile:v", "high", "-pix_fmt", "yuv420p", f"{W}/part_{s0:05d}.mp4"], stdin=subprocess.PIPE)
+    rd = reader(s0); sr = subprocess.Popen(["ffmpeg", "-v", "error", "-i", f"{W}/base.mp4", "-vf", f"select=gte(n\\,{s0})", "-vsync", "0",
+                                            "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    for i in range(s0, s1):
+        rgba = np.frombuffer(rd.stdout.read(FW * FH * 4), np.uint8).reshape(FH, FW, 4)
+        src = np.frombuffer(sr.stdout.read(FW * FH * 3), np.uint8).reshape(FH, FW, 3)
+        enc.stdin.write(frame(i, rgba, src).tobytes())
+    enc.stdin.close(); enc.wait(); rd.kill(); sr.kill(); sys.exit()
+parts = sorted(f for f in os.listdir(W) if f.startswith("part_"))
+open(f"{W}/parts.txt", "w").write("".join(f"file '{W}/{f}'\n" for f in parts))
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{W}/parts.txt", "-c", "copy", vid], check=True)
 
 # ---- audio: voice + music (ducked, silent in the two stops) + SFX ----
 inp = ["-i", vid, "-i", f"{W}/voice.wav", "-i", f"{W}/snd/music.wav"]

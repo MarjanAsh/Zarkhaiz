@@ -10,8 +10,8 @@ const cues = JSON.parse(fs.readFileSync(path.join(W, 'cues3.json')));
     await pg.addInitScript(([c, l]) => { window.CUES = c; window.LAYER = l; }, [cues, layer]);
     await pg.goto('file://' + path.join(H, 'scene3.html')); await pg.evaluate(() => document.fonts.ready);
     const shot = async (t, file) => { await pg.evaluate(t => window.render(t), t);
-      await pg.screenshot({ path: file, omitBackground: layer === 'front', type: layer === 'front' ? 'png' : 'jpeg', ...(layer === 'back' ? { quality: 96 } : {}) }); };
-    const ext = layer === 'front' ? 'png' : 'jpg';
+      await pg.screenshot({ path: file, omitBackground: true, type: 'png' }); };
+    const ext = 'png';
     if (args[0] === 'all') {
       const out = path.join(W, layer); fs.mkdirSync(out, { recursive: true });
       const n = Math.round(cues.duration * 30);

@@ -7,6 +7,7 @@ H = os.path.dirname(os.path.abspath(__file__)); W = os.path.join(H, "work")
 edl = json.load(open(os.path.join(H, "edl.json")))["chunks"]
 PRE, POST = 0.04, 0.05
 FPS = 30
+PUSH = 0.0  # v004: no push-in, no crop (the user: keep the original framing)
 
 segs, t = [], 0.0
 for a, b, text, z in edl:
@@ -21,7 +22,7 @@ fc = []
 for i, g in enumerate(segs):
     s, e = g["src"]; d = e - s; z = g["zoom"]
     # slow push: +3% over the chunk; scale per frame (lanczos) then crop, face anchored at 40% height
-    zz = f"({z}*(1+0.03*t/{d:.3f}))"
+    zz = f"({z}*(1+{PUSH}*t/{d:.3f}))"
     fc.append(f"[0:v]trim={s}:{e},setpts=PTS-STARTPTS,scale=w='trunc(1080*{zz}/2)*2':h='trunc(1920*{zz}/2)*2':eval=frame:flags=lanczos,"
               f"crop=1080:1920:(iw-1080)/2:(ih-1920)*0.4,unsharp=5:5:0.35,setsar=1,fps={FPS}[v{i}]")
     fc.append(f"[0:a]atrim={s}:{e},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={d-0.012:.4f}:d=0.012[a{i}]")

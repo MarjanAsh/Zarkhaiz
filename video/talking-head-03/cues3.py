@@ -45,32 +45,30 @@ G = [
         {"k": "ad", "side": "L", "t": o(9.55), "title": "Sponsored", "line": "New Arrival"},
         {"k": "msg", "side": "R", "t": o(9.95), "title": "New message", "line": "Price?"},
         {"k": "msg", "side": "R", "t": o(10.3), "title": "New message", "line": "Rate kya hai?"}]},
-    {"type": "pills", "in": o(14.72), "out": o(17.42), "y": 1400, "items": [
+    {"type": "pills", "in": o(14.72), "out": o(17.42), "y": 1200, "items": [
         ["check", "Ads", o(14.8)], ["check", "Inbox", o(15.7)], ["alert", "Replies", o(16.6)]]},
-    {"type": "chat", "layer": "back", "in": o(18.9), "out": o(25.9), "y": 430, "name": "Customer",
+    {"type": "chat", "in": o(18.9), "out": o(25.9), "y": 1060, "name": "Customer",
      "msgs": [["in", "Assalam o alaikum, rate kya hai?", o(20.7)], ["in", "Hello??", o(22.35)]],
      "late": o(24.55), "late_text": "2 din baad", "reply": ["out", "Ji sir, rate 2500", o(24.95)]},
-    {"type": "rating", "in": o(34.55), "out": o(41.25), "y": 1390, "name": "Aap ka customer", "sub": "izzat = repeat order",
+    {"type": "rating", "in": o(34.55), "out": o(41.25), "y": 1200, "name": "Aap ka customer", "sub": "izzat = repeat order",
      "stars_at": o(36.75)},
-    {"type": "pills", "in": o(46.2), "out": o(53.36), "y": 1380, "items": [
+    {"type": "pills", "in": o(46.2), "out": o(53.36), "y": 1200, "items": [
         ["clock", "Waqt pe reply", o(47.95)], ["list", "Har lead track", o(50.4)], ["cash", "Lead → Sale", o(52.3)]]},
-    {"type": "versus", "layer": "back", "in": o(59.62), "out": o(69.7), "y": 430, "rows": [
-        ["Competitors", "reply", 5, "sec", 0.94, "green", o(59.9)], ["Aap", "reply", 2, "din", 0.10, "red", o(61.0)]],
+    {"type": "versus", "in": o(59.15), "out": o(69.7), "y": 1120, "rows": [
+        ["Competitors", "reply", 5, "sec", 0.94, "green", o(59.7)], ["Aap", "reply", 2, "din", 0.10, "red", o(61.0)]],
      "note": "customers wahan ja rahe hain", "note_at": o(66.9)},
-    {"type": "search", "in": o(71.7), "out": 99, "y": 1370, "text": "outputdm.com", "type_at": o(73.47), "type_dur": 0.9,
+    {"type": "search", "in": o(71.7), "out": 99, "y": 1150, "text": "outputdm.com", "type_at": o(73.47), "type_dur": 0.9,
      "button": "Query daalein", "button_at": o(76.2)},
 ]
 for g in G: g["out"] = round(min(g["out"], DUR), 3)
 
 # ---- camera: presenter scale per section; a 4-frame blur dip on every section change ----
 # [time, scale, y of the hair line]; hair line 585 = text-only sections, 800 = a card sits above/behind the head
-SECT = [[0, .84, 585], [o(12.48), .90, 585], [o(13.6), .82, 585], [o(18.84), .72, 800], [o(26.19), .94, 585], [o(32.26), .84, 585],
-        [o(34.47), .86, 585], [o(44.39), .82, 585], [o(59.58), .72, 800], [o(71.64), .84, 585]]
+SECT = [[0, 1.0, 0]]  # v004: no camera moves, no crop (the user: keep the original framing)
 
 # ---- SFX (quiet; the user: effects were far too loud in v001) ----
 S = []; GAIN = 0.34
 def sfx(n, t, g): S.append({"name": n, "t": round(max(0, t), 3), "gain": round(g * GAIN, 3)})
-for t, *_ in SECT[1:]: sfx("whoosh", t - 0.16, 0.30)
 for b in beats:
     if b["key"]: sfx("swish", b["key"]["t"] - 0.08, 0.16)
 for g in G:

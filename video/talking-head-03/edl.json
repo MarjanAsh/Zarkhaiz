@@ -1,35 +1,209 @@
 {
- "note": "Source seconds (work/sdr2.mov = IMG_0273.mov tone-mapped, 1440x2560). base.py pads each chunk by -0.04/+0.05. v002: 'aaa' fillers and drawn-out word endings cut (found on spectrograms as flat sustained bands). Caption groups split by |, CAPS = key word. Last value = framing zoom.",
+ "note": "Source seconds (work/sdr2.mov = IMG_0273.mov tone-mapped, 1440x2560). base.py pads each chunk by -0.04/+0.05. v002: 'aaa' fillers and drawn-out word endings cut (found on spectrograms as flat sustained bands). Caption groups split by |, CAPS = key word. Last value = framing zoom. v004: full frame (zoom 1, no push, no crop); intro 0.36-3.73 and the 'sky is the limit / companies' lines restored; only pauses, fillers and retakes cut.",
  "chunks": [
-  [9.01, 11.53, "Meri ADS bhi chal rahi hain | MESSAGES bhi aa rahe hain | client pooch bhi rahe hain, lekin", 1.0],
-  [12.52, 13.29, "SALES nahi ho rahi", 1.12],
-  [13.64, 17.40, "Main ne kaha mujhe dikhayein | hum AUDIT karte hain | check karte hain | jab main ne properly check kiya", 1.0],
-  [18.88, 20.19, "2 DIN baad client ne", 1.1],
-  [20.64, 23.41, "messages bhi kiye hue hain | pooch bhi raha hai | RATE pooch raha hai | maana ke", 1.14],
-  [23.77, 24.06, "lekin", 1.0],
-  [24.58, 25.87, "REPLY | 2 DIN BAAD ja raha hai", 1.04],
-  [26.23, 27.45, "Yaar, PHUPPO ka ghar | thori hai", 1.22],
-  [28.70, 31.78, "aap ki koi EX thori hai | jis ko ATTITUDE dikha rahe ho | do din baad reply karunga", 1.08],
-  [32.30, 34.19, "Let's see | kya kehti hai… Bhai", 1.15],
-  [34.51, 35.55, "ye aap ka CUSTOMER hai", 1.0],
-  [35.90, 37.41, "is ko customer wali | IZZAT deni hai", 1.1],
-  [37.78, 38.47, "RESPECT deni hai | jo aap", 1.14],
-  [38.90, 39.02, "daily", 1.14],
-  [39.40, 41.26, "apni SHOP pe ja ke | apni shop ko dete ho", 1.0],
-  [44.43, 45.15, "Is ka SOLUTION ye hai", 1.12],
-  [45.42, 45.87, "ke aap ko", 1.12],
-  [46.16, 47.49, "ek AUTOMATION SYSTEM chahiye", 1.0],
-  [47.81, 51.88, "jo WAQT PE reply kar sake | aap ke jitne bhi | tasks aur LEADS hain", 1.08],
-  [52.27, 53.34, "un ko CONVERT kar sake", 1.0],
-  [59.62, 61.20, "Competitors ne aap se | ZYADA PAISA lagaya hai | zyada", 1.1],
-  [61.80, 62.22, "RESPONSIVE", 1.14],
-  [63.40, 64.24, "AUTOMATION SYSTEM", 1.0],
-  [64.37, 64.70, "banaya hai", 1.0],
-  [66.88, 67.84, "un ke paas | zyada CUSTOMERS", 1.12],
-  [67.99, 68.71, "jaate hain", 1.12],
-  [69.04, 69.67, "CONVERT bhi hote hain", 1.0],
-  [71.68, 72.65, "Is tarah ka system | agar aap ko chahiye", 1.08],
-  [73.47, 74.73, "OUTPUTDM.COM pe jaayein", 1.0],
-  [76.20, 77.16, "wahan QUERY daalein", 1.06]
+  [
+   0.36,
+   3.73,
+   "Yaar roz ke basic MASAIL hain is tarah ke | jaise aaj mere paas | ek CLIENT aaya, ke",
+   1.0
+  ],
+  [
+   9.01,
+   11.53,
+   "Meri ADS bhi chal rahi hain | MESSAGES bhi aa rahe hain | client pooch bhi rahe hain, lekin",
+   1.0
+  ],
+  [
+   12.52,
+   13.29,
+   "SALES nahi ho rahi",
+   1.0
+  ],
+  [
+   13.64,
+   17.4,
+   "Main ne kaha mujhe dikhayein | hum AUDIT karte hain | check karte hain | jab main ne properly check kiya",
+   1.0
+  ],
+  [
+   18.88,
+   20.19,
+   "2 DIN baad client ne",
+   1.0
+  ],
+  [
+   20.64,
+   23.41,
+   "messages bhi kiye hue hain | pooch bhi raha hai | RATE pooch raha hai | maana ke",
+   1.0
+  ],
+  [
+   23.77,
+   24.06,
+   "lekin",
+   1.0
+  ],
+  [
+   24.58,
+   25.87,
+   "REPLY | 2 DIN BAAD ja raha hai",
+   1.0
+  ],
+  [
+   26.23,
+   27.45,
+   "Yaar, PHUPPO ka ghar | thori hai",
+   1.0
+  ],
+  [
+   28.7,
+   31.78,
+   "aap ki koi EX thori hai | jis ko ATTITUDE dikha rahe ho | do din baad reply karunga",
+   1.0
+  ],
+  [
+   32.3,
+   34.19,
+   "Let's see | kya kehti hai… Bhai",
+   1.0
+  ],
+  [
+   34.51,
+   35.55,
+   "ye aap ka CUSTOMER hai",
+   1.0
+  ],
+  [
+   35.9,
+   37.41,
+   "is ko customer wali | IZZAT deni hai",
+   1.0
+  ],
+  [
+   37.78,
+   38.47,
+   "RESPECT deni hai | jo aap",
+   1.0
+  ],
+  [
+   38.9,
+   39.02,
+   "daily",
+   1.0
+  ],
+  [
+   39.4,
+   41.26,
+   "apni SHOP pe ja ke | apni shop ko dete ho",
+   1.0
+  ],
+  [
+   43.69,
+   44.26,
+   "Is liye",
+   1.0
+  ],
+  [
+   44.43,
+   45.15,
+   "Is ka SOLUTION ye hai",
+   1.0
+  ],
+  [
+   45.42,
+   45.87,
+   "ke aap ko",
+   1.0
+  ],
+  [
+   46.16,
+   47.49,
+   "ek AUTOMATION SYSTEM chahiye",
+   1.0
+  ],
+  [
+   47.81,
+   51.88,
+   "jo WAQT PE reply kar sake | aap ke jitne bhi | tasks aur LEADS hain",
+   1.0
+  ],
+  [
+   52.27,
+   53.34,
+   "un ko CONVERT kar sake",
+   1.0
+  ],
+  [
+   54.12,
+   55.32,
+   "kyunke SKY IS THE LIMIT",
+   1.0
+  ],
+  [
+   55.63,
+   58.63,
+   "bohot si COMPANIES hain | aap ke COMPETITORS bohot saare hain | aap ko bhi pata hai",
+   1.0
+  ],
+  [
+   59.12,
+   61.2,
+   "to unhon ne aap se | ZYADA PAISA lagaya hai | zyada",
+   1.0
+  ],
+  [
+   61.8,
+   62.22,
+   "RESPONSIVE",
+   1.0
+  ],
+  [
+   63.4,
+   64.24,
+   "AUTOMATION SYSTEM",
+   1.0
+  ],
+  [
+   64.37,
+   64.7,
+   "banaya hai",
+   1.0
+  ],
+  [
+   66.09,
+   67.84,
+   "is liye un ke paas | zyada CUSTOMERS",
+   1.0
+  ],
+  [
+   67.99,
+   68.71,
+   "jaate hain",
+   1.0
+  ],
+  [
+   69.04,
+   69.67,
+   "CONVERT bhi hote hain",
+   1.0
+  ],
+  [
+   71.68,
+   72.65,
+   "Is tarah ka system | agar aap ko chahiye",
+   1.0
+  ],
+  [
+   73.47,
+   74.73,
+   "OUTPUTDM.COM pe jaayein",
+   1.0
+  ],
+  [
+   76.2,
+   77.16,
+   "wahan QUERY daalein",
+   1.0
+  ]
  ]
 }

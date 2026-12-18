@@ -72,7 +72,7 @@ and `mascot/README.md` (the character images).
   guide, he posts): `video/talking-head-01/` (README, POSTING.md, `build.py`). Current: `out/th01_uncle_v002.mp4`
   (post first), `out/th02_bhatija_v002.mp4` (2 days later). Keep the edits light so they stay organic.
   Talking-head 03 (Dec 17, the user asked for a HIGH-END edit: every pause, filler and retake cut, motion graphics,
-  swishes, music): `video/talking-head-03/` (README = pipeline), current `out/th03_followup_v003.mp4` (Dec 18,
+  swishes, music): `video/talking-head-03/` (README = pipeline), current `out/th03_followup_v004.mp4` (Dec 18, full script, no crop, original background in a dark studio look; v003 was
   restyled to his reference reel instagram.com/share/DzHP4t17h: presenter cut out on an off-white background, big
   lowercase key word behind the head, white UI cards, blur transitions; README "v003" has the style breakdown and
   the build order cues3.py -> render3.js -> compose3.py). Waiting for his review. Instagram links: yt-dlp from the
