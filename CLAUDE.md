@@ -72,7 +72,9 @@ and `mascot/README.md` (the character images).
   guide, he posts): `video/talking-head-01/` (README, POSTING.md, `build.py`). Current: `out/th01_uncle_v002.mp4`
   (post first), `out/th02_bhatija_v002.mp4` (2 days later). Keep the edits light so they stay organic.
   Talking-head 03 (Dec 17, the user asked for a HIGH-END edit: every pause, filler and retake cut, motion graphics,
-  swishes, music): `video/talking-head-03/` (README = pipeline), current `out/th03_followup_v001.mp4`.
+  swishes, music): `video/talking-head-03/` (README = pipeline), current `out/th03_followup_v002.mp4`. OPEN: the user's
+  reference reel (instagram.com/share/DzHP4t17h) could not be opened (login wall); he must upload it as a file, then
+  restyle to it. He wants the edit to look like that reference, not a generic style.
 
 ## The user's standing rules for the reel
 - Plan first (the user's request, Nov 15): before building or rendering anything, tell the user in chat what you

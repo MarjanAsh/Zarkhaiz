@@ -34,7 +34,7 @@ caps[-1]["t1"] = round(DUR, 3)
 
 # ---- graphics (source seconds) ----
 G = [
-    {"type": "check", "in": 9.10, "out": 13.30, "items": [["Ads chal rahi hain", "ok", 9.30], ["Messages aa rahe hain", "ok", 10.0], ["Sales", "no", 12.05]]},
+    {"type": "check", "in": 9.10, "out": 13.30, "items": [["Ads chal rahi hain", "ok", 9.30], ["Messages aa rahe hain", "ok", 10.0], ["Sales", "no", 12.55]]},
     {"type": "stamp", "in": 14.72, "out": 17.42, "text": "AUDIT", "emoji": "🔍"},
     {"type": "chat", "in": 18.20, "out": 25.90, "msgs": [["in", "Assalam o alaikum, rate kya hai?", 19.4], ["in", "Hello?? 🙄", 22.35]],
      "late": 24.55, "late_text": "2 DIN BAAD…", "reply": ["out", "Ji sir, rate 2500 😊", 24.95], "gone": ["in", "Le liya kahin aur 👋", 25.45]},
@@ -63,7 +63,8 @@ for g in G:
 
 # ---- SFX (output seconds), light ----
 S = []
-def sfx(name, t, gain): S.append({"name": name, "t": round(t, 3), "gain": gain})
+SFX_GAIN = 0.38  # v002: the user found the effects far too loud
+def sfx(name, t, gain): S.append({"name": name, "t": round(t, 3), "gain": round(gain * SFX_GAIN, 3)})
 for g in graphics:
     ty = g["type"]
     if ty in ("check", "chat", "system", "versus", "equation", "chip", "stamp"): sfx("whoosh", g["in"] - 0.12, 0.32)
@@ -86,7 +87,7 @@ for g in graphics:
 busy = [(x["t"] - 0.35, x["t"] + 0.35) for x in S]
 for p, q in zip(SEG, SEG[1:]):
     t = q["out"][0]
-    if abs(q["zoom"] - p["zoom"]) >= 0.1 and not any(a < t < b for a, b in busy):
+    if abs(q["zoom"] - p["zoom"]) >= 0.12 and (q["out"][0] - p["out"][0]) > 1.0 and not any(a < t < b for a, b in busy):
         sfx("swish", t - 0.13, 0.13)
 
 # music stops before the two punchlines and the URL

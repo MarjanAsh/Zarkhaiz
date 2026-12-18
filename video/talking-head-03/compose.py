@@ -15,7 +15,7 @@ for n in names:
     for i, s in enumerate(use[n]):
         d = max(0, int(s["t"] * 1000)); fc.append(f"[{n}{i}]volume={s['gain']},adelay={d}|{d}[x{n}{i}]"); labs.append(f"[x{n}{i}]")
 fc.append("[2:a]asplit=2[vo][vk]")
-fc.append("[3:a]volume=0.55[mu];[mu][vk]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350:makeup=1[mud]")
+fc.append("[3:a]volume=0.42[mu];[mu][vk]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350:makeup=1[mud]")
 fc.append(f"{''.join(labs)}amix=inputs={len(labs)}:normalize=0[fx]")
 fc.append("[vo][mud][fx]amix=inputs=3:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=8,aresample=48000[a]")
 out = os.path.join(H, "out", f"th03_followup_{ver}.mp4")

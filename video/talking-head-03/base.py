@@ -23,14 +23,14 @@ for i, g in enumerate(segs):
     # slow push: +3% over the chunk; scale per frame (lanczos) then crop, face anchored at 40% height
     zz = f"({z}*(1+0.03*t/{d:.3f}))"
     fc.append(f"[0:v]trim={s}:{e},setpts=PTS-STARTPTS,scale=w='trunc(1080*{zz}/2)*2':h='trunc(1920*{zz}/2)*2':eval=frame:flags=lanczos,"
-              f"crop=1080:1920:(iw-1080)/2:(ih-1920)*0.4,setsar=1,fps={FPS}[v{i}]")
+              f"crop=1080:1920:(iw-1080)/2:(ih-1920)*0.4,unsharp=5:5:0.35,setsar=1,fps={FPS}[v{i}]")
     fc.append(f"[0:a]atrim={s}:{e},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={d-0.012:.4f}:d=0.012[a{i}]")
 n = len(segs)
 fc.append("".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[v]")
 fc.append("".join(f"[a{i}]" for i in range(n)) + f"concat=n={n}:v=0:a=1,"
           "highpass=f=75,afftdn=nr=10:nf=-45,equalizer=f=3200:t=q:w=1.2:g=2.5,equalizer=f=250:t=q:w=1:g=-2,"
           "acompressor=threshold=0.08:ratio=3.5:attack=4:release=90:makeup=1.6[a]")
-src = os.path.join(W, "sdr.mov")
+src = os.path.join(W, "sdr2.mov")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-filter_complex", ";".join(fc),
                 "-map", "[v]", "-c:v", "libx264", "-preset", "medium", "-crf", "14", "-pix_fmt", "yuv420p", os.path.join(W, "base.mp4"),
                 "-map", "[a]", "-ar", "48000", "-ac", "2", os.path.join(W, "voice.wav")], check=True)
