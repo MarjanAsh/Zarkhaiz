@@ -75,7 +75,7 @@ and `mascot/README.md` (the character images).
   swishes, music): `video/talking-head-03/` (README = pipeline), current `out/th03_followup_v006.mp4` (Dec 18, full script, no crop, original frame with a very light grade, no cutout, animated card fillers; v003 was
   restyled to his reference reel instagram.com/share/DzHP4t17h: presenter cut out on an off-white background, big
   lowercase key word behind the head, white UI cards, blur transitions; README "v003" has the style breakdown and
-  the build order cues3.py -> render3.js -> compose3.py). Waiting for his review. Instagram links: yt-dlp from the
+  the build order cues3.py -> render3.js -> compose3.py). v006 APPROVED by the user on Dec 18; he posts it. Instagram links: yt-dlp from the
   cloud works only sometimes (HTTP 429 / login wall); retry later or ask for the file.
 
 ## The user's standing rules for the reel

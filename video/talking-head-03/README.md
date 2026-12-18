@@ -115,3 +115,4 @@ animations looked empty, so fill them with animation (he preferred animation to 
   - Avatars: a person icon with a pulsing online dot.
   - Versus card: the "Aap" row shows "checking" with dots and a shimmer bar until its value comes in.
 - Build: `node render3.js all`, then one ffmpeg command: base + grade + back + front, with the v004 audio.
+- **Approved by the user on Dec 18 ("Theek hai ye")**: v006 is final, and he posts it himself.
