@@ -42,3 +42,43 @@ effect sounds were far too loud. Reference: https://www.instagram.com/share/DzHP
 - Sound: all effects at 38 % of v001 (`SFX_GAIN` in cues.py), fewer swishes on cuts, music 0.42.
 - QA: no pause over 0.2 s, no black/freeze; the three brightness steps the dip check reports are cuts / card
   entrances, not blinks. Not verified by ear.
+
+## v003 (Dec 18): restyled to the user's reference reel
+The reference was finally seen. `yt-dlp` could download reel Df85CkUvNoQ once (through the `watch` skill the user
+named, github.com/mathiaschu/watch = yt-dlp + ffmpeg frames; the first try with bradautomates/claude-video got HTTP
+429). Only 360x640 was served. The frames are not in the repo (someone else's video); this is what they show:
+
+**Reference style (22 s, an editor's showreel for real-estate agents)**
+- The presenter is CUT OUT and sits on a clean off-white background (#EEF1F4). No room, no bottom captions.
+- Type: a thin small lowercase lead-in ("you're", "why do your", words arriving one by one out of a blur) and ONE
+  huge bold lowercase key word with tight tracking ("selling", "videos", "attention"), placed BEHIND the head.
+  Green gradient for good words, dark red for the problem word, pink-to-purple gradient once ("social").
+  The key word arrives blurred with a coloured glow and sharpens in about 0.3 s.
+- Photo cards fan out from behind the presenter. White rounded UI: pills with a small icon (appear one by one),
+  a profile card with counting numbers, a message bar that types. Soft shadows, no emoji, no outlines.
+- Camera: presenter scale and position change per section; every section change is a 3-4 frame full-frame blur.
+- Two "zoom out into a device" shots (camera screen, phone in a hand). NOT copied in v003.
+
+**How v003 does it** (files: `cues3.py`, `scene3.html`, `render3.js`, `compose3.py`; v001/v002 files untouched)
+1. `edl.json`, `base.py`, `sound.py`, `cues.py` as before (v002 cut: no pauses, no fillers, natural beard).
+2. Cutout: `npx hyperframes remove-background work/base.mp4 -o work/mat/fg.webm --device cpu --quality best`
+   (media-use skill, u2net_human_seg, about 2 fps on CPU = 10-15 min for 43 s).
+3. `python3 cues3.py` -> work/cues3.json: text beats made from the caption groups of edl.json (the CAPS word of a
+   group is the big key word, words before it are the lead-in, words after it replace the lead-in), graphics,
+   camera sections `[time, presenter scale, y of the hair line]`, SFX.
+4. `NODE_PATH=$(npm root -g) node render3.js all` -> work/back/*.jpg (background, key words, cards that sit behind
+   him) and work/front/*.png (white UI over the chest). `node render3.js 1.2 5.5` = cheap stills.
+5. `python3 compose3.py v003`: back + cutout + front per frame (PIL), blur dip at section changes, then the audio mix.
+- His clip is a close selfie (the reference is a full-body studio shot), so: cutout edges at the shoulders fade out,
+  the hair line is pinned (585 px; 800 px in the two card sections where chat / reply-speed card sit above the head),
+  small UI (pills, rating card, search bar) sits on the chest at y 1370-1560.
+- Sound: same synthesized bed and effects as v002, quieter (SFX gain 0.34, music 0.36). The `earshot` tool the user
+  has as a skill could not be installed in the cloud session (pip from GitHub was refused), so no new sounds.
+- Matte clean-up in `compose3.py` (`person()`): saturated purple pixels removed (the monitor behind him), an opening
+  removes thin strips, and in frames where the raw matte touches the left frame edge beside the head the outline is
+  smoothed (around 17.4 s the monitor's top edge was kept). The rank filters make the compose slow: about 30 min.
+- QA v003: 1080x1920, 30 fps, 43.07 s, full decode clean, -14.5 LUFS, peak -1.5 dBFS, no black or frozen frames, no
+  single-frame brightness dips; one frame per second viewed on a sheet (text, cards, hands, head outline).
+  Not verified: nobody has LISTENED to the mix; the text words are timed by syllable weight, not exact word times.
+- Open: the user's review. Ideas not done yet: the reference's "zoom out into a phone" shot, real B-roll photos in
+  the fan cards (now drawn mock cards), better sounds once `earshot` can be installed.

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:"Inter",sans-serif;color:#15171a}
+  body.back{background:#EEF1F4} body.front{background:transparent}
+  #stage{position:absolute;inset:0}
+  .abs{position:absolute}
+  /* text beats */
+  .lead{position:absolute;left:0;right:0;text-align:center;font-weight:400;font-size:60px;letter-spacing:-.045em;color:#1a1c20;white-space:nowrap}
+  .lead span{display:inline-block;margin:0 .11em}
+  .key{position:absolute;left:0;right:0;text-align:center;font-weight:700;letter-spacing:-.065em;line-height:1;white-space:nowrap}
+  .key i{font-style:normal;display:inline-block;-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .06em .12em}
+  .green{background-image:linear-gradient(100deg,#0c8a1c 0%,#1fd62e 70%,#25e83a 100%)}
+  .red{background-image:linear-gradient(100deg,#8e0612 0%,#e0142a 100%)}
+  .pink{background-image:linear-gradient(95deg,#ff2d92 0%,#d63ad6 55%,#7a3cf0 100%)}
+  .purple{background-image:linear-gradient(95deg,#5b2bf0 0%,#a03cf0 100%)}
+  /* white UI */
+  .ui{position:absolute;background:#fff;border-radius:34px;box-shadow:0 18px 46px rgba(20,30,50,.16),0 2px 6px rgba(20,30,50,.08)}
+  .pill{display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:999px;padding:16px 30px 16px 22px;font-size:40px;font-weight:500;
+        letter-spacing:-.03em;box-shadow:0 12px 30px rgba(20,30,50,.16),0 2px 5px rgba(20,30,50,.08);margin:9px 8px}
+  .ic{width:40px;height:40px;flex:none}
+  .bub{display:inline-block;max-width:640px;padding:15px 26px;border-radius:30px;font-size:37px;font-weight:500;letter-spacing:-.02em;line-height:1.2}
+  .in{background:#EEF0F3;color:#15171a;border-bottom-left-radius:10px}
+  .out{background:#16c232;color:#fff;border-bottom-right-radius:10px}
+  .card{position:absolute;width:290px;height:370px;border-radius:30px;background:#fff;overflow:hidden;box-shadow:0 20px 44px rgba(20,30,50,.22)}
+</style></head>
+<body><div id="stage"></div>
+<script>
+const C = window.CUES, LAYER = window.LAYER; document.body.className = LAYER;
+const S = document.getElementById('stage');
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>{x=clamp(x);return 1-Math.pow(1-x,3)};                 // ease-out cubic
+const back=(x,s=1.5)=>{x=clamp(x)-1;return x*x*((s+1)*x+s)+1};
+const p=(t,t0,d)=>clamp((t-t0)/d);
+const env=(t,a,b,din=.3,dout=.2)=>(t<a||t>b)?0:Math.min(eo((t-a)/din),clamp((b-t)/dout));
+// blur-in style used by every element (the reference: things resolve out of a soft blur)
+const bl=(k,dy=18,sc=.96)=>`opacity:${k.toFixed(3)};filter:blur(${((1-k)*14).toFixed(1)}px);transform:translateY(${((1-k)*dy).toFixed(1)}px) scale(${(sc+(1-sc)*k).toFixed(4)})`;
+const ICON={
+ check:'<svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#16c232"/><path d="M6.5 12.5l3.5 3.5 7.5-8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+ alert:'<svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#e0142a"/><path d="M12 6v7.5" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.6" fill="#fff"/></svg>',
+ clock:'<svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="#16c232" stroke-width="2.4"/><path d="M12 6.5V12l3.6 2.4" fill="none" stroke="#16c232" stroke-width="2.4" stroke-linecap="round"/></svg>',
+ list:'<svg class="ic" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11" stroke="#16c232" stroke-width="2.4" stroke-linecap="round"/><circle cx="4.5" cy="6" r="1.7" fill="#16c232"/><circle cx="4.5" cy="12" r="1.7" fill="#16c232"/><circle cx="4.5" cy="18" r="1.7" fill="#16c232"/></svg>',
+ cash:'<svg class="ic" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="3" fill="none" stroke="#16c232" stroke-width="2.4"/><circle cx="12" cy="12" r="2.8" fill="#16c232"/></svg>',
+ search:'<svg class="ic" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#15171a" stroke-width="2.4"/><path d="M15.5 15.5L21 21" stroke="#15171a" stroke-width="2.4" stroke-linecap="round"/></svg>',
+ send:'<svg viewBox="0 0 24 24" width="34" height="34"><path d="M4 12l16-7-5 15-3.5-6z" fill="#fff"/></svg>',
+ star:c=>`<svg viewBox="0 0 24 24" width="62" height="62"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z" fill="${c}"/></svg>`};
+
+// measure a key word once so it always fits the frame width
+const cv=document.createElement('canvas').getContext('2d'); const fitCache={};
+function keySize(w){ if(fitCache[w]) return fitCache[w]; cv.font='700 200px Inter'; const wd=cv.measureText(w).width*(1-.065*200/200*1); // tracking approx
+  return fitCache[w]=Math.floor(200*900/(wd*0.90)); }
+
+function text(t){
+  const b=C.beats.find(x=>t>=x.t0&&t<x.t1); if(!b) return '';
+  let sec=C.sections[0]; for(const x of C.sections) if(t>=x[0]-.05) sec=x; const card=sec[2]>700; const KY=card?250:470;                                   // vertical centre of the key word (its bottom sits behind the hair)
+  const words=(arr,always)=>arr.map(w=>{const k=eo(p(t,w.t,.16)); return `<span style="${bl(k,10,1)}">${w.w}</span>`}).join('');
+  if(!b.key){ // plain phrase: one medium line, word by word
+    const out=clamp((b.t1-t)/.10);
+    return `<div class="lead" style="top:${KY-60}px;font-size:${card?62:74}px;font-weight:500;opacity:${out}">${words(b.lead)}</div>`;
+  }
+  const fs=Math.min(card?150:250,keySize(b.key.w)), k=eo(p(t,b.key.t,.28)), glow=1-p(t,b.key.t,.42), out=clamp((b.t1-t)/.10);
+  const useTrail=b.trail.length && t>=b.trail[0].t-.02;         // after the key word the small line switches to the words that follow it
+  const small=useTrail? words(b.trail) : words(b.lead);
+  const gcol={green:'37,232,58',red:'224,20,42',pink:'214,58,214',purple:'140,60,240'}[b.key.c];
+  let h=`<div class="lead" style="top:${KY-fs*.62-64}px;opacity:${out}">${small||'&nbsp;'}</div>`;
+  if(t>=b.key.t) h+=`<div class="key" style="top:${KY-fs*.52}px;font-size:${fs}px;opacity:${(k*out).toFixed(3)};transform:scale(${(.9+.1*back(p(t,b.key.t,.3))).toFixed(4)});`
+    +`filter:blur(${((1-k)*22).toFixed(1)}px) drop-shadow(0 0 ${(glow*46).toFixed(0)}px rgba(${gcol},${(glow*.9).toFixed(2)}))"><i class="${b.key.c}">${b.key.w}</i></div>`;
+  return h;
+}
+
+function fan(g,t){
+  const e=env(t,g.in,g.out,.01,.28); if(!e) return ''; let h=''; const n={L:0,R:0};
+  for(const c of g.cards){ if(t<c.t) continue; const i=n[c.side]++; const k=back(p(t,c.t,.42),1.2);
+    const L=c.side==='L', x0=L?330:460, x1=L?(8+i*44):(800+i*14), y1=610+i*240, r=(L?-1:1)*(7+i*3);
+    const x=x0+(x1-x0)*k, y=820+(y1-820)*k;
+    const body=c.k==='ad'
+      ? `<div style="height:210px;background:linear-gradient(135deg,${i?'#ffb347,#ff5e62':'#36d1dc,#5b86e5'})"></div><div style="padding:14px 20px"><div style="font-size:22px;color:#8a909a">${c.title}</div><div style="font-size:38px;font-weight:700;letter-spacing:-.04em">${c.line}</div><div style="margin-top:10px;display:inline-block;background:#15171a;color:#fff;border-radius:99px;padding:6px 18px;font-size:22px">Shop now</div></div>`
+      : `<div style="padding:22px"><div style="display:flex;align-items:center;gap:12px"><div style="width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#16c232,#0c8a1c)"></div><div><div style="font-size:24px;color:#8a909a">${c.title}</div><div style="font-size:26px;font-weight:600">Customer</div></div></div><div class="bub in" style="margin-top:22px;font-size:32px">${c.line}</div><div style="margin-top:14px;height:16px;width:70%;border-radius:8px;background:#EEF0F3"></div><div style="margin-top:10px;height:16px;width:45%;border-radius:8px;background:#EEF0F3"></div></div>`;
+    h+=`<div class="card" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px;opacity:${(e*clamp(k*1.6)).toFixed(3)};filter:blur(${((1-e)*12).toFixed(1)}px);transform:rotate(${(r*k).toFixed(2)}deg) scale(${(.6+.4*k).toFixed(3)})">${body}</div>`; }
+  return h;
+}
+function pills(g,t){
+  const e=clamp((g.out-t)/.2); if(t<g.in||!e) return ''; let h='';
+  for(const it of g.items){ const k=eo(p(t,it[2],.3)); h+=`<span class="pill" style="${bl(k*e,22,.9)}">${ICON[it[0]]}${it[1]}</span>`; }
+  return `<div class="abs" style="left:40px;right:40px;top:${g.y}px;text-align:center;line-height:0">${h}</div>`;
+}
+function chat(g,t){
+  const e=env(t,g.in,g.out,.32,.22); if(!e) return '';
+  let rows=[]; for(const m of g.msgs) rows.push(m);
+  let h='';
+  const row=(m,extra='')=>{const k=eo(p(t,m[2],.28)); return t<m[2]?'':`<div style="display:flex;justify-content:${m[0]==='out'?'flex-end':'flex-start'};margin:12px 0;${bl(k,16,.94)}"><div class="bub ${m[0]}">${m[1]}</div></div>${extra}`};
+  for(const m of g.msgs) h+=row(m);
+  if(t>=g.late){ const k=eo(p(t,g.late,.3)); h+=`<div style="text-align:center;margin:14px 0;${bl(k,0,.8)}"><span style="display:inline-block;background:#fde8ea;color:#e0142a;border-radius:99px;padding:8px 24px;font-size:30px;font-weight:600;letter-spacing:-.02em">${g.late_text}</span></div>`; }
+  h+=row(g.reply);
+  return `<div class="ui" style="left:90px;width:900px;top:${g.y}px;padding:22px 30px 26px;${bl(e,30,.95)}">
+    <div style="display:flex;align-items:center;gap:16px;padding-bottom:14px;border-bottom:2px solid #EEF0F3;margin-bottom:8px">
+      <div style="width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,#ffb347,#ff5e62)"></div>
+      <div style="font-size:34px;font-weight:600;letter-spacing:-.03em">${g.name}</div><div style="margin-left:auto;font-size:26px;color:#16c232">online</div></div>${h}</div>`;
+}
+function rating(g,t){
+  const e=env(t,g.in,g.out,.32,.22); if(!e) return ''; let st='';
+  for(let i=0;i<5;i++){ const k=back(p(t,g.stars_at+i*.09,.26),2.2); st+=`<span style="display:inline-block;transform:scale(${(t<g.stars_at+i*.09?1:.6+.4*k).toFixed(3)})">${ICON.star(t>=g.stars_at+i*.09?'#ffb800':'#E3E6EA')}</span>`; }
+  return `<div class="ui" style="left:190px;width:700px;top:${g.y}px;padding:26px 34px;display:flex;align-items:center;gap:24px;${bl(e,30,.95)}">
+    <div style="width:104px;height:104px;border-radius:50%;background:linear-gradient(135deg,#36d1dc,#5b86e5);flex:none"></div>
+    <div><div style="font-size:40px;font-weight:600;letter-spacing:-.03em">${g.name}</div><div style="line-height:0;margin:6px 0 2px -4px">${st}</div>
+    <div style="font-size:28px;color:#8a909a;opacity:${p(t,g.stars_at+.5,.3)}">${g.sub}</div></div></div>`;
+}
+function versus(g,t){
+  const e=env(t,g.in,g.out,.32,.22); if(!e) return ''; let h='';
+  for(const r of g.rows){ const k=eo(p(t,r[6],.3)), f=eo(p(t,r[6]+.1,.8)); const col=r[5]==='green'?'#16c232':'#e0142a';
+    h+=`<div style="margin:14px 0;${bl(k,14,.96)}"><div style="display:flex;align-items:baseline;gap:12px"><span style="font-size:38px;font-weight:600;letter-spacing:-.03em">${r[0]}</span>
+      <span style="margin-left:auto;font-size:28px;color:#8a909a">${r[1]}</span><span style="font-size:52px;font-weight:700;letter-spacing:-.04em;color:${col}">${Math.max(1,Math.round(r[2]*f))} ${r[3]}</span></div>
+      <div style="height:20px;border-radius:10px;background:#EEF0F3;margin-top:8px;overflow:hidden"><div style="height:100%;width:${(r[4]*f*100).toFixed(1)}%;background:${col};border-radius:10px"></div></div></div>`; }
+  if(t>=g.note_at){ const k=eo(p(t,g.note_at,.3)); h+=`<div style="margin-top:16px;text-align:center;${bl(k,10,.95)}"><span style="display:inline-block;background:#e9f9ec;color:#0c8a1c;border-radius:99px;padding:8px 24px;font-size:30px;font-weight:600">${g.note}</span></div>`; }
+  return `<div class="ui" style="left:110px;width:860px;top:${g.y}px;padding:22px 34px 26px;${bl(e,30,.95)}">${h}</div>`;
+}
+function search(g,t){
+  const e=env(t,g.in,g.out+9,.32,.2); if(!e) return '';
+  const n=Math.round(g.text.length*p(t,g.type_at,g.type_dur)), typed=g.text.slice(0,n), cur=(Math.floor(t*2.5)%2===0)?'#15171a':'transparent';
+  const bk=back(p(t,g.button_at,.34),1.8), sent=p(t,g.type_at+g.type_dur,.2);
+  let h=`<div class="ui" style="left:110px;width:860px;top:${g.y}px;border-radius:999px;padding:18px 20px 18px 34px;display:flex;align-items:center;gap:18px;${bl(e,30,.95)}">
+     ${ICON.search}<div style="font-size:44px;font-weight:500;letter-spacing:-.03em;color:${n?'#15171a':'#a2a8b1'}">${n?typed:'Search…'}<span style="display:inline-block;width:3px;height:44px;background:${cur};vertical-align:-6px;margin-left:3px"></span></div>
+     <div style="margin-left:auto;width:74px;height:74px;border-radius:50%;background:linear-gradient(135deg,#7a3cf0,#d63ad6);display:flex;align-items:center;justify-content:center;transform:scale(${(.85+.15*sent).toFixed(3)});opacity:${(.45+.55*sent).toFixed(2)}">${ICON.send}</div></div>`;
+  if(t>=g.button_at) h+=`<div class="abs" style="left:0;right:0;top:${g.y+150}px;text-align:center;opacity:${clamp(bk*1.4).toFixed(3)};transform:scale(${(.7+.3*bk).toFixed(3)})"><span style="display:inline-block;background:linear-gradient(95deg,#0c8a1c,#1fd62e);color:#fff;border-radius:999px;padding:20px 46px;font-size:46px;font-weight:600;letter-spacing:-.03em;box-shadow:0 14px 34px rgba(22,194,50,.35)">${g.button} →</span></div>`;
+  return h;
+}
+const DRAW={fan,pills,chat,rating,versus,search};
+window.render=function(t){
+  let h='';
+  for(const g of C.graphics){ const lay=g.layer||'front'; if(lay===LAYER) h+=DRAW[g.type](g,t); }
+  if(LAYER==='back') h=text(t)+h;          // text first: the fan cards sit over it, the presenter over both
+  S.innerHTML=h;
+};
+</script></body></html>
