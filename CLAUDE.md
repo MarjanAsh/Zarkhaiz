@@ -67,6 +67,17 @@ and `mascot/README.md` (the character images).
 - Mascot asset library v1 (the user's direction from 2026-11-13: build reusable assets, no rendering for now):
   `mascot/library/` (117 assets, `library.json`, contact sheets in `sheets/`), read `mascot/library/README.md`.
 
+- Talking-head page content (Dec 13, the user's new direction for the OutputDM page: casual, unscripted talking
+  heads he records himself, entertainment + business, one every alternate day; Claude edits and writes the posting
+  guide, he posts): `video/talking-head-01/` (README, POSTING.md, `build.py`). Current: `out/th01_uncle_v002.mp4`
+  (post first), `out/th02_bhatija_v002.mp4` (2 days later). Keep the edits light so they stay organic.
+  Talking-head 03 (Dec 17, the user asked for a HIGH-END edit: every pause, filler and retake cut, motion graphics,
+  swishes, music): `video/talking-head-03/` (README = pipeline), current `out/th03_followup_v006.mp4` (Dec 18, full script, no crop, original frame with a very light grade, no cutout, animated card fillers; v003 was
+  restyled to his reference reel instagram.com/share/DzHP4t17h: presenter cut out on an off-white background, big
+  lowercase key word behind the head, white UI cards, blur transitions; README "v003" has the style breakdown and
+  the build order cues3.py -> render3.js -> compose3.py). v006 APPROVED by the user on Dec 18; he posts it. Instagram links: yt-dlp from the
+  cloud works only sometimes (HTTP 429 / login wall); retry later or ask for the file.
+
 ## The user's standing rules for the reel
 - Plan first (the user's request, Nov 15): before building or rendering anything, tell the user in chat what you
   will do and wait for the go-ahead. Show cheap test stills before any long render. The character is being finalised

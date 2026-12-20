@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter ExtraBold,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.98,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Kal ek {\c&H00D7FF&}UNCLE{\c&HFFFFFF&} ka call aaya
+Dialogue: 0,0:00:00.98,0:00:02.36,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Keh rahe hain aap
+Dialogue: 0,0:00:02.36,0:00:03.30,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00D7FF&}DIGITAL{\c&HFFFFFF&} {\c&H00D7FF&}MARKETER{\c&HFFFFFF&} ho?
+Dialogue: 0,0:00:03.49,0:00:04.58,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Main ne kaha jee…
+Dialogue: 0,0:00:04.58,0:00:05.82,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Kehte hain meri dukaan ka
+Dialogue: 0,0:00:05.82,0:00:07.43,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}page {\c&H00D7FF&}VIRAL{\c&HFFFFFF&} karna hai
+Dialogue: 0,0:00:07.64,0:00:08.43,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Main ne kaha
+Dialogue: 0,0:00:08.43,0:00:09.31,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}link bhejein mujhe
+Dialogue: 0,0:00:09.31,0:00:11.07,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}main {\c&H00D7FF&}AUDIT{\c&HFFFFFF&} kar ke batata hun
+Dialogue: 0,0:00:11.26,0:00:12.97,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Kehte… page to {\c&H00D7FF&}BANAYA{\c&HFFFFFF&} {\c&H00D7FF&}HI{\c&HFFFFFF&} {\c&H00D7FF&}NAHI{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.98,0:00:14.26,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Main ne kaha phir aap ki dukaan ka
+Dialogue: 0,0:00:14.26,0:00:15.59,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00D7FF&}SHUTTER{\c&HFFFFFF&} viral karna hai?
+Dialogue: 0,0:00:15.60,0:00:16.22,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Allah…
+Dialogue: 0,0:00:16.36,0:00:17.56,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}bhai sach, hansi to aati hai
+Dialogue: 0,0:00:17.56,0:00:18.70,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}in baaton pe
+Dialogue: 0,0:00:18.70,0:00:20.20,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Lekin aadhe {\c&H00D7FF&}PAKISTAN{\c&HFFFFFF&} ka
+Dialogue: 0,0:00:20.20,0:00:21.70,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}yahi {\c&H00D7FF&}HAAL{\c&HFFFFFF&} hai
+Dialogue: 0,0:00:21.70,0:00:23.07,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}20 {\c&H00D7FF&}SAAL{\c&HFFFFFF&} purani dukaan
+Dialogue: 0,0:00:23.08,0:00:24.87,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}aur internet pe
+Dialogue: 0,0:00:24.87,0:00:26.61,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}koi {\c&H00D7FF&}EXISTENCE{\c&HFFFFFF&} hi nahi
+Dialogue: 0,0:00:26.87,0:00:28.57,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}To agar aap ka bhi
+Dialogue: 0,0:00:28.57,0:00:29.47,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}aisa koi scene hai
+Dialogue: 0,0:00:29.47,0:00:30.35,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ya koi jaanne wala hai
+Dialogue: 0,0:00:30.35,0:00:31.39,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00D7FF&}COMMENT{\c&HFFFFFF&} mein batayein
+Dialogue: 0,0:00:31.40,0:00:32.73,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Hum us ka {\c&H00D7FF&}AUDIT{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.73,0:00:33.57,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}karte hain
+Dialogue: 0,0:00:33.57,0:00:35.20,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ya {\c&H00D7FF&}NAYI{\c&HFFFFFF&} {\c&H00D7FF&}SHOP{\c&HFFFFFF&} banate hain

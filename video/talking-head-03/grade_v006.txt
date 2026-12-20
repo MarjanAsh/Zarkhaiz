@@ -1,0 +1,1 @@
+curves=all='0/0.01 0.25/0.26 0.5/0.51 0.75/0.755 1/0.96',eq=contrast=1.04:saturation=1.05,colorbalance=rm=0.015:bm=-0.015,unsharp=5:5:0.5:5:5:0,vignette=angle=PI/6

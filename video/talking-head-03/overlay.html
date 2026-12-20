@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:"Inter","Noto Color Emoji",sans-serif}
+  #stage{position:absolute;inset:0}
+  .abs{position:absolute}
+  .card{position:absolute;left:70px;width:940px;border-radius:34px;background:rgba(14,14,24,.84);
+        box-shadow:0 18px 50px rgba(0,0,0,.45), inset 0 0 0 2px rgba(255,255,255,.08);backdrop-filter:blur(6px);color:#fff}
+  .cap{position:absolute;left:60px;right:60px;top:1330px;text-align:center;font-weight:900;font-size:76px;line-height:1.12;
+       color:#fff;letter-spacing:-1px;text-shadow:0 0 2px #000,0 4px 0 rgba(0,0,0,.55),0 8px 22px rgba(0,0,0,.55);-webkit-text-stroke:3px #000;paint-order:stroke fill}
+  .w{display:inline-block;margin:0 .13em;transform-origin:50% 60%}
+  .hl{color:#FFD23F}
+  .row{display:flex;align-items:center;gap:22px;font-weight:800;font-size:50px;margin:16px 0}
+  .badge{width:64px;height:64px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:900}
+  .bub{max-width:640px;padding:16px 26px;border-radius:28px;font-size:38px;font-weight:700;margin:12px 0;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+  .in{background:#fff;color:#111;border-bottom-left-radius:8px}
+  .out{background:#25D366;color:#062;margin-left:auto;border-bottom-right-radius:8px}
+  .pill{display:inline-block;padding:18px 34px;border-radius:999px;font-weight:900;font-size:46px}
+</style></head>
+<body><div id="stage"></div>
+<script>
+const C = window.CUES;  // injected
+const S = document.getElementById('stage');
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const backOut=(x,s=1.9)=>{x=clamp(x);x-=1;return x*x*((s+1)*x+s)+1};
+const expoOut=x=>{x=clamp(x);return x===1?1:1-Math.pow(2,-10*x)};
+const p=(t,t0,d)=>clamp((t-t0)/d);
+// enter/exit envelope: 0..1
+function env(t,a,b,din=.28,dout=.18){ if(t<a||t>b) return 0; return Math.min(expoOut((t-a)/din), clamp((b-t)/dout)); }
+
+function caption(t){
+  const g=C.captions.find(c=>t>=c.t0&&t<c.t1); if(!g) return '';
+  const k=p(t,g.t0,.12), sc=.86+.14*backOut(k);
+  let h='';
+  for(const w of g.words){
+    const on=t>=w.t, key=/^[A-Z0-9.→]{2,}[,?.…!]*$/.test(w.w)||(w.w.toUpperCase()===w.w&&/[A-Z]/.test(w.w));
+    const age=t-w.t, bump=on? (1+.12*Math.max(0,1-age/.16)) : 1;
+    const col= key? '#FFD23F' : (on? '#fff':'rgba(255,255,255,.55)');
+    h+=`<span class="w" style="color:${col};transform:scale(${bump})">${w.w}</span>`;
+  }
+  return `<div class="cap" style="transform:scale(${sc});opacity:${clamp(k*3)}">${h}</div>`;
+}
+
+function topCard(inner,e,top=110,h){ // slides down from top with a little overshoot
+  const y=top-60*(1-e), o=clamp(e*1.4);
+  return `<div class="card" style="top:${y}px;${h?`height:${h}px;`:''}opacity:${o};transform:scale(${.94+.06*e});padding:34px 42px;box-sizing:border-box">${inner}</div>`;
+}
+
+function G(t,g){
+  const e=env(t,g.in,g.out);
+  if(e<=0) return '';
+  switch(g.type){
+  case 'check':{
+    let r=`<div style="font-weight:900;font-size:40px;color:#bbb;letter-spacing:2px;margin-bottom:6px">CLIENT KEHTA HAI 😩</div>`;
+    for(const [txt,k,ti] of g.items){
+      const q=backOut(p(t,ti,.3)); if(t<ti) continue;
+      const ok=k==='ok', shake= ok?0: Math.sin((t-ti)*60)*10*Math.max(0,1-(t-ti)/.4);
+      r+=`<div class="row" style="transform:translateX(${(1-q)*-40+shake}px) scale(${.8+.2*q});opacity:${clamp(q*2)}">
+          <div class="badge" style="background:${ok?'#3DDC97':'#FF4D6D'};color:#081">${ok?'✓':'✗'}</div>
+          <span style="${ok?'':'color:#FF4D6D;text-decoration:line-through;text-decoration-thickness:6px'}">${txt}${ok?'':' ho rahi'}</span></div>`;
+    }
+    return topCard(r,e);}
+  case 'stamp':{
+    const q=backOut(p(t,g.in,.35),2.4), rot=-8;
+    return `<div class="abs" style="left:0;right:0;top:200px;text-align:center;opacity:${e}">
+      <span class="pill" style="font-size:96px;padding:22px 56px;background:#FFD23F;color:#111;border:8px solid #111;display:inline-block;
+       transform:rotate(${rot}deg) scale(${2.2-1.2*q});box-shadow:0 14px 0 #111">${g.emoji} ${g.text}</span></div>`;}
+  case 'chat':{
+    let r=`<div style="display:flex;align-items:center;gap:18px;margin-bottom:10px">
+      <div style="width:64px;height:64px;border-radius:50%;background:#7B5CFF;display:flex;align-items:center;justify-content:center;font-size:36px">👤</div>
+      <div><div style="font-weight:800;font-size:38px">Customer</div><div style="font-size:28px;color:#3DDC97;font-weight:600">online</div></div></div>`;
+    const msgs=[...g.msgs]; if(t>=g.reply[2]) msgs.push(g.reply); if(t>=g.gone[2]) msgs.push(g.gone);
+    const vis=msgs.filter(m=>t>=m[2]).slice(-2);
+    for(const [who,txt,ti] of vis){
+      const q=backOut(p(t,ti,.3));
+      r+=`<div style="display:flex"><div class="bub ${who}" style="transform:scale(${.7+.3*q});transform-origin:${who==='in'?'0% 100%':'100% 100%'};opacity:${clamp(q*2)}">${txt}</div></div>`;
+    }
+    let late='';
+    if(t>=g.late){ const q=backOut(p(t,g.late,.35),2.2);
+      late=`<div class="abs" style="right:90px;top:92px"><span class="pill" style="background:#FF4D6D;color:#fff;font-size:44px;padding:14px 26px;
+        transform:scale(${q}) rotate(4deg);display:inline-block;box-shadow:0 10px 30px rgba(0,0,0,.4)">⏰ ${g.late_text}</span></div>`; }
+    return topCard(r,e,60,420)+(e>0.5?late:'');}
+  case 'pop':{
+    const q=backOut(p(t,g.in,.32),2.6), wob=Math.sin((t-g.in)*14)*3*Math.max(0,1-(t-g.in)/.8);
+    return `<div class="abs" style="left:0;right:0;top:230px;text-align:center;opacity:${e}">
+      <div style="font-size:150px;line-height:1">${g.emoji}</div>
+      <div style="font-weight:900;font-size:${g.text.length>8?104:150}px;color:${g.color};-webkit-text-stroke:6px #000;paint-order:stroke fill;
+        text-shadow:0 10px 0 #000,0 18px 40px rgba(0,0,0,.5);transform:scale(${q}) rotate(${wob}deg);letter-spacing:-2px">${g.text}</div></div>`;}
+  case 'chip':{
+    const q=backOut(p(t,g.in,.3));
+    return `<div class="abs" style="left:0;right:0;top:${190-30*(1-q)}px;text-align:center;opacity:${e}">
+      <span class="pill" style="background:rgba(14,14,24,.86);color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.4), inset 0 0 0 2px rgba(255,255,255,.12)">${g.text}</span></div>`;}
+  case 'equation':{
+    const a=backOut(p(t,g.in,.3)), b=backOut(p(t,g.eq_at,.35),2.2);
+    return `<div class="abs" style="left:0;right:0;top:170px;text-align:center;opacity:${e};font-weight:900">
+      <div style="font-size:92px;color:#fff;-webkit-text-stroke:5px #000;paint-order:stroke fill;transform:scale(${a})">${g.left}</div>
+      <div style="font-size:84px;color:#FFD23F;-webkit-text-stroke:5px #000;paint-order:stroke fill;transform:scale(${b});margin-top:6px">= ${g.right} ${g.emoji}</div></div>`;}
+  case 'system':{
+    let r=`<div style="font-weight:900;font-size:58px;color:#FFD23F;margin-bottom:8px">⚡ ${g.title}</div>`;
+    for(const [ic,txt,ti] of g.items){ if(t<ti) continue; const q=backOut(p(t,ti,.3));
+      r+=`<div class="row" style="opacity:${clamp(q*2)};transform:translateX(${(1-q)*60}px)"><div class="badge" style="background:#7B5CFF">${ic}</div><span>${txt}</span></div>`;}
+    return topCard(r,e);}
+  case 'versus':{
+    let r=`<div style="font-weight:900;font-size:40px;color:#bbb;letter-spacing:2px;margin-bottom:10px">REPLY SPEED</div>`;
+    for(const [who,txt,v,ti] of g.rows){ const q=expoOut(p(t,ti,.7)); const vis=t>=ti;
+      r+=`<div style="margin:14px 0;opacity:${vis?1:0}"><div style="display:flex;justify-content:space-between;font-weight:800;font-size:42px"><span>${who}</span><span style="color:${v>.5?'#3DDC97':'#FF4D6D'}">${txt}</span></div>
+        <div style="height:26px;border-radius:13px;background:rgba(255,255,255,.12);margin-top:10px;overflow:hidden"><div style="height:100%;width:${100*v*q}%;background:${v>.5?'#3DDC97':'#FF4D6D'};border-radius:13px"></div></div></div>`;}
+    if(t>=g.flow_at){ const q=backOut(p(t,g.flow_at,.35));
+      r+=`<div style="margin-top:22px;text-align:center;transform:scale(${q})"><span class="pill" style="background:#FFD23F;color:#111;font-size:42px">${g.flow}</span></div>`;}
+    return topCard(r,e);}
+  case 'cta':{
+    const a=backOut(p(t,g.in,.35)), u=backOut(p(t,g.url_at,.4),2.3), bt=backOut(p(t,g.button_at,.35));
+    const pulse= t>g.button_at+.4? 1+.04*Math.sin((t-g.button_at)*7):1;
+    let r=`<div class="abs" style="left:0;right:0;top:150px;text-align:center;opacity:${e};font-weight:900">
+      <div class="pill" style="background:rgba(14,14,24,.86);color:#fff;transform:scale(${a})">${g.pre}</div>`;
+    if(t>=g.url_at) r+=`<div style="margin-top:26px;transform:scale(${u})"><span style="display:inline-block;padding:22px 46px;border-radius:30px;
+        background:linear-gradient(135deg,#7B5CFF,#B44CFF);color:#fff;font-size:96px;letter-spacing:-2px;box-shadow:0 18px 50px rgba(123,92,255,.55)">${g.url}</span></div>`;
+    if(t>=g.button_at) r+=`<div style="margin-top:26px;transform:scale(${bt*pulse})"><span class="pill" style="background:#FFD23F;color:#111;font-size:54px">${g.button}</span></div>`;
+    return r+'</div>';}
+  }
+  return '';
+}
+
+window.render = t => {
+  let h='';
+  for(const g of C.graphics) h+=G(t,g);
+  h+=caption(t);
+  S.innerHTML=h;
+};
+</script></body></html>
