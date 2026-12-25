@@ -1,0 +1,103 @@
+<!doctype html><meta charset="utf-8"><title>Facebook cover concepts</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bebas+Neue&family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Cinzel:wght@400;600&family=Figtree:wght@400;500;600;700;800&family=Mrs+Saint+Delafield&family=Nothing+You+Could+Do&family=Outfit:wght@700;800;900&family=Space+Mono:wght@400;700&display=block">
+<style>
+:root{--ink:#14110F;--paper:#F3F1ED;--deep:#C2500A;--amber:#FFB24A;--orange:#FF8A1F}
+*{box-sizing:border-box;margin:0}html,body{width:820px;height:360px;overflow:hidden;background:#000}
+#c{position:relative;width:820px;height:360px;overflow:hidden;font-family:Figtree;color:var(--ink)}
+#c *{position:absolute}#c span,#c b,#c i{position:static}
+.t{white-space:nowrap;line-height:1}.tile{overflow:hidden;background-size:cover;background-position:center}
+.bw{filter:grayscale(1) contrast(1.12)}.full{inset:0;width:820px;height:360px}
+</style><div id="c"></div>
+<svg width="0" height="0" style="position:absolute"><defs>
+<filter id="torn" x="-5%" y="-10%" width="110%" height="120%" color-interpolation-filters="sRGB">
+ <feMorphology in="SourceAlpha" operator="dilate" radius="3.2" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".11" numOctaves="3" seed="4" result="n"/>
+ <feDisplacementMap in="d" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G" result="dd"/><feComponentTransfer in="dd" result="h"><feFuncA type="linear" slope="4" intercept="-1.2"/></feComponentTransfer>
+ <feFlood flood-color="#FF7A12"/><feComposite in2="h" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="duo" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".3 .59 .11 0 0 .3 .59 .11 0 0 .3 .59 .11 0 0 0 0 0 1 0"/>
+ <feComponentTransfer><feFuncR type="table" tableValues=".07 .62 1 1"/><feFuncG type="table" tableValues=".04 .22 .54 .80"/><feFuncB type="table" tableValues=".02 .03 .12 .45"/></feComponentTransfer></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="8"/><feColorMatrix type="matrix" values="0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 1.6 0 0 0 -.55"/></filter>
+<filter id="worn" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="3" seed="3" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 0 0 6.6" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+<filter id="fibre" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".22 .3" numOctaves="4" seed="11" result="n"/><feDiffuseLighting in="n" lighting-color="#fff" surfaceScale=".2"><feDistantLight azimuth="50" elevation="62"/></feDiffuseLighting></filter>
+</defs></svg>
+<script>
+// head geometry in source pixels: [width, head centre x, hair top y, chin y]
+const G={2:[853,420,240,510],3:[1135,430,25,920],5:[1125,590,500,825],6:[1080,550,270,1110],7:[1125,535,355,1200],8:[1333,715,205,1225],9:[1344,625,110,530]};
+const fig=(i,X,Y,H,st='',flip=0)=>{const[w,cx,t,c]=G[i],s=H/(c-t);return `<img src="assets/cut${i}.png" style="width:${w*s}px;left:${X-(flip?w-cx:cx)*s}px;top:${Y-t*s}px;${flip?'transform:scaleX(-1);':''}${st}">`};
+const tile=(x,y,w,h,src,pos='center',st='',size='cover')=>`<div class="tile" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background-image:url(assets/${src});background-position:${pos};background-size:${size};${st}"></div>`;
+const T=(x,y,s,css='')=>`<div class="t" style="left:${x}px;top:${y}px;${css}">${s}</div>`;
+const R=(x,y,r,css='')=>`<div class="t" style="right:${820-x}px;top:${y}px;${css}">${r}</div>`;
+const C=(x,y,r,css='')=>`<div class="t" style="left:${x-400}px;width:800px;text-align:center;top:${y}px;${css}">${r}</div>`;
+const grain=(o=.25,m='multiply')=>`<svg class="full" style="opacity:${o};mix-blend-mode:${m}"><rect width="820" height="360" filter="url(#grain)"/></svg>`;
+const paper=(c='#F4F2EE',o=.5)=>`<div class="full" style="background:${c}"></div><svg class="full" style="opacity:${o};mix-blend-mode:multiply"><rect width="820" height="360" filter="url(#fibre)"/></svg>`;
+let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
+const wave=(x,y,w,h,n,col,vert=0,bw=1.6)=>{let s='';for(let k=0;k<n;k++){const e=Math.pow(Math.sin(Math.PI*(k+.5)/n),.6),v=Math.max(.08,e*(.25+.75*rnd()));s+=vert?`<rect x="${(w-w*v)/2}" y="${k*h/n}" width="${w*v}" height="${bw}" rx=".8"/>`:`<rect x="${k*w/n}" y="${(h-h*v)/2}" width="${bw}" height="${h*v}" rx=".8"/>`}return `<svg style="left:${x}px;top:${y}px" width="${w}" height="${h}" fill="${col}">${s}</svg>`};
+const K={
+1(){let p='0px 0px,820px 0px';for(let x=820;x>=0;x-=5)p+=`,${x}px ${226+10*Math.sin(x/47)+9*(rnd()-.5)-(x>330&&x<480?-6:0)}px`;
+ const lab=(x,y,h,n)=>C(x,y,h,'font:700 12px Archivo;font-stretch:70%;letter-spacing:.3px')+C(x,y+14,n,"font:400 11.5px 'Nothing You Could Do';transform:rotate(-4deg)");
+ return `<div class="full" style="background:url(assets/plaster.png) center 78%/cover"></div>
+ <div style="left:38px;top:0;width:22px;height:360px;background:#191614"></div>${wave(42,6,14,348,62,'#E9E5DF',1,2)}
+ <div class="full" style="filter:url(#torn)"><div class="full" style="clip-path:polygon(${p})"><div class="full bw">
+ ${fig(5,212,72,76)}${fig(2,604,80,74,'filter:brightness(1.15)')}${fig(9,484,58,82,'filter:brightness(1.12)')}${fig(3,346,44,128,'filter:brightness(1.08);-webkit-mask:linear-gradient(#000,#000) top/100% 46% no-repeat,linear-gradient(90deg,transparent 1%,#000 12%,#000 87%,transparent 99%) bottom/100% 54.3% no-repeat')}</div></div></div>
+ ${lab(146,62,'09:00','the plan')}${lab(264,28,'11:00','the brand')}${lab(550,30,'16:00','the clients')}${lab(690,70,'22:00','the guitar')}
+ <div class="t" style="left:366px;top:229px;padding:4px 11px 3px;background:#FF7A12;color:#fff;font:800 13px Archivo;font-stretch:120%;transform:rotate(-2deg)">EVERY DAY</div>
+ ${C(410,252,`<span style="font-stretch:78%">I BU</span><span style="font-stretch:125%">I</span><span style="font-stretch:92%">LD </span><span style="font-stretch:70%">BR</span><span style="font-stretch:125%">AN</span><span style="font-stretch:80%">D</span><span style="font-stretch:112%">S</span>`,'font:900 52px Archivo;letter-spacing:-1.2px')}
+ ${C(410,309,'MUHAMMAD ZARKHAIZ ASHAR &nbsp;/&nbsp; FOUNDER &amp; MANAGING DIRECTOR','font:700 9.5px Archivo;font-stretch:90%;letter-spacing:.9px')}
+ ${[0,1,2].map(k=>R(728,254+k*15,'OUTPUTDM',`font:700 16px Archivo;font-stretch:70%;color:transparent;-webkit-text-stroke:.55px rgba(20,17,15,${.75-k*.25})`)).join('')}${grain(.3)}`},
+2(){const burst=Array.from({length:26},(_,k)=>{const l=9+9*rnd();return `<rect x="-.8" y="${-7-l}" width="1.6" height="${l}" rx=".8" transform="rotate(${k*360/26})"/>`}).join('');
+ const clip='M300 24h96v82h-96zM400 24h70v82h-70zM474 24h148v82h-148zM240 110h246v226h-246zM490 110h70v126h-70z';
+ return `<div class="full" style="background:#fff"></div><svg style="left:90px;top:26px" width="48" height="48" viewBox="-24 -24 48 48" fill="#C2500A">${burst}</svg>
+ ${tile(300,24,96,82,'','',`background:#FF8A1F`)}${tile(400,24,70,82,'','','background:#C2500A')}${tile(474,24,148,82,'laptop.png','center','filter:grayscale(1) contrast(1.1) brightness(.8)')}
+ ${tile(626,24,104,82,'live.jpg','50% 24%','filter:url(#duo)','150%')}
+ ${tile(400,110,86,126,'','','background:#FF8A1F')}${tile(490,110,70,126,'night.png','60% 50%','filter:url(#duo)')}${tile(564,110,166,126,'boardroom.png','center','filter:url(#duo)')}
+ ${tile(510,240,112,96,'parcels.png','center','filter:url(#duo)')}<div style="left:626px;top:240px;width:104px;height:96px;background:#C2500A"></div>
+ <div class="full" style="clip-path:path('${clip}');">${fig(3,404,22,250,'filter:grayscale(1) contrast(1.15) brightness(1.1)').replace('cut3','cut3head')}</div>
+ <div class="full" style="clip-path:inset(0 0 24px 0)">${fig(9,556,44,74,'filter:brightness(1.12) saturate(1.1) drop-shadow(0 2px 5px rgba(0,0,0,.35))')}</div>
+ ${['Muhammad','Zarkhaiz','Ashar'].map((s,k)=>T(91,124+k*37,s,'font:700 37px Figtree;letter-spacing:-1.3px;color:#C2500A')).join('')}
+ ${T(90,250,'I BUILD BRANDS &gt;','font:500 11.5px Figtree;letter-spacing:.3px;color:#A8430A')}${T(90,266,'I HELP BUSINESSES GROW','font:500 11.5px Figtree;letter-spacing:.3px;color:#A8430A')}
+ ${R(722,296,'outputdm','font:600 17px Figtree;color:#fff;letter-spacing:-.3px')}${R(722,314,'.com','font:600 17px Figtree;color:#fff;letter-spacing:-.3px')}`},
+3(){const g=(b,s=.8,x='')=>`filter:brightness(${b}) saturate(${s}) contrast(.96) ${x} drop-shadow(0 3px 7px rgba(50,35,20,.35));`;
+ return `<img src="assets/studio_clean.png" style="left:0;bottom:-28px;width:985px;filter:blur(.7px)">
+ ${C(410,10,'FOUNDER',"font:500 135px/1 'Bodoni Moda';color:#fff;letter-spacing:-3px")}
+ ${fig(8,400,140,80,g(1.12,.7))}${fig(7,168,113,66,g(1.45,.8,'sepia(.18)'))}${fig(6,654,110,66,g(1.12,.85))}${fig(5,280,106,63,g(1.12,.85))}${fig(9,512,96,70,g(1.12,.9))}
+ <img src="assets/desk_safe.png" style="left:0;bottom:-2px;width:820px">
+ ${T(571,130,'The Zarkhaiz\nIssue','white-space:pre;font:600 9px/11px Figtree;color:#fff')}
+ ${T(92,303,'MEET THE MAN','font:500 11px Figtree;letter-spacing:.6px;color:#3a2f27')}${T(92,317,'BEHIND <b style="color:#C2500A;font-weight:700">THE BRANDS</b>','font:500 11px Figtree;letter-spacing:.6px;color:#3a2f27')}
+ ${R(728,317,'outputdm.com','font:600 11px Figtree;color:#3a2f27')}
+ <div class="full" style="background:linear-gradient(100deg,rgba(255,214,160,.16),rgba(80,50,30,.12));mix-blend-mode:soft-light"></div>${grain(.22,'soft-light')}`},
+4(){const P=[[9,'BRAND','BUILDER',172,1.1],[6,'GROWTH','STRATEGIST',178,1.02],[3,'OUTPUTDM','FOUNDER',186,1.12],[7,'E-COMMERCE','OPERATOR',178,1.6],[2,'AFTER HOURS','MUSICIAN',166,1.05]];
+ return `<div class="full" style="background:#050505"></div>${P.map(([i,a,b,h,br],k)=>{const x=90+k*128;return `<div style="left:${x}px;top:0;width:128px;height:360px;overflow:hidden;-webkit-mask:linear-gradient(#000 205px,transparent 254px)${k==4?',linear-gradient(90deg,#000 80%,transparent)':k==0?',linear-gradient(270deg,#000 80%,transparent)':''};-webkit-mask-composite:source-in">${fig(i,64+(i==2?6:0),66+(186-h)/2,h,`filter:grayscale(1) contrast(1.38) brightness(${br*.88})`)}</div>
+ ${C(x+64,28,a,"font:400 11px 'Bebas Neue';color:#cfcac4;letter-spacing:.6px")}${C(x+64,39,b,"font:400 18px 'Bebas Neue';color:#f1ede8;letter-spacing:.6px")}`}).join('')}
+ ${[1,2,3,4].map(k=>`<div style="left:${89+k*128}px;top:0;width:2.4px;height:262px;background:linear-gradient(${k==4?'#FF8A1F,#FF8A1F':'#77726d,#77726d'} 75%,transparent)"></div>`).join('')}
+ <div class="full" style="filter:url(#worn)">${C(410,252,'MUHAMMAD ZARKHAIZ ASHAR',"font:400 47px 'Bebas Neue';color:#f1ede8;letter-spacing:.8px")}</div>
+ ${C(410,299,'OUTPUTDM &nbsp;•&nbsp; DUAPIXELS &nbsp;•&nbsp; THE OOM PK &nbsp;•&nbsp; SNOOKIE POOKIE',"font:400 13px 'Bebas Neue';color:#cfcac4;letter-spacing:1px")}
+ ${C(410,316,'FIVE ROLES. <span style="color:#FFB24A">ONE NAME.</span>',"font:400 17px 'Bebas Neue';color:#f1ede8;letter-spacing:.8px")}${grain(.3,'overlay')}`},
+5(){const news=(x,y,w,h,r)=>`<div style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;overflow:hidden;font:400 6px/7.4px Space Mono;color:#55504b;transform:rotate(${r}deg)">${'brand strategy content store orders growth automation clients launch campaign '.repeat(9)}</div>`;
+ return `${paper('#ECEAE6')}<div class="full" style="background:radial-gradient(circle 230px at 830px 10px,rgba(255,138,31,.6),rgba(255,138,31,.34) 45%,rgba(255,138,31,0))"></div>
+ ${news(172,36,92,60,-90)}${news(610,150,60,80,90)}
+ <svg class="full" fill="none" stroke="#FF8A1F" stroke-width="7" stroke-linecap="round"><path d="M136 66l62-17-54 25 66-14-38 17"/></svg>
+ <div class="bw full">${tile(160,60,122,106,'laptop.png')}${tile(130,172,152,128,'live.jpg','40% 27%','','165%')}${tile(286,28,104,120,'boardroom.png')}${tile(510,40,108,118,'cut3.png','50% 0','background-color:#2a2725','128%')}${tile(510,164,142,84,'parcels.png')}</div>
+ <div style="left:288px;top:156px;width:216.6px;height:144px;background:#1b1816"></div>
+ <div class="full" style="clip-path:inset(0 0 60px 0)">${fig(8,404,28,165.7,'filter:saturate(1.05) brightness(1.06) drop-shadow(0 3px 6px rgba(0,0,0,.35))')}</div>
+ <div class="t" style="left:376px;top:236px;padding:5px 10px;background:#1b1816;color:#f3f1ed;font:400 16px Space Mono;letter-spacing:.6px;transform:rotate(1.2deg)">I HELP BUSINESSES</div>
+ <div class="t" style="left:318px;top:262px;padding:1px 14px 5px;background:linear-gradient(90deg,#FF8A1F,#F7770A);color:#fff;font:900 53px/50px Outfit;letter-spacing:1.6px">GROW DAILY</div>
+ <svg class="full" fill="none" stroke="#2a2622" stroke-width=".8"><ellipse cx="684" cy="106" rx="42" ry="20" transform="rotate(-6 684 106)"/><ellipse cx="685" cy="107" rx="40" ry="22" transform="rotate(4 685 107)"/><ellipse cx="683" cy="105" rx="44" ry="19"/></svg>
+ ${C(684,97,'Music, 10PM','font:italic 700 10.5px Space Mono;letter-spacing:-.4px')}
+ ${T(92,312,'MUHAMMAD ZARKHAIZ ASHAR','font:600 9.5px Figtree;letter-spacing:.4px')}${T(92,324,'FOUNDER &amp; MANAGING DIRECTOR','font:500 8.5px Figtree;letter-spacing:.4px')}
+ ${grain(.2)}`},
+6(){const gold='linear-gradient(100deg,#B9801F,#F0C25A 45%,#C98F2A)';
+ return `${paper('#F8F7F4',.42)}<div style="left:46px;top:0;width:1.6px;height:210px;background:${gold}"></div><div style="left:38px;top:130px;width:1.6px;height:230px;background:${gold}"></div>
+ <div style="left:744px;top:0;width:16px;height:7px;background:${gold}"></div><div style="left:763px;top:0;width:40px;height:7px;background:${gold}"></div>
+ <div class="bw full">${tile(262,30,132,122,'cut9.png','48% 6%','background-color:#c9c5c0','150%')}${tile(394,42,146,128,'boardroom.png')}${tile(222,152,128,116,'laptop.png')}
+ <div style="left:516px;top:172px;width:170.6px;height:100px;overflow:hidden"><img src="assets/live.jpg" style="left:0;top:-72px;width:170.6px;filter:brightness(.8)"></div><div class="full" style="clip-path:inset(0 0 88px 0)">${fig(2,600,148,54,'filter:brightness(1.12)')}</div></div>
+ <div class="full" style="clip-path:inset(0 0 24px 0)">${fig(5,408,36,77,'filter:brightness(1.1) contrast(1.05) drop-shadow(0 4px 9px rgba(0,0,0,.42))')}</div>
+ <div class="bw">${tile(330,266,226,70,'cut3.png','50% 27%','background-color:#1c1a18;outline:3px solid #F6F5F2','100%')}</div>${wave(472,287,74,28,38,'#D9A441',0,1)}
+ <div class="t" style="left:250px;top:148px;transform-origin:0 0;transform:rotate(-90deg);font:500 9.6px Figtree;letter-spacing:2.4px">ZARKHAIZ ASHAR</div>
+ <div class="t" style="left:692px;top:271px;transform-origin:0 0;transform:rotate(-90deg);font:600 7.5px Figtree;letter-spacing:.7px">OUTPUTDM</div>
+ ${C(154,246,'I BUILD BRANDS','font:600 8px Figtree;letter-spacing:1.4px')}
+ <div class="t" style="left:92px;top:259px;width:124px;text-align:center;padding:7px 0 6px;background:${gold};box-shadow:0 0 0 1.4px #fff,0 0 0 2.2px #b98a35,0 2px 5px rgba(0,0,0,.3);font:600 17px Cinzel;letter-spacing:1px;color:#fff;text-shadow:0 1px 1px rgba(90,50,0,.6)">FOUNDER</div>
+ <div class="t" style="left:110px;top:290px;width:88px;text-align:center;padding:4px 0;background:linear-gradient(100deg,#a9a9a9,#ececec 50%,#b2b2b2);box-shadow:0 0 0 1.4px #fff,0 0 0 2px #999,0 2px 4px rgba(0,0,0,.25);font:600 10px Cinzel;color:#333">OUTPUTDM</div>
+ ${C(154,317,'I HELP BUSINESSES GROW','font:600 7.5px Figtree;letter-spacing:.8px')}
+ ${T(566,266,'Zarkhaiz',"font:400 54px 'Mrs Saint Delafield';color:#B07A1E;transform:rotate(-5deg)")}${grain(.14)}`}
+};
+const q=new URLSearchParams(location.search),n=q.get('c')||1;document.getElementById('c').innerHTML=K[n]()+(q.has('safe')?'<div style="left:90px;top:24px;width:640px;height:312px;outline:1px dashed #0ff;background:none"></div>':'');
+if(q.has('check'))document.fonts.ready.then(()=>{const bad=[];let k=0;document.querySelectorAll('.t').forEach(e=>{k++;const g=document.createRange();g.selectNodeContents(e);const b=g.getBoundingClientRect();if(b.left<90||b.right>730||b.top<24||b.bottom>336)bad.push(e.textContent.slice(0,24)+' '+[b.left,b.top,b.right,b.bottom].map(v=>v.toFixed(0)))});document.body.dataset.check='CHECK '+n+' texts='+k+' outside='+bad.length+' '+bad.join(' | ')})</script>

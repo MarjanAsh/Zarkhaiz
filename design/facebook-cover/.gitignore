@@ -1,0 +1,4 @@
+# The GitHub repo is public: personal photos, cutouts and unpicked covers stay local.
+assets/cut*.png
+assets/live.jpg
+out/
