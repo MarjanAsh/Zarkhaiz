@@ -1,10 +1,10 @@
-# Facebook cover: FINAL = concept 1, v005 (Dec 25, 2026)
+# Facebook cover: FINAL = concept 1, v006 (Dec 25, 2026)
 
 One cover per Pinterest reference, built from the user's real photos. 
-**The user picked concept 1** and asked for the labels above each picture to be like concept 4, so the times and
-handwriting became role titles in Bebas Neue: Growth Strategist, OutputDM Founder, Brand Builder, After Hours Musician
-(concept 4's fifth title, E-commerce Operator, has no figure here). Final: `out/cover1_v005.png` and
-`out/upload/cover_1_FINAL_v005.jpg`. Concepts 2-6 stay at v004.
+**The user picked concept 1** and asked for the labels above each picture to be like concept 4, so the times became
+role titles; then (v006) the user asked for concept 1's own text style back: bold Archivo line + handwriting. Titles: Growth Strategist, OutputDM Founder, Brand Builder, After Hours Musician
+(concept 4's fifth title, E-commerce Operator, has no figure here). Final: `out/cover1_v006.png` and
+`out/upload/cover_1_FINAL_v006.jpg`. Concepts 2-6 stay at v004.
 
 No generator touched the face: portraits are cut out of the original photos; only empty rooms, objects and textures
 are generated. The repo is PUBLIC, so photos, cutouts (`assets/cut*.png`, `assets/live.jpg`) and `out/` are gitignored
@@ -17,7 +17,7 @@ and exist only on the Mac. Ask the user before committing them.
 ## Palette and fonts
 From the LinkedIn cover: ink #14110F, paper #F3F1ED, deep orange #C2500A, amber #FFB24A, orange #FF8A1F. Oranges are for
 fills and large type; small orange text on white uses #A8430A. Body font Figtree; display font per reference:
-1 Archivo (mixed widths) + Bebas Neue, 2 Figtree, 3 Bodoni Moda, 4 Bebas Neue, 5 Outfit + Space Mono,
+1 Archivo (mixed widths) + Nothing You Could Do, 2 Figtree, 3 Bodoni Moda, 4 Bebas Neue, 5 Outfit + Space Mono,
 6 Cinzel + Mrs Saint Delafield. All Google Fonts.
 
 ## Concepts (coordinates in the 820 x 360 canvas; safe zone x 90-730, y 24-336)
