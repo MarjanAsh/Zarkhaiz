@@ -1,10 +1,11 @@
-# Facebook cover: FINAL = concept 1, v006 (Dec 25, 2026)
+# Facebook cover: FINAL = concept 1, v007 (Dec 25, 2026)
 
 One cover per Pinterest reference, built from the user's real photos. 
 **The user picked concept 1** and asked for the labels above each picture to be like concept 4, so the times became
 role titles; then (v006) the user asked for concept 1's own text style back: bold Archivo line + handwriting. Titles: Growth Strategist, OutputDM Founder, Brand Builder, After Hours Musician
-(concept 4's fifth title, E-commerce Operator, has no figure here). Final: `out/cover1_v006.png` and
-`out/upload/cover_1_FINAL_v006.jpg`. Concepts 2-6 stay at v004.
+(concept 4's fifth title, E-commerce Operator, has no figure here). Final: `out/cover1_v007.png` and
+`out/upload/cover_1_FINAL_v007.jpg`. Concepts 2-6 stay at v004.
+v007: the user replaced the founder portrait (turtleneck) with the smiling brown-jacket photo (`cut8`).
 
 No generator touched the face: portraits are cut out of the original photos; only empty rooms, objects and textures
 are generated. The repo is PUBLIC, so photos, cutouts (`assets/cut*.png`, `assets/live.jpg`) and `out/` are gitignored
@@ -23,7 +24,7 @@ fills and large type; small orange text on white uses #A8430A. Body font Figtree
 ## Concepts (coordinates in the 820 x 360 canvas; safe zone x 90-730, y 24-336)
 | # | Reference -> direction | 80 % business | 20 % music | Safe zone | Outer bleed |
 |---|---|---|---|---|---|
-| 1 | shAwtnzcD: torn cutouts, red edge -> brand orange, four roles | blazer, turtleneck, leather jacket; "I BUILD BRANDS" | the fourth figure is the musician, on guitar; waveform strip | role titles y 25-87; figures x 121-724, y 54-252; title y 260-298; name line y 309 | plaster wall, waveform strip x 38-60, peeled patch |
+| 1 | shAwtnzcD: torn cutouts, red edge -> brand orange, four roles | blazer, brown jacket, leather jacket; "I BUILD BRANDS" | the fourth figure is the musician, on guitar; waveform strip | role titles y 25-87; figures x 121-724, y 54-252; title y 260-298; name line y 309 | plaster wall, waveform strip x 38-60, peeled patch |
 | 2 | 31jgUTNgW: white grid, duotone tiles, big face, colour figure | big portrait, standing figure, laptop, boardroom, parcels | live-singing tile; the mark is a radial sound wave | name x 91-277, y 124-240; face x 292-486; figure x 477-647; tiles x 300-730 | white only |
 | 3 | 56wDXYoY2: magazine cover, crowd at a desk -> the same man five times | laptops, coffee, papers, five work looks; "FOUNDER" | headphones on the desk, guitar by the wall | masthead y 24-122; heads y 96-220; laptops x 92-728; text y 303-328 | wall, desk ends, guitar x 38-97 |
 | 4 | 5tzVapupl: noir film poster, five panels | four panels: Builder, Strategist, Founder, Operator | fifth panel: Musician, singing, behind the one orange line | panels 5 x 128 px; labels y 28-57; faces y 66-254; name y 252-299; brands y 299; line y 316 | black |
