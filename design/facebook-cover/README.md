@@ -1,6 +1,11 @@
-# Facebook cover: six concepts (v004, Dec 25, 2026)
+# Facebook cover: FINAL = concept 1, v005 (Dec 25, 2026)
 
-One cover per Pinterest reference, built from the user's real photos. **Status: waiting for the user to pick one.**
+One cover per Pinterest reference, built from the user's real photos. 
+**The user picked concept 1** and asked for the labels above each picture to be like concept 4, so the times and
+handwriting became role titles in Bebas Neue: Growth Strategist, OutputDM Founder, Brand Builder, After Hours Musician
+(concept 4's fifth title, E-commerce Operator, has no figure here). Final: `out/cover1_v005.png` and
+`out/upload/cover_1_FINAL_v005.jpg`. Concepts 2-6 stay at v004.
+
 No generator touched the face: portraits are cut out of the original photos; only empty rooms, objects and textures
 are generated. The repo is PUBLIC, so photos, cutouts (`assets/cut*.png`, `assets/live.jpg`) and `out/` are gitignored
 and exist only on the Mac. Ask the user before committing them.
@@ -12,20 +17,20 @@ and exist only on the Mac. Ask the user before committing them.
 ## Palette and fonts
 From the LinkedIn cover: ink #14110F, paper #F3F1ED, deep orange #C2500A, amber #FFB24A, orange #FF8A1F. Oranges are for
 fills and large type; small orange text on white uses #A8430A. Body font Figtree; display font per reference:
-1 Archivo (mixed widths) + Nothing You Could Do, 2 Figtree, 3 Bodoni Moda, 4 Bebas Neue, 5 Outfit + Space Mono,
+1 Archivo (mixed widths) + Bebas Neue, 2 Figtree, 3 Bodoni Moda, 4 Bebas Neue, 5 Outfit + Space Mono,
 6 Cinzel + Mrs Saint Delafield. All Google Fonts.
 
 ## Concepts (coordinates in the 820 x 360 canvas; safe zone x 90-730, y 24-336)
 | # | Reference -> direction | 80 % business | 20 % music | Safe zone | Outer bleed |
 |---|---|---|---|---|---|
-| 1 | shAwtnzcD: torn cutouts, red edge -> brand orange, a day in four moments | blazer, turtleneck, leather jacket; "I BUILD BRANDS" | the fourth figure plays guitar at 22:00; waveform strip | figures x 118-726, y 41-243; title y 260-298; name line y 309 | plaster wall, waveform strip x 38-60, peeled patch |
+| 1 | shAwtnzcD: torn cutouts, red edge -> brand orange, four roles | blazer, turtleneck, leather jacket; "I BUILD BRANDS" | the fourth figure is the musician, on guitar; waveform strip | role titles y 25-87; figures x 121-724, y 54-252; title y 260-298; name line y 309 | plaster wall, waveform strip x 38-60, peeled patch |
 | 2 | 31jgUTNgW: white grid, duotone tiles, big face, colour figure | big portrait, standing figure, laptop, boardroom, parcels | live-singing tile; the mark is a radial sound wave | name x 91-277, y 124-240; face x 292-486; figure x 477-647; tiles x 300-730 | white only |
 | 3 | 56wDXYoY2: magazine cover, crowd at a desk -> the same man five times | laptops, coffee, papers, five work looks; "FOUNDER" | headphones on the desk, guitar by the wall | masthead y 24-122; heads y 96-220; laptops x 92-728; text y 303-328 | wall, desk ends, guitar x 38-97 |
 | 4 | 5tzVapupl: noir film poster, five panels | four panels: Builder, Strategist, Founder, Operator | fifth panel: Musician, singing, behind the one orange line | panels 5 x 128 px; labels y 28-57; faces y 66-254; name y 252-299; brands y 299; line y 316 | black |
 | 5 | 2Xkh2DGbp: paper collage, colour figure, orange block | colour portrait; laptop, boardroom, portrait, parcels; "GROW DAILY" | live tile, circled "Music, 10PM" | portrait x 288-505, y 28-300; tiles x 130-652; block x 318-705, y 262-318 | paper, orange glow |
 | 6 | 4fNByPwmb: white paper, gold award, B/W tiles | blazer in colour, leather jacket, boardroom, laptop, gold plaque | guitar tile that breaks its frame, gold waveform | figure x 307-516, y 36-336; tiles x 222-687; plaque x 90-218; signature x 566-726 | paper, gold rules |
 
-Invented copy to confirm: times and labels in 1, role names in 4, "Grow daily" and "Music, 10PM" in 5, "The Zarkhaiz Issue" in 3.
+Invented copy to confirm: role names in 1 and 4, "Grow daily" and "Music, 10PM" in 5, "The Zarkhaiz Issue" in 3.
 
 ## Plate prompts (every one also said: no people, no text, no logos)
 Made with Gemini through the muse-vps bridge (codex failed there: its configured model is rejected).

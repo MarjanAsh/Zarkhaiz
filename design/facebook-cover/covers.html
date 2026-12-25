@@ -33,12 +33,12 @@ let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
 const wave=(x,y,w,h,n,col,vert=0,bw=1.6)=>{let s='';for(let k=0;k<n;k++){const e=Math.pow(Math.sin(Math.PI*(k+.5)/n),.6),v=Math.max(.08,e*(.25+.75*rnd()));s+=vert?`<rect x="${(w-w*v)/2}" y="${k*h/n}" width="${w*v}" height="${bw}" rx=".8"/>`:`<rect x="${k*w/n}" y="${(h-h*v)/2}" width="${bw}" height="${h*v}" rx=".8"/>`}return `<svg style="left:${x}px;top:${y}px" width="${w}" height="${h}" fill="${col}">${s}</svg>`};
 const K={
 1(){let p='0px 0px,820px 0px';for(let x=820;x>=0;x-=5)p+=`,${x}px ${226+10*Math.sin(x/47)+9*(rnd()-.5)-(x>330&&x<480?-6:0)}px`;
- const lab=(x,y,h,n)=>C(x,y,h,'font:700 12px Archivo;font-stretch:70%;letter-spacing:.3px')+C(x,y+14,n,"font:400 11.5px 'Nothing You Could Do';transform:rotate(-4deg)");
+ const lab=(x,y,a,b)=>C(x,y,a,"font:400 11px/11px 'Bebas Neue';letter-spacing:.6px;color:#4a443f")+C(x,y+11,b,"font:400 18px/17px 'Bebas Neue';letter-spacing:.6px");
  return `<div class="full" style="background:url(assets/plaster.png) center 78%/cover"></div>
  <div style="left:38px;top:0;width:22px;height:360px;background:#191614"></div>${wave(42,6,14,348,62,'#E9E5DF',1,2)}
  <div class="full" style="filter:url(#torn)"><div class="full" style="clip-path:polygon(${p})"><div class="full bw">
- ${fig(5,212,72,76)}${fig(2,604,80,74,'filter:brightness(1.15)')}${fig(9,484,58,82,'filter:brightness(1.12)')}${fig(3,346,44,128,'filter:brightness(1.08);-webkit-mask:linear-gradient(#000,#000) top/100% 46% no-repeat,linear-gradient(90deg,transparent 1%,#000 12%,#000 87%,transparent 99%) bottom/100% 54.3% no-repeat')}</div></div></div>
- ${lab(146,62,'09:00','the plan')}${lab(264,28,'11:00','the brand')}${lab(550,30,'16:00','the clients')}${lab(690,70,'22:00','the guitar')}
+ ${fig(5,212,85,74)}${fig(2,604,92,72,'filter:brightness(1.15)')}${fig(3,346,59,121,'filter:brightness(1.08);-webkit-mask:linear-gradient(#000,#000) top/100% 46% no-repeat,linear-gradient(90deg,transparent 1%,#000 12%) bottom/100% 54.3% no-repeat')}${fig(9,484,72,79,'filter:brightness(1.12)')}</div></div></div>
+ ${lab(212,51,'GROWTH','STRATEGIST')}${lab(346,25,'OUTPUTDM','FOUNDER')}${lab(484,38,'BRAND','BUILDER')}${lab(604,58,'AFTER HOURS','MUSICIAN')}
  <div class="t" style="left:366px;top:229px;padding:4px 11px 3px;background:#FF7A12;color:#fff;font:800 13px Archivo;font-stretch:120%;transform:rotate(-2deg)">EVERY DAY</div>
  ${C(410,252,`<span style="font-stretch:78%">I BU</span><span style="font-stretch:125%">I</span><span style="font-stretch:92%">LD </span><span style="font-stretch:70%">BR</span><span style="font-stretch:125%">AN</span><span style="font-stretch:80%">D</span><span style="font-stretch:112%">S</span>`,'font:900 52px Archivo;letter-spacing:-1.2px')}
  ${C(410,309,'MUHAMMAD ZARKHAIZ ASHAR &nbsp;/&nbsp; FOUNDER &amp; MANAGING DIRECTOR','font:700 9.5px Archivo;font-stretch:90%;letter-spacing:.9px')}
