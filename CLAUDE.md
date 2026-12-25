@@ -59,7 +59,7 @@ and `mascot/README.md` (the character images).
   from `mascot/turn/` (read its README: library angles + FILM turnaround, voice-driven mouth shapes, limits). The user's
   reference reels were Seedance 2.5 (Dreamina / ArtCraft) and Gemini (Veo) videos, not Claude; a ready Dreamina prompt is
   `video/turn360/seedance_prompt.json`. Next step for a slow clean 360: 16 body angles through the bridge.
-- Facebook cover (Dec 25): the user picked concept 1, final v007, in `design/facebook-cover/` (read its README). The GitHub
+- Facebook cover (Dec 25): the user picked concept 1, final v008, in `design/facebook-cover/` (read its README). The GitHub
   repo is PUBLIC: personal photos, cutouts and unpicked covers stay out of git unless the user says otherwise.
 - Skill observations (task-observer): `skill-observations/` at the repo root; run its session-start scan with that path. v010 (puppet rig), v009 (pose images, also 4K) and the v011 library showcase kept.
   `outputdm_founder_reel_v009_4k.mp4` (2160x3840), 39 s, Roman Urdu captions, Urdu voiceover.
